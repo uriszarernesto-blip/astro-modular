@@ -1,5 +1,5 @@
 ---
-title: All Posts
+title: Todos los Posts
 description: ""
 ---
-%%Modifying the description frontmatter property will override the default description.%%
+%%Modificar la propiedad description del frontmatter sobrescribirá la descripción predeterminada.%%

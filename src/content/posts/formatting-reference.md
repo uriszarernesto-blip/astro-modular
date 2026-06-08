@@ -1,260 +1,262 @@
 ---
-title: Formatting Reference
+title: Referencia de Formato
 date: 2025-09-07
-description: Explore all the markdown, extended markdown, and other features available in this blog theme. For Obsidian-specific embeds, check the Obsidian embeds post.
+description: Explora todo el markdown, markdown extendido y otras características disponibles en este tema de blog. Para embeds específicos de Obsidian, revisa el post de embeds de Obsidian.
 tags:
   - markdown
-  - formatting
+  - formato
   - tutorial
-  - reference
+  - referencia
   - meta
   - blog
 image: "[[attachments/mountains.png]]"
-imageAlt: Mountains and water.
+imageAlt: Montañas y agua.
 imageOG: false
 hideCoverImage: false
 hideTOC: false
 targetKeyword:
 draft: false
 ---
-This post demonstrates all the markdown, extended markdown, and other embed features available in Astro Modular. Use this as both a reference guide and a showcase of what's possible.
+Este post demuestra todas las características de markdown, markdown extendido y otros embeds disponibles en Astro Modular. Úsalo tanto como guía de referencia como muestra de lo que es posible.
 
-## Basic Formatting
+## Formato Básico
 
-### Text Emphasis
+### Énfasis de Texto
 
-- **Bold text** using `**bold**` or `__bold__`
-- *Italic text* using `*italic*` or `_italic_`
-- ***Bold and italic*** using `***text***`
-- ~~Strikethrough~~ using `~~text~~`
-- ==Highlighted text== using `==text==`
-- `Inline code` using backticks
+- **Texto en negrita** usando `**negrita**` o `__negrita__`
+- *Texto en cursiva* usando `*cursiva*` o `_cursiva_`
+- ***Negrita y cursiva*** usando `***texto***`
+- ~~Tachado~~ usando `~~texto~~`
+- ==Texto resaltado== usando `==texto==`
+- `Código en línea` usando comillas invertidas
 
-### Headings
+### Encabezados
 
-# Heading 1
-## Heading 2
-### Heading 3
-#### Heading 4
-##### Heading 5
-###### Heading 6
+# Encabezado 1
+## Encabezado 2
+### Encabezado 3
+#### Encabezado 4
+##### Encabezado 5
+###### Encabezado 6
 
 ```markdown
-# Heading 1
-## Heading 2
-### Heading 3
-#### Heading 4
-##### Heading 5
-###### Heading 6
+# Encabezado 1
+## Encabezado 2
+### Encabezado 3
+#### Encabezado 4
+##### Encabezado 5
+###### Encabezado 6
 ```
 
-## Callouts and Admonitions
+## Callouts y Admoniciones
 
-Our theme supports Obsidian-style callouts with proper icons and styling. Each callout type has its own color scheme and matching Lucide icon.
+Nuestro tema soporta callouts estilo Obsidian con iconos y estilos apropiados. Cada tipo de callout tiene su propio esquema de colores e icono Lucide correspondiente.
 
-### Basic Callouts
+### Callouts Básicos
 
 > [!note]
-> This is a note callout. Use it for general information that readers should be aware of.
+> Este es un callout de nota. Úsalo para información general que los lectores deben conocer.
 
 > [!tip]
-> This is a tip callout. Perfect for helpful suggestions and best practices.
+> Este es un callout de consejo. Perfecto para sugerencias útiles y mejores prácticas.
 
 > [!important]
-> This is an important callout. Use it to highlight critical information.
+> Este es un callout importante. Úsalo para resaltar información crítica.
 
 > [!warning]
-> This is a warning callout. Use it to alert readers about potential issues.
+> Este es un callout de advertencia. Úsalo para alertar a los lectores sobre problemas potenciales.
 
 > [!caution]
-> This is a caution callout. Use it for dangerous or risky situations.
+> Este es un callout de precaución. Úsalo para situaciones peligrosas o riesgosas.
 
-### Custom Titles
+### Títulos Personalizados
 
-> [!note] Custom Note Title
-> You can customize the title of any callout by adding text after the callout type.
+> [!note] Título de Nota Personalizado
+> Puedes personalizar el título de cualquier callout agregando texto después del tipo de callout.
 
-> [!tip] Pro Tip
-> Custom titles help you provide more context for your callouts.
+> [!tip] Consejo Profesional
+> Los títulos personalizados te ayudan a proporcionar más contexto para tus callouts.
 
-### Collapsible Callouts
+### Callouts Plegables
 
-You can make callouts collapsible by adding `+` (expanded by default) or `-` (collapsed by default) after the callout type:
+Puedes hacer que los callouts sean plegables agregando `+` (expandido por defecto) o `-` (colapsado por defecto) después del tipo de callout:
 
-> [!note]+ Expanded by Default
-> This callout starts expanded and can be collapsed by clicking the toggle button or the title.
+> [!note]+ Expandido por Defecto
+> Este callout comienza expandido y puede colapsarse haciendo clic en el botón de alternancia o en el título.
 
-> [!warning]- Collapsed by Default
-> This callout starts collapsed and can be expanded by clicking the toggle button or the title.
+> [!warning]- Colapsado por Defecto
+> Este callout comienza colapsado y puede expandirse haciendo clic en el botón de alternancia o en el título.
 
-> [!tip]+ Collapsible with Custom Title
-> You can combine collapsible functionality with custom titles for more control over your content organization.
+> [!tip]+ Plegable con Título Personalizado
+> Puedes combinar la funcionalidad plegable con títulos personalizados para más control sobre la organización de tu contenido.
 
-### Extended Callout Types
+### Tipos de Callouts Extendidos
 
 > [!info]
-> Info callouts provide additional context or details.
+> Los callouts de información proporcionan contexto adicional o detalles.
 
 > [!success]
-> Success callouts highlight positive outcomes or achievements.
+> Los callouts de éxito resaltan resultados positivos o logros.
 
 > [!question]
-> Question callouts can be used to pose questions or highlight areas of uncertainty.
+> Los callouts de pregunta pueden usarse para plantear preguntas o resaltar áreas de incertidumbre.
 
 > [!example]
-> Example callouts are perfect for showcasing code examples or demonstrations.
+> Los callouts de ejemplo son perfectos para mostrar ejemplos de código o demostraciones.
 
 > [!quote]
-> Quote callouts can be used to highlight important quotes or references.
+> Los callouts de cita pueden usarse para resaltar citas importantes o referencias.
 
-### Callouts with Formatting 
+### Callouts con Formato
 
 > [!example]
-> You can use markdown syntax in callout content like *italics*, **bolded text**, or [links](posts/formatting-reference.md#Media%20Content).
-## Media Content
+> Puedes usar sintaxis de markdown en el contenido del callout como *cursivas*, **texto en negrita**, o [enlaces](posts/formatting-reference.md#Contenido%20Multimedia).
 
-### Images
+## Contenido Multimedia
 
-#### Single Image With Caption
+### Imágenes
 
-![Mountains](/posts/attachments/mountains.png)
-*Photo by [Antoine Rault](https://unsplash.com/@antoinerault?utm_source=Obsidian%20Image%20Inserter%20Plugin&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=Obsidian%20Image%20Inserter%20Plugin&utm_medium=referral)*
+#### Imagen Única Con Leyenda
 
-#### Multiple Image Layouts
+![Montañas](/posts/attachments/mountains.png)
+*Foto de [Antoine Rault](https://unsplash.com/@antoinerault?utm_source=Obsidian%20Image%20Inserter%20Plugin&utm_medium=referral) en [Unsplash](https://unsplash.com/?utm_source=Obsidian%20Image%20Inserter%20Plugin&utm_medium=referral)*
 
-This theme automatically arranges consecutive images in responsive grid layouts based on the number of images. Images can be placed together without empty lines between them to create these layouts.
+#### Diseños de Múltiples Imágenes
 
-**Two Images Side by Side**
+Este tema organiza automáticamente las imágenes consecutivas en diseños de cuadrícula responsiva según el número de imágenes. Las imágenes pueden colocarse juntas sin líneas vacías entre ellas para crear estos diseños.
 
-![Mountain landscape](attachments/mountain-landscape.jpg)
-![Ocean view](attachments/ocean-view.jpg)
+**Dos Imágenes Lado a Lado**
 
-**Three Images in a Row**
+![Paisaje de montaña](attachments/mountain-landscape.jpg)
+![Vista del océano](attachments/ocean-view.jpg)
 
-![Forest path](attachments/forest-path.jpg)
-![Desert sunset](attachments/desert-sunset.jpg)
-![City skyline](attachments/city-skyline.jpg)
+**Tres Imágenes en una Fila**
 
-**Four Images in a Row**
+![Camino del bosque](attachments/forest-path.jpg)
+![Atardecer del desierto](attachments/desert-sunset.jpg)
+![Horizonte de la ciudad](attachments/city-skyline.jpg)
 
-![Winter landscape](attachments/winter-landscape.jpg)
-![Spring flowers](attachments/spring-flowers.jpg)
-![Summer beach](attachments/summer-beach.jpg)
-![Autumn leaves](attachments/autumn-leaves.jpg)
+**Cuatro Imágenes en una Fila**
 
-**How to Use Multiple Images / Gallery**
+![Paisaje invernal](attachments/winter-landscape.jpg)
+![Flores de primavera](attachments/spring-flowers.jpg)
+![Playa de verano](attachments/summer-beach.jpg)
+![Hojas de otoño](attachments/autumn-leaves.jpg)
 
-Simply place multiple images together without empty lines between them:
+**Cómo Usar Múltiples Imágenes / Galería**
 
-```markdown
-![Image 1](image1.jpg)
-![Image 2](image2.jpg)
-![Image 3](image3.jpg)
-```
-
-On mobile devices, all layouts switch to a single column for better readability.
-
-### Linked Images
-
-[![Mountains](/posts/attachments/mountains.png)](https://obsidian.md)
-
-```
-[![Mountains](/posts/attachments/mountains.png)](https://obsidian.md)
-```
-
-## Lists
-
-### Unordered Lists
-
-- First item
-- Second item
-  - Nested item
-  - Another nested item
-    - Deeply nested item
-- Third item
-
-### Ordered Lists
-
-1. First step
-2. Second step
-   1. Sub-step A
-   2. Sub-step B
-      1. Sub-sub-step
-3. Third step
-
-### Task Lists
-
-- [x] Completed task
-- [ ] Incomplete task
-- [x] Another completed task
-  - [ ] Nested incomplete task
-  - [x] Nested completed task
-- [ ] Final incomplete task
-
-## Links and References
-
-### External Links
-
-Here's an [external link](https://obsidian.md).
-
-### Internal Links
-
-You can create internal links using double brackets (wikilinks) or with standard markdown. 
-
-For example: [[getting-started|Getting Started]] or [Astro Suite Obsidian Vault Guide (Astro Modular)](vault-cms-guide.md).
+Simplemente coloca múltiples imágenes juntas sin líneas vacías entre ellas:
 
 ```markdown
-For example: [[getting-started|Getting Started]] or [Obsidian Embeds Demo](obsidian-embeds-demo).
+![Imagen 1](image1.jpg)
+![Imagen 2](image2.jpg)
+![Imagen 3](image3.jpg)
 ```
 
-Here's an internal link with an anchor: [[sample-folder-based-post/index#Benefits of Folder-Based Approach|Benefits of Folder-Based Approach]]
+En dispositivos móviles, todos los diseños cambian a una sola columna para mejor legibilidad.
 
-Here's the same internal link with an anchor formatted in 4 different ways (both Obsidian and standard Astro syntax work):
+### Imágenes Enlazadas
 
-[Choose Your Workflow](posts/getting-started.md#Choose%20Your%20Workflow)
-[Choose Your Workflow](posts/getting-started#Choose%20Your%20Workflow)
-[[posts/getting-started#Choose Your Workflow|Choose Your Workflow]]
-[Choose Your Workflow](/posts/getting-started#choose-your-workflow)
+[![Montañas](/posts/attachments/mountains.png)](https://obsidian.md)
+
+```
+[![Montañas](/posts/attachments/mountains.png)](https://obsidian.md)
+```
+
+## Listas
+
+### Listas No Ordenadas
+
+- Primer elemento
+- Segundo elemento
+  - Elemento anidado
+  - Otro elemento anidado
+    - Elemento profundamente anidado
+- Tercer elemento
+
+### Listas Ordenadas
+
+1. Primer paso
+2. Segundo paso
+   1. Sub-paso A
+   2. Sub-paso B
+      1. Sub-sub-paso
+3. Tercer paso
+
+### Listas de Tareas
+
+- [x] Tarea completada
+- [ ] Tarea incompleta
+- [x] Otra tarea completada
+  - [ ] Tarea incompleta anidada
+  - [x] Tarea completada anidada
+- [ ] Tarea incompleta final
+
+## Enlaces y Referencias
+
+### Enlaces Externos
+
+Aquí hay un [enlace externo](https://obsidian.md).
+
+### Enlaces Internos
+
+Puedes crear enlaces internos usando doble corchete (wikilinks) o con markdown estándar.
+
+Por ejemplo: [[guia-de-inicio|Guía de Inicio]] o [Guía de Bóveda de Obsidian de Astro Suite (Astro Modular)](vault-cms-guide.md).
+
+```markdown
+Por ejemplo: [[guia-de-inicio|Guía de Inicio]] o [Demo de Embeds de Obsidian](obsidian-embeds-demo).
+```
+
+Aquí hay un enlace interno con un ancla: [[sample-folder-based-post/index#Beneficios del Enfoque Basado en Carpetas|Beneficios del Enfoque Basado en Carpetas]]
+
+Aquí está el mismo enlace interno con un ancla formateado de 4 maneras diferentes (tanto la sintaxis de Obsidian como la estándar de Astro funcionan):
+
+[Elige Tu Flujo de Trabajo](posts/guia-de-inicio.md#Elige%20Tu%20Flujo%20de%20Trabajo)
+[Elige Tu Flujo de Trabajo](posts/guia-de-inicio#Elige%20Tu%20Flujo%20de%20Trabajo)
+[[posts/guia-de-inicio#Elige Tu Flujo de Trabajo|Elige Tu Flujo de Trabajo]]
+[Elige Tu Flujo de Trabajo](/posts/guia-de-inicio#elige-tu-flujo-de-trabajo)
 
 
-Here's a relative link: [Obsidian Embeds Demo](obsidian-embeds-demo.md)
-### Reference Links
+Aquí hay un enlace relativo: [Demo de Embeds de Obsidian](obsidian-embeds-demo.md)
 
-This is a [reference link][1] and this is another [reference link][markdown].
+### Enlaces de Referencia
+
+Este es un [enlace de referencia][1] y este es otro [enlace de referencia][markdown].
 
 [1]: https://example.com
 [markdown]: https://daringfireball.net/projects/markdown/
 
-## Code Blocks
+## Bloques de Código
 
-### Inline Code
+### Código en Línea
 
-Use `const variable = 'value'` for inline code snippets.
+Usa `const variable = 'valor'` para fragmentos de código en línea.
 
 ### JavaScript
 
 ```javascript
-function greetUser(name) {
-  console.log(`Hello, ${name}!`);
-  return `Welcome to our blog, ${name}`;
+function saludarUsuario(nombre) {
+  console.log(`¡Hola, ${nombre}!`);
+  return `Bienvenido a nuestro blog, ${nombre}`;
 }
 
-const user = "Developer";
-greetUser(user);
+const usuario = "Desarrollador";
+saludarUsuario(usuario);
 ```
 
 ### Python
 
 ```python
-def calculate_fibonacci(n):
-    """Calculate the nth Fibonacci number."""
+def calcular_fibonacci(n):
+    """Calcular el enésimo número de Fibonacci."""
     if n <= 1:
         return n
-    return calculate_fibonacci(n-1) + calculate_fibonacci(n-2)
+    return calcular_fibonacci(n-1) + calcular_fibonacci(n-2)
 
-# Example usage
+# Ejemplo de uso
 for i in range(10):
-    print(f"F({i}) = {calculate_fibonacci(i)}")
+    print(f"F({i}) = {calcular_fibonacci(i)}")
 ```
 
 ### CSS
@@ -278,139 +280,139 @@ for i in range(10):
 
 ```bash
 #!/bin/bash
-echo "Setting up development environment..."
+echo "Configurando entorno de desarrollo..."
 
-# Install dependencies
+# Instalar dependencias
 npm install
 
-# Start development server
+# Iniciar servidor de desarrollo
 npm run dev
 
-echo "Development server started on http://localhost:3000"
+echo "Servidor de desarrollo iniciado en http://localhost:3000"
 ```
 
-## Tables
+## Tablas
 
-### Basic Tables
+### Tablas Básicas
 
-| Feature   | Supported | Notes                           |
-| --------- | --------- | ------------------------------- |
-| Markdown  | ✅         | Full CommonMark support         |
-| Wikilinks | ✅         | Obsidian-style double brackets  |
-| Callouts  | ✅         | Multiple types with icons       |
-| Math      | ✅         | LaTeX math with KaTeX rendering |
-| Diagrams  | ✅         | Mermaid diagram support         |
+| Característica   | Soportado | Notas                           |
+| ---------------- | --------- | ------------------------------- |
+| Markdown         | ✅         | Soporte completo de CommonMark  |
+| Wikilinks        | ✅         | Doble corchete estilo Obsidian  |
+| Callouts         | ✅         | Múltiples tipos con iconos      |
+| Matemáticas      | ✅         | Matemáticas LaTeX con renderizado KaTeX |
+| Diagramas        | ✅         | Soporte de diagramas Mermaid    |
 
-### Advanced Tables
+### Tablas Avanzadas
 
-| Language | Use Case | Performance | Learning Curve |
-|----------|----------|-------------|----------------|
-| JavaScript | Web Development | ⭐⭐⭐⭐ | Easy |
-| Python | Data Science | ⭐⭐⭐ | Easy |
-| Rust | Systems Programming | ⭐⭐⭐⭐⭐ | Hard |
-| Go | Backend Services | ⭐⭐⭐⭐ | Medium |
+| Lenguaje | Caso de Uso | Rendimiento | Curva de Aprendizaje |
+|----------|-------------|-------------|----------------------|
+| JavaScript | Desarrollo Web | ⭐⭐⭐⭐ | Fácil |
+| Python | Ciencia de Datos | ⭐⭐⭐ | Fácil |
+| Rust | Programación de Sistemas | ⭐⭐⭐⭐⭐ | Difícil |
+| Go | Servicios Backend | ⭐⭐⭐⭐ | Medio |
 
-## Blockquotes
+## Citas en Bloque
 
-### Simple Quotes
+### Citas Simples
 
-> The best way to predict the future is to invent it.
+> La mejor manera de predecir el futuro es inventarlo.
 > — Alan Kay
 
-### Nested Quotes
+### Citas Anidadas
 
-> This is a top-level quote.
+> Esta es una cita de nivel superior.
 > 
-> > This is a nested quote within the first quote.
+> > Esta es una cita anidada dentro de la primera cita.
 > > 
-> > > And this is a quote nested even deeper.
+> > > Y esta es una cita anidada aún más profundamente.
 > 
-> Back to the top level.
+> De vuelta al nivel superior.
 
-## Horizontal Rules
+## Reglas Horizontales
 
-You can create horizontal rules using three dashes:
+Puedes crear reglas horizontales usando tres guiones:
 
 ---
 
-Or three asterisks:
+O tres asteriscos:
 
 ***
 
-Or three underscores:
+O tres guiones bajos:
 
 ___
 
-## HTML Elements
+## Elementos HTML
 
-You can use HTML directly. Here are some examples:
+Puedes usar HTML directamente. Aquí hay algunos ejemplos:
 
 <details>
-<summary>Click to expand</summary>
+<summary>Clic para expandir</summary>
 
-This content is hidden by default and can be expanded by clicking the summary.
+Este contenido está oculto por defecto y puede expandirse haciendo clic en el resumen.
 
 </details>
 
-<small>Small text for fine print</small>
+<small>Texto pequeño para letra menuda</small>
 
-<sup>Superscript</sup>
+<sup>Superíndice</sup>
 
-<sub>Subscript</sub>
+<sub>Subíndice</sub>
 
-### Keyboard Shortcuts
+### Atajos de Teclado
 
-Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to copy and <kbd>Ctrl</kbd> + <kbd>V</kbd> to paste.
+Presiona <kbd>Ctrl</kbd> + <kbd>C</kbd> para copiar y <kbd>Ctrl</kbd> + <kbd>V</kbd> para pegar.
 
-Use <kbd>Cmd</kbd> + <kbd>K</kbd> to open the command palette.
+Usa <kbd>Cmd</kbd> + <kbd>K</kbd> para abrir la paleta de comandos.
 
-### Special Characters and Symbols
+### Caracteres Especiales y Símbolos
 
 - Copyright: ©
-- Trademark: ™
-- Registered: ®
-- Arrows: ← ↑ → ↓ ↔ ↕
-- Symbols: ★ ☆ ♠ ♣ ♥ ♦
-- Currency: $ € £ ¥
+- Marca Registrada: ™
+- Registrado: ®
+- Flechas: ← ↑ → ↓ ↔ ↕
+- Símbolos: ★ ☆ ♠ ♣ ♥ ♦
+- Moneda: $ € £ ¥
 
-### Buttons
+### Botones
 
-These buttons use your existing color palette and adapt perfectly to light/dark themes. Wrap them in internal or external links if you prefer:
+Estos botones usan tu paleta de colores existente y se adaptan perfectamente a los temas claro/oscuro. Envuélvelos en enlaces internos o externos si lo prefieres:
 
 <div class="btn-group my-8">
-  <a href="https://google.com" class="no-styling no-underline" target="_blank"><button class="btn btn-primary">Primary Action</button></a>
-  <a href="https://google.com" class="no-styling no-underline" target="_blank"><button class="btn btn-secondary">Secondary</button></a>
-    <a href="https://google.com" class="no-styling no-underline" target="_blank"><button class="btn btn-outline">Outlined</button></a>
-      <a href="https://google.com" class="no-styling no-underline" target="_blank"><button class="btn btn-ghost">Subtle</button></a>
+  <a href="https://google.com" class="no-styling no-underline" target="_blank"><button class="btn btn-primary">Acción Primaria</button></a>
+  <a href="https://google.com" class="no-styling no-underline" target="_blank"><button class="btn btn-secondary">Secundaria</button></a>
+    <a href="https://google.com" class="no-styling no-underline" target="_blank"><button class="btn btn-outline">Contorno</button></a>
+      <a href="https://google.com" class="no-styling no-underline" target="_blank"><button class="btn btn-ghost">Sutil</button></a>
 </div>
 
 ```html
 <div class="btn-group-center my-8">
-  <a href="https://google.com" class="no-styling no-underline" target="_blank"><button class="btn btn-primary">Primary Action</button></a>
-  <a href="https://google.com" class="no-styling no-underline" target="_blank"><button class="btn btn-secondary">Secondary</button></a>
-    <a href="https://google.com" class="no-styling no-underline" target="_blank"><button class="btn btn-outline">Outlined</button></a>
-      <a href="https://google.com" class="no-styling no-underline" target="_blank"><button class="btn btn-ghost">Subtle</button></a>
+  <a href="https://google.com" class="no-styling no-underline" target="_blank"><button class="btn btn-primary">Acción Primaria</button></a>
+  <a href="https://google.com" class="no-styling no-underline" target="_blank"><button class="btn btn-secondary">Secundaria</button></a>
+    <a href="https://google.com" class="no-styling no-underline" target="_blank"><button class="btn btn-outline">Contorno</button></a>
+      <a href="https://google.com" class="no-styling no-underline" target="_blank"><button class="btn btn-ghost">Sutil</button></a>
 </div>
 ```
 
 
-## Works with Obsidian
+## Funciona con Obsidian
 
-All of these formatting options should also appear in Obsidian, with some differences depending on the theme you use. 
+Todas estas opciones de formato también deberían aparecer en Obsidian, con algunas diferencias dependiendo del tema que uses.
 
-### Quick Reference
+### Referencia Rápida
 
-- **Bold**: `**text**` or `__text__`
-- **Italic**: `*text*` or `_text_`
-- **Code**: `` `code` ``
-- **Highlight:** `==text==`
-- **Links**: `[text](url)` or `[[wikilink]]`
-- **Images**: `![alt](url)`
-- **Lists**: `-` or `1.` for ordered
-- **Tasks**: `- [ ]` and `- [x]`
-- **Tables**: Use `|` to separate columns
-- **Quotes**: Start lines with `>`
-- **Callouts**: `> [!TYPE]`
-- **Horizontal rule**: `---`
+- **Negrita**: `**texto**` o `__texto__`
+- **Cursiva**: `*texto*` o `_texto_`
+- **Código**: `` `código` ``
+- **Resaltado:** `==texto==`
+- **Enlaces**: `[texto](url)` o `[[wikilink]]`
+- **Imágenes**: `![alt](url)`
+- **Listas**: `-` o `1.` para ordenadas
+- **Tareas**: `- [ ]` y `- [x]`
+- **Tablas**: Usa `|` para separar columnas
+- **Citas**: Inicia líneas con `>`
+- **Callouts**: `> [!TIPO]`
+- **Regla horizontal**: `---`
 
-Further reading: [Obsidian Embeds Demo](posts/obsidian-embeds-demo.md)
+Lectura adicional: [Demo de Embeds de Obsidian](posts/obsidian-embeds-demo.md)

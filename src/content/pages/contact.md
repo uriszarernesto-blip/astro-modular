@@ -1,6 +1,6 @@
 ---
-title: Contact
-description: Contact me.
+title: Contacto
+description: Contáctame.
 noIndex: false
 hideTOC: false
 draft: false
@@ -8,7 +8,7 @@ aliases:
   - contact-me
   - contact-us
 ---
-Send me a message. 
+Envíame un mensaje.
 
 <form   
   name="contact"   
@@ -18,10 +18,10 @@ Send me a message.
   action="/thank-you"  
   class="form-sleek"  
 >  
-  <!-- Hidden honeypot field for spam protection -->  
+  <!-- Campo oculto honeypot para protección contra spam -->  
   <input type="hidden" name="bot-field" />  
     
-  <!-- Hidden form name field (required for Netlify) -->  
+  <!-- Campo oculto de nombre de formulario (requerido para Netlify) -->  
   <input type="hidden" name="form-name" value="contact" />  
     
   <input   
@@ -30,7 +30,7 @@ Send me a message.
     name="name"   
     required   
     class="w-full"   
-    placeholder="Name"  
+    placeholder="Nombre"  
   />  
     
   <input   
@@ -39,7 +39,7 @@ Send me a message.
     name="email"   
     required   
     class="w-full"   
-    placeholder="Email"  
+    placeholder="Correo electrónico"  
   />  
     
   <textarea   
@@ -48,11 +48,10 @@ Send me a message.
     rows="4"   
     required   
     class="w-full"   
-    placeholder="Message"  
+    placeholder="Mensaje"  
   ></textarea>  
     
   <button type="submit" class="btn btn-primary w-full">  
-    Send Message  
+    Enviar Mensaje  
   </button>  
 </form>
-

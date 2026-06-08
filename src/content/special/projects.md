@@ -1,5 +1,5 @@
 ---
-title: Projects
-description: View all related projects.
+title: Proyectos
+description: Ver todos los proyectos relacionados.
 ---
-Related projects.
+Proyectos relacionados.

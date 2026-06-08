@@ -1,55 +1,55 @@
 ---
-title: Installing Obsidian
-description: Simple guide to install Obsidian for your Astro Modular blog
-category: Optional Software
+title: Instalación de Obsidian
+description: Guía simple para instalar Obsidian para tu blog Astro Modular
+category: Software Opcional
 order: 1
 version: 1.0.0
 lastModified: 2026-02-22
 image: "[[attachments/obsidian-cover.png]]"
-imageAlt: Obsidian logo with a black background.
+imageAlt: Logo de Obsidian con fondo negro.
 hideCoverImage: false
 hideTOC: false
 draft: false
 featured: true
 ---
-This guide shows you how to install Obsidian for use with your Astro Modular blog. 
+Esta guía te muestra cómo instalar Obsidian para usarlo con tu blog Astro Modular.
 
-## Download Obsidian
+## Descargar Obsidian
 
-1. Go to [obsidian.md](https://obsidian.md)
-2. Click "Download"
-3. Choose your operating system
+1. Ve a [obsidian.md](https://obsidian.md)
+2. Haz clic en "Download"
+3. Elige tu sistema operativo
 
-## Install
+## Instalar
 
 ### Windows
-1. Run the downloaded `.exe` file
-2. Follow the installation wizard
-3. Launch Obsidian
+1. Ejecuta el archivo `.exe` descargado
+2. Sigue el asistente de instalación
+3. Inicia Obsidian
 
 ### macOS
-1. Open the downloaded `.dmg` file
-2. Drag Obsidian to Applications folder
-3. Launch from Applications
+1. Abre el archivo `.dmg` descargado
+2. Arrastra Obsidian a la carpeta Aplicaciones
+3. Inicia desde Aplicaciones
 
 ### Linux
-1. Extract the downloaded `.AppImage` file
-2. Make it executable: `chmod +x Obsidian-*.AppImage`
-3. Run: `./Obsidian-*.AppImage`
+1. Extrae el archivo `.AppImage` descargado
+2. Hazlo ejecutable: `chmod +x Obsidian-*.AppImage`
+3. Ejecuta: `./Obsidian-*.AppImage`
 
-## First Launch
+## Primer Lanzamiento
 
-1. Open Obsidian
-2. Choose "Open folder as vault"
-3. Select your blog's `src/content` folder (typically, or root)
-4. Click "Open"
+1. Abre Obsidian
+2. Elige "Open folder as vault"
+3. Selecciona la carpeta `src/content` de tu blog (típicamente, o la raíz)
+4. Haz clic en "Open"
 
-## Next Steps
+## Próximos Pasos
 
-Once Obsidian is installed and your vault is open, you can:
-- Write blog posts in markdown
-- Use wikilinks for internal linking
-- Add images and other assets
-- Publish directly to your Astro blog
+Una vez que Obsidian esté instalado y tu bóveda esté abierta, puedes:
+- Escribir posts de blog en markdown
+- Usar wikilinks para enlaces internos
+- Agregar imágenes y otros activos
+- Publicar directamente en tu blog de Astro
 
-That's it! You're ready to start writing.
+¡Eso es todo! Estás listo para comenzar a escribir.

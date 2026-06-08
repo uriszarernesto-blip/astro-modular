@@ -1,6 +1,6 @@
 ---
 title: API
-description: Complete API reference for the Astro Modular theme
+description: Referencia completa de la API para el tema Astro Modular
 category: Astro Modular
 order: 2
 version: 0.8.1
@@ -14,12 +14,12 @@ featured: true
 aliases:
   - api-reference
 ---
-This document provides a complete reference for the Astro Modular theme APIs, utilities, and configuration options. 
+Este documento proporciona una referencia completa para las APIs, utilidades y opciones de configuración del tema Astro Modular.
 
-## Content Collections
+## Colecciones de Contenido
 
-### Posts Collection
-```typescript
+### Colección de Posts
+\`\`\`typescript
 interface PostData {
   title: string;
   description: string;
@@ -34,10 +34,10 @@ interface PostData {
   targetKeyword?: string;
   noIndex?: boolean;
 }
-```
+\`\`\`
 
-### Pages Collection
-```typescript
+### Colección de Páginas
+\`\`\`typescript
 interface PageData {
   title: string;
   description: string;
@@ -49,10 +49,10 @@ interface PageData {
   hideTOC?: boolean;
   noIndex?: boolean;
 }
-```
+\`\`\`
 
-### Projects Collection
-```typescript
+### Colección de Proyectos
+\`\`\`typescript
 interface ProjectData {
   title: string;
   description: string;
@@ -60,7 +60,7 @@ interface ProjectData {
   categories?: string[];
   repositoryUrl?: string;
   demoUrl?: string;
-  status?: string; // Any string value - "completed", "in-progress", "On Hold", etc.
+  status?: string; // Cualquier valor de cadena - "completed", "in-progress", "On Hold", etc.
   image?: string;
   imageAlt?: string;
   hideCoverImage?: boolean;
@@ -69,10 +69,10 @@ interface ProjectData {
   noIndex?: boolean;
   featured?: boolean;
 }
-```
+\`\`\`
 
-### Documentation Collection
-```typescript
+### Colección de Documentación
+\`\`\`typescript
 interface DocumentationData {
   title: string;
   description: string;
@@ -89,30 +89,30 @@ interface DocumentationData {
   showTOC?: boolean;
   featured?: boolean;
 }
-```
+\`\`\`
 
-### Special Collection
-```typescript
+### Colección Especial
+\`\`\`typescript
 interface SpecialData {
   title: string;
   description: string;
   hideTOC?: boolean;
 }
-```
+\`\`\`
 
-**Special Pages:**
-- `home.md` - Homepage blurb content
-- `404.md` - 404 error page content
-- `posts.md` - Posts index page (title, description only)
-- `projects.md` - Projects index page content
-- `docs.md` - Documentation index page content
+**Páginas Especiales:**
+- `home.md` - Contenido del blurb de la página de inicio
+- `404.md` - Contenido de la página de error 404
+- `posts.md` - Página de índice de posts (solo título y descripción)
+- `projects.md` - Contenido de la página de índice de proyectos
+- `docs.md` - Contenido de la página de índice de documentación
 
-## Configuration API
+## API de Configuración
 
-### Site Configuration Interface
-```typescript
+### Interfaz de Configuración del Sitio
+\`\`\`typescript
 interface SiteConfig {
-  // Site Information
+  // Información del Sitio
   site: string;
   title: string;
   description: string;
@@ -121,7 +121,7 @@ interface SiteConfig {
   faviconThemeAdaptive: boolean;
   defaultOgImageAlt: string;
   
-  // Global Settings
+  // Configuración Global
   theme: "minimal" | "oxygen" | "atom" | "ayu" | "catppuccin" | "charcoal" | "dracula" | "everforest" | "flexoki" | "gruvbox" | "macos" | "nord" | "obsidian" | "rose-pine" | "sky" | "solarized" | "things" | "custom";
   customThemeFile?: string;
   availableThemes: "default" | Array<string>;
@@ -153,7 +153,7 @@ interface SiteConfig {
     platform: "netlify" | "vercel" | "github-pages" | "cloudflare-workers";
   };
   
-  // Command Palette
+  // Paleta de Comandos
   commandPalette: {
     enabled: boolean;
     shortcut: string;
@@ -177,7 +177,7 @@ interface SiteConfig {
     };
   };
   
-  // Profile Picture
+  // Foto de Perfil
   profilePicture: {
     enabled: boolean;
     image: string;
@@ -188,7 +188,7 @@ interface SiteConfig {
     style: "circle" | "square" | "none";
   };
   
-  // Navigation
+  // Navegación
   navigation: {
     showNavigation: boolean;
     style: "minimal" | "traditional";
@@ -197,7 +197,7 @@ interface SiteConfig {
     social: Array<{ title: string; url: string; icon: string }>;
   };
   
-  // Home Options
+  // Opciones de Inicio
   homeOptions: {
     featuredPost: {
       enabled: boolean;
@@ -221,7 +221,7 @@ interface SiteConfig {
     };
   };
   
-  // Post Options
+  // Opciones de Posts
   postOptions: {
     postsPerPage: number;
     readingTime: boolean;
@@ -259,16 +259,16 @@ interface SiteConfig {
     };
   };
   
-  // Optional Content Types
+  // Tipos de Contenido Opcionales
   optionalContentTypes: {
     projects: boolean;
     docs: boolean;
   };
 }
-```
+\`\`\`
 
-### Aspect Ratio Types
-```typescript
+### Tipos de Relación de Aspecto
+\`\`\`typescript
 type AspectRatio = 
   | "16:9" 
   | "4:3"
@@ -277,104 +277,104 @@ type AspectRatio =
   | "square"
   | "golden"
   | "custom";
-```
+\`\`\`
 
-## Utility Functions
+## Funciones de Utilidad
 
-### SEO Generation
-```typescript
-// Generate SEO data for posts
+### Generación de SEO
+\`\`\`typescript
+// Generar datos SEO para posts
 generatePostSEO(post: Post, url: string): SEOData
 
-// Generate SEO data for projects
+// Generar datos SEO para proyectos
 generateProjectSEO(project: Project, url: string): SEOData
 
-// Generate SEO data for documentation
+// Generar datos SEO para documentación
 generateDocumentationSEO(doc: Docs, url: string): SEOData
 
-// Generate SEO data for pages
+// Generar datos SEO para páginas
 generatePageSEO(page: Page, url: string): SEOData
-```
+\`\`\`
 
-### Markdown Processing
-```typescript
-// Process markdown content and extract data
+### Procesamiento de Markdown
+\`\`\`typescript
+// Procesar contenido markdown y extraer datos
 processMarkdown(content: string): {
   excerpt: string;
   wordCount: number;
   hasMore: boolean;
 }
 
-// Calculate reading time
+// Calcular tiempo de lectura
 calculateReadingTime(content: string): ReadingTime
 
-// Extract reading time from remark plugin or calculate manually
+// Extraer tiempo de lectura del plugin remark o calcular manualmente
 getReadingTime(remarkData: any, content?: string): ReadingTime | null
 
-// Generate table of contents (async)
+// Generar tabla de contenidos (async)
 generateTOC(headings: Heading[]): Promise<Heading[]>
 
-// Process content data for display (posts, projects, docs, etc.)
+// Procesar datos de contenido para visualización (posts, proyectos, docs, etc.)
 processPost(post: any): Promise<any>
-```
+\`\`\`
 
-### Image Optimization
-```typescript
-// Optimize image path specifically for posts
+### Optimización de Imágenes
+\`\`\`typescript
+// Optimizar ruta de imagen específicamente para posts
 optimizePostImagePath(imagePath: string, postSlug?: string, postId?: string): string
 
-// Generic image optimization function for all content types
+// Función genérica de optimización de imágenes para todos los tipos de contenido
 optimizeContentImagePath(imagePath: string, contentType: string, contentSlug?: string, contentId?: string): string
 
-// Strip Obsidian double bracket syntax from image paths
+// Eliminar sintaxis de doble corchete de Obsidian de las rutas de imágenes
 stripObsidianBrackets(imagePath: string): string
 
-// Get fallback OG image
+// Obtener imagen OG de respaldo
 getDefaultOGImage(): OpenGraphImage
-```
+\`\`\`
 
-### Internal Links Processing
-The theme uses custom remark plugins to handle internal links and embeds.
+### Procesamiento de Enlaces Internos
+El tema usa plugins remark personalizados para manejar enlaces internos y embeds.
 
-```typescript
-// Remark wikilinks processing
+\`\`\`typescript
+// Procesamiento de wikilinks remark
 remarkInternalLinks()
 
-// Obsidian embeds processing
+// Procesamiento de embeds de Obsidian
 remarkObsidianEmbeds()
-```
+\`\`\`
 
-### Theme Management
-```typescript
-// Get theme colors for graph view
+### Gestión de Temas
+\`\`\`typescript
+// Obtener colores del tema para la vista de grafo
 getGraphThemeColors(): GraphThemeColors
 
-// Update theme CSS variables
+// Actualizar variables CSS del tema
 updateThemeCSSVariables(theme: string): Promise<void>
-```
+\`\`\`
 
-## Component Props
+## Props de Componentes
 
-### PostCard Component
-```typescript
+### Componente PostCard
+\`\`\`typescript
 interface PostCardProps {
   post: Post | Project | Docs;
   eager?: boolean;
   showCoverImage?: boolean;
   aspectRatio?: string;
 }
-```
+\`\`\`
 
-### TableOfContents Component
-```typescript
+### Componente TableOfContents
+\`\`\`typescript
 interface TableOfContentsProps {
   headings: Heading[];
   maxDepth?: number;
 }
-```
+\`\`\`
 
-### GiscusComments Component
-```typescript
+### Componente GiscusComments
+\`\`\`typescript
 interface GiscusCommentsProps {
   enabled: boolean;
   repo: string;
@@ -390,12 +390,12 @@ interface GiscusCommentsProps {
   lang: string;
   loading: string;
 }
-```
+\`\`\`
 
-## Type Definitions
+## Definiciones de Tipos
 
-### Core Types
-```typescript
+### Tipos Principales
+\`\`\`typescript
 interface Heading {
   depth: number;
   slug: string;
@@ -427,31 +427,31 @@ interface OpenGraphImage {
   width: number;
   height: number;
 }
-```
+\`\`\`
 
-## Build Process
+## Proceso de Compilación
 
-### Asset Sync
-The theme automatically synchronizes assets from content folders to the public directory during build and development.
+### Sincronización de Activos
+El tema sincroniza automáticamente los activos desde las carpetas de contenido al directorio público durante la compilación y el desarrollo.
 
-### Deployment Platforms
-- **Netlify**: Full support for redirects and forms
-- **Vercel**: Full support for redirects and caching
-- **Cloudflare Workers**: Compatible deployment configuration
-- **GitHub Pages**: Static site deployment support
+### Plataformas de Despliegue
+- **Netlify**: Soporte completo para redirecciones y formularios
+- **Vercel**: Soporte completo para redirecciones y caché
+- **Cloudflare Workers**: Configuración de despliegue compatible
+- **GitHub Pages**: Soporte de despliegue de sitio estático
 
-## Development Tools
+## Herramientas de Desarrollo
 
 ### Scripts
-```bash
-# Development
-pnpm run dev              # Start development server
-pnpm run build            # Build for production
-pnpm run update           # Update theme to latest release (keeps your content)
-pnpm run sync-images      # Sync images from content to public
-pnpm run process-aliases  # Process content aliases
-pnpm run check-images     # Check for missing images
-pnpm run version          # Get theme version
-```
+\`\`\`bash
+# Desarrollo
+pnpm run dev              # Iniciar servidor de desarrollo
+pnpm run build            # Compilar para producción
+pnpm run update           # Actualizar tema a la última versión (mantiene tu contenido)
+pnpm run sync-images      # Sincronizar imágenes de contenido a público
+pnpm run process-aliases  # Procesar aliases de contenido
+pnpm run check-images     # Verificar imágenes faltantes
+pnpm run version          # Obtener versión del tema
+\`\`\`
 
-This API reference provides comprehensive documentation for all aspects of the Astro Modular theme, from content collections to utility functions and component interfaces.
+Esta referencia de API proporciona documentación completa para todos los aspectos del tema Astro Modular, desde colecciones de contenido hasta funciones de utilidad e interfaces de componentes.

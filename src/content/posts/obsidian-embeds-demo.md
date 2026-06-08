@@ -1,13 +1,13 @@
 ---
-title: Obsidian Embeds Demo
+title: Demo de Embeds de Obsidian
 date: 2025-09-09
-description: Demonstration of Obsidian-style embeds.
+description: Demostración de embeds estilo Obsidian.
 tags:
   - obsidian
   - tutorial
-  - formatting
+  - formato
 image: "[[attachments/galaxy.png]]"
-imageAlt: Galaxy
+imageAlt: Galaxia
 imageOG: false
 hideCoverImage: false
 hideTOC: false
@@ -18,45 +18,45 @@ aliases:
   - mermaid-diagram-test
   - mermaid-diagrams
 ---
-### Media embeds
+### Embeds multimedia
 
-### Video Files
+### Archivos de Video
 
-![[attachments/video.mp4|Eye drop video]]
+![[attachments/video.mp4|Video de gotas para los ojos]]
 
-Video files are embedded as HTML5 video players with controls and responsive design.
+Los archivos de video se incrustan como reproductores de video HTML5 con controles y diseño responsivo.
 
-### Audio Files
+### Archivos de Audio
 
 ![[attachments/sound.wav|sound.wav]]
 
-Audio files are embedded as HTML5 audio players with controls and filename display.
+Los archivos de audio se incrustan como reproductores de audio HTML5 con controles y visualización del nombre de archivo.
 
-### PDF Documents
+### Documentos PDF
 
 ![[attachments/document.pdf|document.pdf]]
 
-PDFs are embedded as inline viewers with download links.
+Los PDFs se incrustan como visualizadores en línea con enlaces de descarga.
 
-Use `![[attachments/document.pdf#page=3]]` to select a specific PDF page to display.
+Usa `![[attachments/document.pdf#page=3]]` para seleccionar una página específica del PDF para mostrar.
 
 ## Auto-embeds
 
-### YouTube Videos
+### Videos de YouTube
 
 ![Astro Suite for Obsidian](https://www.youtube.com/watch?v=3zeqJ5tqmaQ)
 
-YouTube videos are automatically embedded with responsive design and optimized settings.
+Los videos de YouTube se incrustan automáticamente con diseño responsivo y configuración optimizada.
 
-### Twitter/X Posts
+### Publicaciones de Twitter/X
 
 ![Why doesn't everyone use Astro? Writing blog posts in markdown is beautiful.](https://x.com/davidvkimball/status/1933196479801536736)
 
-Twitter posts are embedded with theme-aware styling that matches your site's light/dark mode.
+Las publicaciones de Twitter se incrustan con estilo consciente del tema que coincide con el modo claro/oscuro de tu sitio.
 
-## Obsidian bases
+## Bases de Obsidian
 
-You can embed bases with `base` directive syntax:
+Puedes incrustar bases con la sintaxis de directiva `base`:
 
 ```base
 filters:
@@ -86,13 +86,13 @@ formulas:
     )
 properties:
   note.title:
-    displayName: Title
+    displayName: Título
   note.date:
-    displayName: Date
+    displayName: Fecha
   note.pubDate:
-    displayName: Date
+    displayName: Fecha
   formula.Slug:
-    displayName: Path
+    displayName: Ruta
 views:
   - type: table
     name: Posts
@@ -112,7 +112,7 @@ views:
     columnSize:
       note.title: 235
   - type: cards
-    name: Standard Pages
+    name: Páginas Estándar
     filters:
       and:
         - file.folder.startsWith("pages")
@@ -123,7 +123,7 @@ views:
       - property: title
         direction: ASC
   - type: cards
-    name: Special Pages
+    name: Páginas Especiales
     filters:
       and:
         - file.folder.startsWith("special")
@@ -134,7 +134,7 @@ views:
       - property: title
         direction: ASC
   - type: cards
-    name: Projects
+    name: Proyectos
     filters:
       and:
         - file.folder.startsWith("projects")
@@ -148,7 +148,7 @@ views:
     cardSize: 200
     imageAspectRatio: 0.6
   - type: cards
-    name: Documentation
+    name: Documentación
     filters:
       and:
         - file.folder.startsWith("docs")
@@ -161,7 +161,7 @@ views:
     image: note.image
     imageAspectRatio: 0.8
   - type: cards
-    name: All Content
+    name: Todo el Contenido
     order:
       - title
       - formula.Slug
@@ -174,7 +174,7 @@ views:
 
 ```
 
-By adding a `limit` under `views` you can limit the number of items that appear. 
+Al agregar un `limit` bajo `views` puedes limitar el número de elementos que aparecen.
 
 ```base
 views:
@@ -183,7 +183,7 @@ views:
     limit: 2
 ```
 
-This is the syntax:
+Esta es la sintaxis:
 
 ````markdown
 ```base
@@ -194,28 +194,29 @@ views:
 ```
 ````
 
-You can also embed a `.base` as a markdown embed:
+También puedes incrustar un `.base` como un embed de markdown:
 
 ```markdown
 ![](bases/Home.base)
 ```
 
-Or as a wikilinks embed:
+O como un embed de wikilink:
 
 ```markdown
 ![[Home.base]]
 ```
-## Math
 
-This theme includes comprehensive LaTeX math support using KaTeX for fast, client-side rendering. All math works seamlessly in both light and dark themes.
+## Matemáticas
 
-### Inline Math
+Este tema incluye soporte completo de matemáticas LaTeX usando KaTeX para renderizado rápido del lado del cliente. Todas las matemáticas funcionan perfectamente tanto en temas claros como oscuros.
 
-Use single dollar signs for inline math: $E = mc^2$ or $\int_0^{2\pi} d\theta x+e^{-i\theta}$.
+### Matemáticas en Línea
 
-### Display Math
+Usa signos de dólar simples para matemáticas en línea: $E = mc^2$ o $\int_0^{2\pi} d\theta x+e^{-i\theta}$.
 
-Use double dollar signs for centered display math:
+### Matemáticas de Visualización
+
+Usa signos de dólar dobles para matemáticas centradas de visualización:
 
 $$
 \begin{vmatrix}a & b\\
@@ -227,24 +228,24 @@ $$
 f(x) = x^2 + 3x + 2
 $$
 
-### Common Mathematical Notation
+### Notación Matemática Común
 
-#### Fractions and Superscripts
-- Fractions: $\frac{a}{b}$, $\frac{x^2 + 1}{x - 1}$
-- Superscripts: $x^2$, $e^{i\pi} + 1 = 0$
-- Subscripts: $x_1$, $H_2O$
+#### Fracciones y Superíndices
+- Fracciones: $\frac{a}{b}$, $\frac{x^2 + 1}{x - 1}$
+- Superíndices: $x^2$, $e^{i\pi} + 1 = 0$
+- Subíndices: $x_1$, $H_2O$
 
-#### Greek Letters
+#### Letras Griegas
 - $\alpha, \beta, \gamma, \delta, \epsilon, \theta, \lambda, \mu, \pi, \sigma, \phi, \omega$
 - $\Gamma, \Delta, \Theta, \Lambda, \Pi, \Sigma, \Phi, \Omega$
 
-#### Mathematical Symbols
-- Summation: $\sum_{i=1}^{n} x_i$
-- Product: $\prod_{i=1}^{n} x_i$
+#### Símbolos Matemáticos
+- Sumatoria: $\sum_{i=1}^{n} x_i$
+- Producto: $\prod_{i=1}^{n} x_i$
 - Integral: $\int_{-\infty}^{\infty} e^{-x^2} dx = \sqrt{\pi}$
-- Limit: $\lim_{x \to 0} \frac{\sin x}{x} = 1$
+- Límite: $\lim_{x \to 0} \frac{\sin x}{x} = 1$
 
-#### Matrices and Vectors
+#### Matrices y Vectores
 $$
 \begin{pmatrix}
 a & b \\
@@ -261,7 +262,7 @@ cx + dy
 \end{pmatrix}
 $$
 
-#### Complex Equations
+#### Ecuaciones Complejas
 $$
 \nabla \times \vec{E} = -\frac{\partial \vec{B}}{\partial t}
 $$
@@ -270,25 +271,25 @@ $$
 i\hbar\frac{\partial}{\partial t}\Psi(\vec{r},t) = \hat{H}\Psi(\vec{r},t)
 $$
 
-### Math in Callouts
+### Matemáticas en Callouts
 
-Math works perfectly within callouts:
+Las matemáticas funcionan perfectamente dentro de los callouts:
 
-> [!note] Mathematical Proof
-> The Pythagorean theorem states that for a right triangle:
+> [!note] Demostración Matemática
+> El teorema de Pitágoras establece que para un triángulo rectángulo:
 > $$a^2 + b^2 = c^2$$
 > 
-> Where $c$ is the hypotenuse and $a$ and $b$ are the other two sides.
+> Donde $c$ es la hipotenusa y $a$ y $b$ son los otros dos lados.
 
-> [!tip] Integration by Parts
-> The formula for integration by parts is:
+> [!tip] Integración por Partes
+> La fórmula para integración por partes es:
 > $$\int u \, dv = uv - \int v \, du$$
 > 
-> This is particularly useful for integrals involving products of functions.
+> Esto es particularmente útil para integrales que involucran productos de funciones.
 
-### Advanced Mathematical Typesetting
+### Tipografía Matemática Avanzada
 
-#### Aligned Equations
+#### Ecuaciones Alineadas
 $$
 \begin{aligned}
 f(x) &= ax^2 + bx + c \\
@@ -297,102 +298,102 @@ f''(x) &= 2a
 \end{aligned}
 $$
 
-#### Cases and Piecewise Functions
+#### Casos y Funciones por Partes
 $$
 f(x) = \begin{cases}
-x^2 & \text{if } x \geq 0 \\
--x^2 & \text{if } x < 0
+x^2 & \text{si } x \geq 0 \\
+-x^2 & \text{si } x < 0
 \end{cases}
 $$
 
-#### Set Notation
-- Natural numbers: $\mathbb{N} = \{1, 2, 3, \ldots\}$
-- Real numbers: $\mathbb{R}$
-- Complex numbers: $\mathbb{C}$
-- Set union: $A \cup B$
-- Set intersection: $A \cap B$
-- Subset: $A \subseteq B$
+#### Notación de Conjuntos
+- Números naturales: $\mathbb{N} = \{1, 2, 3, \ldots\}$
+- Números reales: $\mathbb{R}$
+- Números complejos: $\mathbb{C}$
+- Unión de conjuntos: $A \cup B$
+- Intersección de conjuntos: $A \cap B$
+- Subconjunto: $A \subseteq B$
 
-### Math with Text
+### Matemáticas con Texto
 
-You can mix math with regular text seamlessly. For example, the quadratic formula is $x = \frac{1}{2}$, which gives us the roots of any quadratic equation $ax^2 + bx + c = 0$.
+Puedes mezclar matemáticas con texto regular de forma fluida. Por ejemplo, la fórmula cuadrática es $x = \frac{1}{2}$, que nos da las raíces de cualquier ecuación cuadrática $ax^2 + bx + c = 0$.
 
-### Obsidian Compatibility
+### Compatibilidad con Obsidian
 
-All math notation works identically in Obsidian and your published blog:
+Toda la notación matemática funciona idénticamente en Obsidian y en tu blog publicado:
 
-- **Inline math**: `$...$` syntax
-- **Display math**: `$$...$$` syntax  
-- **LaTeX commands**: Full support for standard LaTeX math commands
-- **Greek letters**: Use `\alpha`, `\beta`, etc.
-- **Symbols**: Use `\sum`, `\int`, `\infty`, etc. 
+- **Matemáticas en línea**: sintaxis `$...$`
+- **Matemáticas de visualización**: sintaxis `$$...$$`
+- **Comandos LaTeX**: Soporte completo para comandos matemáticos LaTeX estándar
+- **Letras griegas**: Usa `\alpha`, `\beta`, etc.
+- **Símbolos**: Usa `\sum`, `\int`, `\infty`, etc.
 
-## Diagrams
+## Diagramas
 
-This section reproduces some Mermaid diagram examples for convenience. 
+Esta sección reproduce algunos ejemplos de diagramas de Mermaid por conveniencia.
 
-### Flowchart
+### Diagrama de Flujo
 
 ```mermaid
 graph TD
-    A[Start] --> B{Is it?}
-    B -->|Yes| C[OK]
-    C --> D[Rethink]
+    A[Inicio] --> B{¿Lo es?}
+    B -->|Sí| C[OK]
+    C --> D[Repensar]
     D --> B
-    B ---->|No| E[End]
+    B ---->|No| E[Fin]
 ```
 
-### Sequence Diagram
+### Diagrama de Secuencia
 
 ```mermaid
 sequenceDiagram
     participant Alice
     participant Bob
     participant John
-    Alice->>John: Hello John, how are you?
-    loop Healthcheck
-        John->>John: Fight against hypochondria
+    Alice->>John: Hola John, ¿cómo estás?
+    loop Chequeo de salud
+        John->>John: Luchar contra la hipocondría
     end
-    Note right of John: Rational thoughts prevail!
-    John-->>Alice: Great!
-    John->>Bob: How about you?
-    Bob-->>John: Jolly good!
+    Note right of John: ¡Los pensamientos racionales prevalecen!
+    John-->>Alice: ¡Genial!
+    John->>Bob: ¿Y tú?
+    Bob-->>John: ¡Muy bien!
 ```
 
-### Class Diagram
+### Diagrama de Clases
 
 ```mermaid
 classDiagram
     class Animal {
-        +String name
-        +int age
-        +makeSound()
+        +String nombre
+        +int edad
+        +hacerSonido()
     }
     class Dog {
-        +String breed
-        +bark()
+        +String raza
+        +ladrar()
     }
     class Cat {
         +String color
-        +meow()
+        +maullar()
     }
     Animal <|-- Dog
     Animal <|-- Cat
 ```
 
-### State Diagram
+### Diagrama de Estados
 
 ```mermaid
 stateDiagram-v2
-    [*] --> Still
-    Still --> [*]
-    Still --> Moving
-    Moving --> Still
-    Moving --> Crash
-    Crash --> [*]
+    [*] --> Quieto
+    Quieto --> [*]
+    Quieto --> Moviendo
+    Moviendo --> Quieto
+    Moviendo --> Choque
+    Choque --> [*]
 ```
 
-### Entity Relationship Diagram
+### Diagrama Entidad-Relación
 
 ```mermaid
 erDiagram
@@ -401,44 +402,44 @@ erDiagram
     CUSTOMER }|..|{ DELIVERY-ADDRESS : uses
 ```
 
-### User Journey
+### Viaje del Usuario
 
 ```mermaid
 journey
-    title My working day
-    section Go to work
-      Make tea: 5: Me
-      Go upstairs: 3: Me
-      Do work: 1: Me, Cat
-    section Go home
-      Go downstairs: 5: Me
-      Sit down: 5: Me
+    title Mi día de trabajo
+    section Ir al trabajo
+      Hacer té: 5: Yo
+      Subir escaleras: 3: Yo
+      Hacer trabajo: 1: Yo, Gato
+    section Ir a casa
+      Bajar escaleras: 5: Yo
+      Sentarse: 5: Yo
 ```
 
-### Gantt Chart
+### Diagrama de Gantt
 
 ```mermaid
 gantt
-    title A Gantt Diagram
+    title Un Diagrama de Gantt
     dateFormat  YYYY-MM-DD
-    section Section
-    A task           :a1, 2024-01-01, 30d
-    Another task     :after a1  , 20d
-    section Another
-    Task in sec      :2024-01-12  , 12d
-    another task     : 24d
+    section Sección
+    Una tarea           :a1, 2024-01-01, 30d
+    Otra tarea     :after a1  , 20d
+    section Otra
+    Tarea en seg      :2024-01-12  , 12d
+    otra tarea     : 24d
 ```
 
-### Pie Chart
+### Diagrama Circular
 
 ```mermaid
-pie title Pets adopted by volunteers
-    "Dogs" : 386
-    "Cats" : 85
-    "Rats" : 15
+pie title Mascotas adoptadas por voluntarios
+    "Perros" : 386
+    "Gatos" : 85
+    "Ratas" : 15
 ```
 
-### Git Graph
+### Gráfico de Git
 
 ```mermaid
     gitGraph
@@ -454,36 +455,36 @@ pie title Pets adopted by volunteers
        commit
 ```
 
-### Complex Flowchart with Styling
+### Diagrama de Flujo Complejo con Estilo
 
 ```mermaid
 graph TD
-    A[Christmas] -->|Get money| B(Go shopping)
-    B --> C{Let me think}
-    C -->|One| D[Laptop]
-    C -->|Two| E[iPhone]
-    C -->|Three| F[fa:fa-car Car]
+    A[Navidad] -->|Obtener dinero| B(Ir de compras)
+    B --> C{Déjame pensar}
+    C -->|Uno| D[Laptop]
+    C -->|Dos| E[iPhone]
+    C -->|Tres| F[fa:fa-car Auto]
     D --> G[fa:fa-laptop fa:fa-code Laptop]
     E --> H[fa:fa-mobile iPhone]
-    F --> I[fa:fa-car Car]
+    F --> I[fa:fa-car Auto]
 ```
 
 
-### Error Handling Test
+### Prueba de Manejo de Errores
 
-This should show an error state:
+Esto debería mostrar un estado de error:
 
 ```mermaid
 graph TD
-    A[Invalid syntax
+    A[Sintaxis inválida
     B --> C
     INVALID_COMMAND
 ```
 
-### Theme Integration
+### Integración con el Tema
 
-The diagrams should automatically adapt to the current theme (light/dark) and use the theme colors for better integration with the overall design.
+Los diagramas deberían adaptarse automáticamente al tema actual (claro/oscuro) y usar los colores del tema para una mejor integración con el diseño general.
 
-### Responsive Design
+### Diseño Responsivo
 
-All diagrams should be responsive and work well on mobile devices, with proper scaling and overflow handling.
+Todos los diagramas deberían ser responsivos y funcionar bien en dispositivos móviles, con escalado adecuado y manejo de desbordamiento.

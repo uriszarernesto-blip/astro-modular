@@ -1,12 +1,12 @@
 ---
-title: Configuration
-description: Complete guide to setting up, configuring, and customizing your Astro Modular blog theme.
+title: Configuración
+description: Guía completa para configurar, personalizar y adaptar tu tema de blog Astro Modular.
 category: Astro Modular
 order: 1
 version: 0.8.1
 lastModified: 2026-02-22
 image: "[[attachments/astro-modular-configuration.png]]"
-imageAlt: Astro Modular preview, showing different theme and layout options.
+imageAlt: Vista previa de Astro Modular, mostrando diferentes opciones de tema y diseño.
 hideCoverImage: false
 hideTOC: false
 draft: false
@@ -14,77 +14,77 @@ featured: true
 aliases:
   - astro-modular-configuration
 ---
-This comprehensive guide covers everything needed to set up and customize your modular Astro blog, designed for Obsidian users who want to publish content with minimal friction.
+Esta guía completa cubre todo lo necesario para configurar y personalizar tu blog modular de Astro, diseñado para usuarios de Obsidian que quieren publicar contenido con mínima fricción.
 
-## Prerequisites & Setup
+## Requisitos Previos y Configuración
 
-You'll need:
+Necesitarás:
 - Git
-- Basic markdown familiarity
-- Obsidian (optional)
+- Conocimiento básico de markdown
+- Obsidian (opcional)
 
-If you want to build and test locally, you'll need:
+Si quieres compilar y probar localmente, necesitarás:
 - **Node.js 24.13.0+**
-- **pnpm 10.29.3+** (recommended) or npm
+- **pnpm 10.29.3+** (recomendado) o npm
 
-### Installation
+### Instalación
 
 ```bash
-# Install pnpm (if not already installed)
+# Instalar pnpm (si no está instalado)
 npm install -g pnpm
 
-# Install dependencies
+# Instalar dependencias
 pnpm install
 
-# Preview
-pnpm dev # or pnpm preview
-# Available at http://localhost:5000
+# Vista previa
+pnpm dev # o pnpm preview
+# Disponible en http://localhost:5000
 
-# Build for production
+# Compilar para producción
 pnpm build
 ```
 
-## Configuration
+## Configuración
 
-> [!Important] Important
-> If you're using Obsidian, you may be able to skip most of this and just jump in with the Astro Modular Settings Obsidian plugin. It has a wizard that walks you through site setup on startup and lets you tweak and manage practically everything covered here. 
-> 
-> If this applies to you, you can jump right to the [Content Structure](docs/configuration.md#Content%20Structure) section.
+> [!Important] Importante
+> Si estás usando Obsidian, puedes saltarte la mayor parte de esto y simplemente comenzar con el plugin de Obsidian Astro Modular Settings. Tiene un asistente que te guía a través de la configuración del sitio al inicio y te permite ajustar y gestionar prácticamente todo lo que se cubre aquí.
+>
+> Si esto aplica para ti, puedes saltar directamente a la sección [Estructura de Contenido](docs/configuration.md#Estructura%20de%20Contenido).
 
-### Core Settings
+### Configuración Principal
 
-Configure everything in `src/config.ts`. The configuration is organized in sections:
+Configura todo en `src/config.ts`. La configuración está organizada en secciones:
 
 ```typescript
 export const siteConfig = {
-  // Site Information
-  site: 'https://yourdomain.com',
-  title: 'Your Blog Title',
-  description: 'Your blog description',
-  author: 'Your Name',  // Global author for all posts
-  language: 'en',
+  // Información del Sitio
+  site: 'https://tudominio.com',
+  title: 'Título de Tu Blog',
+  description: 'Descripción de tu blog',
+  author: 'Tu Nombre',  // Autor global para todos los posts
+  language: 'es',
   faviconThemeAdaptive: true,
-  defaultOgImageAlt: "Astro Modular logo.",
+  defaultOgImageAlt: "Logo de Astro Modular.",
 }
 ```
 
-## Customization
+## Personalización
 
-### Theme & Layout
+### Tema y Diseño
 
-Select theme and layout options in the config:
+Selecciona opciones de tema y diseño en la configuración:
 
 ```typescript
-// Global Settings
+// Configuración Global
 theme: "oxygen",
-customThemeFile: "custom", 
-availableThemes: "default", // Shows all built-in themes
+customThemeFile: "custom",
+availableThemes: "default", // Muestra todos los temas integrados
 fonts: {
   source: "local",
   families: {
     body: "Inter",
     heading: "Inter",
-    mono: "JetBrains Mono", 
+    mono: "JetBrains Mono",
   },
   display: "swap",
 },
@@ -92,73 +92,73 @@ layout: {
   contentWidth: "45rem",
 },
 tableOfContents: {
-  enabled: true,        // Global TOC toggle for all posts
-  depth: 4,            // Maximum heading depth (2-6, where 2=H2, 3=H3, etc.)
+  enabled: true,        // Toggle global de TOC para todos los posts
+  depth: 4,            // Profundidad máxima de encabezados (2-6, donde 2=H2, 3=H3, etc.)
 },
 footer: {
   enabled: true,
-  content: `© 2025 {author}. Built with Astro Modular.`,
+  content: `© 2025 {author}. Construido con Astro Modular.`,
   showSocialIconsInFooter: true,
 },
-hideScrollBar: false,  // Hide browser scrollbar
-scrollToTop: true,     // Show scroll-to-top button
-featureButton: "mode", // "mode" | "graph" | "theme" | "none" - what the main feature button does
+hideScrollBar: false,  // Ocultar barra de scroll del navegador
+scrollToTop: true,     // Mostrar botón de scroll hacia arriba
+featureButton: "mode", // "mode" | "graph" | "theme" | "none" - qué hace el botón principal
 deployment: {
   platform: "netlify", // "netlify" | "vercel" | "github-pages" | "cloudflare-workers"
 },
 ```
 
-The theme options are currently Oxygen, Minimal, Atom, Ayu, Catppuccin, Charcoal, Dracula, Everforest, Flexoki, Gruvbox, macOS, Nord, Obsidian, Rosé Pine, Sky, Solarized, Things, and Custom. Theme changes are visible in real-time with `pnpm dev`.
+Las opciones de tema son actualmente Oxygen, Minimal, Atom, Ayu, Catppuccin, Charcoal, Dracula, Everforest, Flexoki, Gruvbox, macOS, Nord, Obsidian, Rosé Pine, Sky, Solarized, Things y Custom. Los cambios de tema son visibles en tiempo real con `pnpm dev`.
 
-### Custom Themes
+### Temas Personalizados
 
-You can create your own custom themes by:
+Puedes crear tus propios temas personalizados:
 
-1. **Rename the template**: Rename `src/themes/custom/custom.ts` to whatever you want
-2. **Modify colors**: Update the color scales to match your design
-3. **Update config**: 
-   - Set `theme: "custom"` in `src/config.ts`
-   - Set `customThemeFile: "your-theme-name"` (filename without .ts extension)
-4. **Test**: Use `pnpm dev` to see your theme changes in real-time
+1. **Renombrar la plantilla**: Renombra `src/themes/custom/custom.ts` a lo que quieras
+2. **Modificar colores**: Actualiza las escalas de colores para coincidir con tu diseño
+3. **Actualizar configuración**:
+   - Establece `theme: "custom"` en `src/config.ts`
+   - Establece `customThemeFile: "nombre-de-tu-tema"` (nombre de archivo sin extensión .ts)
+4. **Probar**: Usa `pnpm dev` para ver los cambios de tu tema en tiempo real
 
-The system automatically finds and uses your custom theme!
+¡El sistema automáticamente encuentra y usa tu tema personalizado!
 
-See `src/themes/custom/README.md` for detailed instructions and best practices.
+Consulta `src/themes/custom/README.md` para instrucciones detalladas y mejores prácticas.
 
-### Font Configuration
+### Configuración de Fuentes
 
-Customize fonts for headings, body text, and code with flexible loading options:
+Personaliza fuentes para encabezados, texto del cuerpo y código con opciones de carga flexibles:
 
 ```typescript
 fonts: {
-  source: "local", // "local" for self-hosted fonts, "cdn" for Google Fonts CDN
+  source: "local", // "local" para fuentes auto-hospedadas, "cdn" para Google Fonts CDN
   families: {
-    body: "Inter",      // Body text font family
-    heading: "Inter",   // Heading font family  
-    mono: "JetBrains Mono", // Monospace font family
+    body: "Inter",      // Familia de fuente para texto del cuerpo
+    heading: "Inter",   // Familia de fuente para encabezados
+    mono: "JetBrains Mono", // Familia de fuente monoespaciada
   },
-  display: "swap", // Font loading strategy: "swap", "fallback", or "optional"
+  display: "swap", // Estrategia de carga de fuentes: "swap", "fallback", o "optional"
 }
 ```
 
-**Font Loading Options:**
-- **Local fonts** (`source: "local"`): Self-hosted fonts for better performance and privacy
-- **CDN fonts** (`source: "cdn"`): Google Fonts CDN for unlimited font choices
+**Opciones de Carga de Fuentes:**
+- **Fuentes locales** (`source: "local"`): Fuentes auto-hospedadas para mejor rendimiento y privacidad
+- **Fuentes CDN** (`source: "cdn"`): Google Fonts CDN para opciones de fuentes ilimitadas
 
-**Supported Fonts (Local Mode):**
+**Fuentes Soportadas (Modo Local):**
 - **Sans-Serif**: Inter, Roboto, Open Sans, Lato, Poppins, Source Sans Pro, Nunito, Montserrat
 - **Serif**: Playfair Display, Merriweather, Lora, Crimson Text, PT Serif, Libre Baskerville
 - **Monospace**: Fira Code, JetBrains Mono, Source Code Pro, IBM Plex Mono, Cascadia Code
 
-### Command Palette
+### Paleta de Comandos
 
-The command palette provides instant navigation and search functionality:
+La paleta de comandos proporciona navegación instantánea y funcionalidad de búsqueda:
 
 ```typescript
 commandPalette: {
     enabled: true,
     shortcut: "ctrl+K",
-    placeholder: "Search posts",
+    placeholder: "Buscar posts",
     search: {
       posts: true,
       pages: false,
@@ -171,69 +171,69 @@ commandPalette: {
       social: true,
     },
     quickActions: {
-      enabled: true,        // Enable quick actions section
-      toggleMode: true,     // Show dark/light mode toggle
-      graphView: true,      // Show graph view button
-      changeTheme: true,    // Show theme switcher
+      enabled: true,        // Habilitar sección de acciones rápidas
+      toggleMode: true,     // Mostrar toggle de modo oscuro/claro
+      graphView: true,      // Mostrar botón de vista de grafo
+      changeTheme: true,    // Mostrar selector de tema
     },
 }
 ```
 
-**Features:**
-- **Instant Search**: Press `ctrl+K` (or a different shortcut you define) to search content
-- **Quick Actions**: Theme switching, navigation shortcuts
-- **Customizable**: Change shortcut, placeholder text, and enabled sections
+**Características:**
+- **Búsqueda Instantánea**: Presiona `ctrl+K` (o un atajo diferente que definas) para buscar contenido
+- **Acciones Rápidas**: Cambio de tema, atajos de navegación
+- **Personalizable**: Cambia atajo, texto de marcador de posición y secciones habilitadas
 
-### Profile Picture
+### Foto de Perfil
 
-Add a personal touch with a configurable profile picture:
+Agrega un toque personal con una foto de perfil configurable:
 
 ```typescript
 profilePicture: {
   enabled: true,
-  image: "/profile.jpg",        // Path to your image (place in public/ directory)
-  alt: "Profile picture",       // Alt text for accessibility
-  size: "md",                   // "sm", "md", or "lg"
-  url: "/about",                // Optional URL to link to when clicked
-  placement: "footer",          // "footer" or "header"
-  style: "circle",              // "circle", "square", or "none"
+  image: "/profile.jpg",        // Ruta a tu imagen (colocar en directorio public/)
+  alt: "Foto de perfil",        // Texto alternativo para accesibilidad
+  size: "md",                   // "sm", "md", o "lg"
+  url: "/about",                // URL opcional para enlazar al hacer clic
+  placement: "footer",          // "footer" o "header"
+  style: "circle",              // "circle", "square", o "none"
 }
 ```
 
-### Navigation Configuration
+### Configuración de Navegación
 
-Customize your site's navigation menu and social links:
+Personaliza el menú de navegación de tu sitio y enlaces sociales:
 
 ```typescript
 navigation: {
-  showNavigation: true,           // Show/hide main navigation
-  style: "traditional",           // "minimal" or "traditional" navigation style
-  showMobileMenu: true,           // Show mobile menu toggle
-  pages: [                        // Navigation menu items (NavigationItem[])
+  showNavigation: true,           // Mostrar/ocultar navegación principal
+  style: "traditional",           // Estilo de navegación "minimal" o "traditional"
+  showMobileMenu: true,           // Mostrar toggle de menú móvil
+  pages: [                        // Elementos del menú de navegación (NavigationItem[])
     { title: "Posts", url: "/posts/" },
-    { title: "Projects", url: "/projects/" },
-    { title: "Docs", url: "/docs/" },
-    { title: "About", url: "/about/", children: [...] },
+    { title: "Proyectos", url: "/projects/" },
+    { title: "Documentación", url: "/docs/" },
+    { title: "Acerca de", url: "/about/", children: [...] },
   ],
-  social: [                       // Social media links
-    { title: "GitHub", url: "https://github.com/username", icon: "github" },
-    { title: "X", url: "https://x.com/username", icon: "x-twitter" },
+  social: [                       // Enlaces de redes sociales
+    { title: "GitHub", url: "https://github.com/usuario", icon: "github" },
+    { title: "X", url: "https://x.com/usuario", icon: "x-twitter" },
   ],
 }
 ```
 
-### Homepage Configuration
+### Configuración de la Página de Inicio
 
-The homepage content is controlled by the `homeOptions` section:
+El contenido de la página de inicio se controla por la sección `homeOptions`:
 
-- **Featured Post**: Show latest post or a specific featured post
-- **Recent Posts**: Display recent posts with configurable count
-- **Projects & Docs**: Show featured projects and documentation
-- **Home Blurb**: Control placement or disable completely
+- **Post Destacado**: Mostrar el post más reciente o un post destacado específico
+- **Posts Recientes**: Mostrar posts recientes con cantidad configurable
+- **Proyectos y Documentación**: Mostrar proyectos y documentación destacados
+- **Blurb de Inicio**: Controlar ubicación o deshabilitar completamente
 
-### Post Options
+### Opciones de Posts
 
-Configure post-related features in the `postOptions` section:
+Configura características relacionadas con posts en la sección `postOptions`:
 
 ```typescript
 postOptions: {
@@ -248,8 +248,8 @@ postOptions: {
   graphView: {
     enabled: true,
     showInSidebar: true,
-    maxNodes: 100,               
-    showOrphanedPosts: true,     
+    maxNodes: 100,
+    showOrphanedPosts: true,
   },
   postNavigation: true,
   showPostCardCoverImages: "featured-and-posts",
@@ -258,89 +258,87 @@ postOptions: {
   comments: {
     enabled: false,
     provider: "giscus",
-    // ... other comment settings
+    // ... otras configuraciones de comentarios
   },
 }
 ```
 
-**Table of Contents:**
-Enabling table of contents in the root `tableOfContents` section is a global toggle for all posts. Other content types (pages, projects, etc.) show TOC by default and can be hidden via frontmatter.
+**Tabla de Contenidos:**
+Habilitar la tabla de contenidos en la sección raíz `tableOfContents` es un toggle global para todos los posts. Otros tipos de contenido (páginas, proyectos, etc.) muestran TOC por defecto y pueden ocultarse vía frontmatter.
 
-**Linked Mentions:**
-- `enabled: true` - enable linked mentions section at the end of the page
-- `linkedMentionsCompact: false` - choose between detailed view (default) or compact view
+**Menciones Enlazadas:**
+- `enabled: true` - habilitar sección de menciones enlazadas al final de la página
+- `linkedMentionsCompact: false` - elegir entre vista detallada (predeterminada) o vista compacta
 
-**Cover Image Options:**
-Affects how cover images are displayed on post cards: `"all"`, `"featured"`, `"home"`, `"posts"`, `"featured-and-posts"`, or `"none"`.
+**Opciones de Imagen de Portada:**
+Afecta cómo se muestran las imágenes de portada en las tarjetas de posts: `"all"`, `"featured"`, `"home"`, `"posts"`, `"featured-and-posts"`, o `"none"`.
 
-### Comments System
+### Sistema de Comentarios
 
-The theme includes a Giscus-powered commenting system that uses GitHub Discussions. See the [full guide](docs/configuration.md#Comments%20System) for setup instructions.
+El tema incluye un sistema de comentarios impulsado por Giscus que usa GitHub Discussions. Consulta la [guía completa](docs/configuration.md#Sistema%20de%20Comentarios) para instrucciones de configuración.
 
-## Content Structure
+## Estructura de Contenido
 
 ```
 src/content/
-├── posts/                   # Blog posts
-├── pages/                   # Static pages
-├── special/                 # Special pages (home, 404, etc.)
-├── projects/                # Featured projects
-├── docs/                    # Documentation
-└── .obsidian/               # Obsidian vault setup
+├── posts/                   # Posts del blog
+├── pages/                   # Páginas estáticas
+├── special/                 # Páginas especiales (inicio, 404, etc.)
+├── projects/                # Proyectos destacados
+├── docs/                    # Documentación
+└── .obsidian/               # Configuración de bóveda de Obsidian
 ```
 
-## Writing Content
+## Escribir Contenido
 
 ### Posts
-Create posts in `src/content/posts/`. H1 titles are hardcoded from frontmatter, so content should start with H2.
+Crea posts en `src/content/posts/`. Los títulos H1 están codificados desde el frontmatter, por lo que el contenido debe comenzar con H2.
 
 ```markdown
 ---
-title: "Post Title"
+title: "Título del Post"
 date: 2026-02-22
-description: "A brief description"
-tags: ["tag1", "tag2"]
-image: "cover.jpg"
-imageAlt: "Cover image description"
+description: "Una breve descripción"
+tags: ["etiqueta1", "etiqueta2"]
+image: "portada.jpg"
+imageAlt: "Descripción de la imagen de portada"
 draft: false
 ---
 
-## Start with H2
-Post content here.
+## Comenzar con H2
+Contenido del post aquí.
 ```
 
-### Pages, Projects, & Docs
-All content types support folder-based organization with co-located assets. Use `draft: true` to keep content hidden from production.
+### Páginas, Proyectos y Documentación
+Todos los tipos de contenido soportan organización basada en carpetas con activos co-ubicados. Usa `draft: true` para mantener el contenido oculto de producción.
 
-## Obsidian Integration
+## Integración con Obsidian
 
-### Using the Included Vault
-Open `src/content/` in Obsidian to use the preconfigured vault features:
-- **Astro Composer**: Easily create and manage posts
-- **Minimal Theme**: Optimized for writing
-- **Git Plugin**: Commit and sync directly from Obsidian
+### Usando la Bóveda Incluida
+Abre `src/content/` en Obsidian para usar las características preconfiguradas de la bóveda:
+- **Astro Composer**: Crea y gestiona posts fácilmente
+- **Tema Minimal**: Optimizado para escritura
+- **Plugin Git**: Commit y sync directamente desde Obsidian
 
-Read [the guide](../posts/vault-cms-guide.md) for more detailed information.
+Lee [la guía](../posts/vault-cms-guide.md) para información más detallada.
 
-## Key Features
+## Características Clave
 
-### Command Palette
-Press `ctrl+K` for instant search, quick actions, and theme switching.
+### Paleta de Comandos
+Presiona `ctrl+K` para búsqueda instantánea, acciones rápidas y cambio de tema.
 
-### Internal Linking
-- `[[Post Title|Custom Text]]` - wikilinks (posts only)
-- `[Post Title](posts/post-slug.md)` - standard markdown links
-- **Linked mentions** show post connections automatically.
+### Enlaces Internos
+- `[[Título del Post|Texto Personalizado]]` - wikilinks (solo posts)
+- `[Título del Post](posts/slug-del-post.md)` - enlaces markdown estándar
+- **Menciones enlazadas** muestran conexiones de posts automáticamente.
 
-### Image Optimization
-- **WebP conversion** for performance
-- **Responsive grids** for multiple images
-- **Asset synchronization** copies assets to public directory automatically.
+### Optimización de Imágenes
+- **Conversión a WebP** para rendimiento
+- **Cuadrículas responsivas** para múltiples imágenes
+- **Sincronización de activos** copia activos al directorio público automáticamente.
 
-## Deployment
-Build your static site with `pnpm build`. It generates a production-ready bundle optimized for your chosen platform.
+## Despliegue
+Compila tu sitio estático con `pnpm build`. Genera un paquete listo para producción optimizado para tu plataforma elegida.
 
-## Troubleshooting
-Check image paths, frontmatter syntax, and ensure target posts exist for wikilinks.
-
-Your modular Astro blog is ready for your content!
+## Solución de Problemas
+Verifica las rutas de imágenes, sintaxis de frontmatter y asegúrate de que los posts destino existan para los wikilinks.

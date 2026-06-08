@@ -1,12 +1,12 @@
 ---
-title: SourceTree and Git Setup
-description: Complete guide to setting up SourceTree and Git for your Astro Modular blog
-category: Optional Software
+title: Configuración de SourceTree y Git
+description: Guía completa para configurar SourceTree y Git para tu blog Astro Modular
+category: Software Opcional
 order: 2
 version: 1.0.0
 lastModified: 2024-01-15
 image: "[[sourcetree.png]]"
-imageAlt: SourceTree logo with a blue background.
+imageAlt: Logo de SourceTree con fondo azul.
 hideCoverImage: false
 hideTOC: false
 draft: false
@@ -14,29 +14,29 @@ featured: false
 aliases:
   - sourcetree-and-git
 ---
-This comprehensive guide will walk you through setting up SourceTree and Git for your Astro Modular blog, enabling seamless version control and deployment workflows.
+Esta guía completa te guiará a través de la configuración de SourceTree y Git para tu blog Astro Modular, habilitando flujos de trabajo de control de versiones y despliegue fluidos.
 
-## Prerequisites
+## Requisitos Previos
 
-Before starting, ensure you have:
-- A GitHub account
-- Your Astro Modular blog project ready
-- Basic understanding of version control concepts
+Antes de comenzar, asegúrate de tener:
+- Una cuenta de GitHub
+- Tu proyecto de blog Astro Modular listo
+- Comprensión básica de conceptos de control de versiones
 
-## Step 1: Install Git
+## Paso 1: Instalar Git
 
 ### Windows
-1. Download Git from [git-scm.com](https://git-scm.com/download/win)
-2. Run the installer with default settings
-3. Verify installation: Open Command Prompt and run `git --version`
+1. Descarga Git desde [git-scm.com](https://git-scm.com/download/win)
+2. Ejecuta el instalador con configuración predeterminada
+3. Verifica la instalación: Abre Símbolo del sistema y ejecuta `git --version`
 
 ### macOS
-1. Install Xcode Command Line Tools: `xcode-select --install`
-2. Or download from [git-scm.com](https://git-scm.com/download/mac)
-3. Verify installation: Open Terminal and run `git --version`
+1. Instala Xcode Command Line Tools: `xcode-select --install`
+2. O descarga desde [git-scm.com](https://git-scm.com/download/mac)
+3. Verifica la instalación: Abre Terminal y ejecuta `git --version`
 
 ### Linux
-```bash
+\`\`\`bash
 # Ubuntu/Debian
 sudo apt update
 sudo apt install git
@@ -44,189 +44,189 @@ sudo apt install git
 # CentOS/RHEL
 sudo yum install git
 
-# Verify installation
+# Verificar instalación
 git --version
-```
+\`\`\`
 
-## Step 2: Configure Git
+## Paso 2: Configurar Git
 
-Set up your Git identity:
+Configura tu identidad de Git:
 
-```bash
-git config --global user.name "Your Name"
-git config --global user.email "your.email@example.com"
-```
+\`\`\`bash
+git config --global user.name "Tu Nombre"
+git config --global user.email "tu.email@ejemplo.com"
+\`\`\`
 
-### Optional: Set up SSH keys for GitHub
-1. Generate SSH key: `ssh-keygen -t ed25519 -C "your.email@example.com"`
-2. Add to SSH agent: `ssh-add ~/.ssh/id_ed25519`
-3. Copy public key: `cat ~/.ssh/id_ed25519.pub`
-4. Add to GitHub: Settings → SSH and GPG keys → New SSH key
+### Opcional: Configurar claves SSH para GitHub
+1. Generar clave SSH: `ssh-keygen -t ed25519 -C "tu.email@ejemplo.com"`
+2. Agregar al agente SSH: `ssh-add ~/.ssh/id_ed25519`
+3. Copiar clave pública: `cat ~/.ssh/id_ed25519.pub`
+4. Agregar a GitHub: Settings → SSH and GPG keys → New SSH key
 
-## Step 3: Install SourceTree
+## Paso 3: Instalar SourceTree
 
-### Download and Install
-1. Visit [sourcetreeapp.com](https://www.sourcetreeapp.com/)
-2. Download the free version
-3. Install with default settings
-4. Sign in with your Atlassian account (free)
+### Descargar e Instalar
+1. Visita [sourcetreeapp.com](https://www.sourcetreeapp.com/)
+2. Descarga la versión gratuita
+3. Instala con configuración predeterminada
+4. Inicia sesión con tu cuenta de Atlassian (gratuita)
 
-### First Launch Setup
-1. Choose "I don't have a repository yet"
-2. Connect your GitHub account
-3. Authorize SourceTree to access your repositories
+### Configuración del Primer Lanzamiento
+1. Elige "I don't have a repository yet"
+2. Conecta tu cuenta de GitHub
+3. Autoriza a SourceTree a acceder a tus repositorios
 
-## Step 4: Initialize Your Blog Repository
+## Paso 4: Inicializar tu Repositorio de Blog
 
-### Option A: Create New Repository on GitHub
-1. Go to GitHub.com → New Repository
-2. Name it `your-blog-name`
-3. Make it public or private
-4. Don't initialize with README (we'll do this locally)
+### Opción A: Crear Nuevo Repositorio en GitHub
+1. Ve a GitHub.com → New Repository
+2. Nómbralo `nombre-de-tu-blog`
+3. Hazlo público o privado
+4. No inicialices con README (lo haremos localmente)
 
-### Option B: Use Existing Repository
-If you already have a repository, skip to Step 5.
+### Opción B: Usar Repositorio Existente
+Si ya tienes un repositorio, salta al Paso 5.
 
-## Step 5: Clone Repository in SourceTree
+## Paso 5: Clonar Repositorio en SourceTree
 
-1. Open SourceTree
-2. Click "Clone" button
-3. Enter your repository URL:
-   - HTTPS: `https://github.com/username/your-blog-name.git`
-   - SSH: `git@github.com:username/your-blog-name.git`
-4. Choose local folder for your project
-5. Click "Clone"
+1. Abre SourceTree
+2. Haz clic en el botón "Clone"
+3. Ingresa la URL de tu repositorio:
+   - HTTPS: `https://github.com/usuario/nombre-de-tu-blog.git`
+   - SSH: `git@github.com:usuario/nombre-de-tu-blog.git`
+4. Elige carpeta local para tu proyecto
+5. Haz clic en "Clone"
 
-## Step 6: Set Up Your Astro Blog
+## Paso 6: Configurar tu Blog de Astro
 
-### Copy Your Blog Files
-1. Copy all your Astro Modular files into the cloned repository folder
-2. Ensure you have:
-   - `src/` directory with your content
-   - `package.json` and `pnpm-lock.yaml`
+### Copiar tus Archivos de Blog
+1. Copia todos tus archivos de Astro Modular en la carpeta del repositorio clonado
+2. Asegúrate de tener:
+   - Directorio `src/` con tu contenido
+   - `package.json` y `pnpm-lock.yaml`
    - `astro.config.mjs`
-   - All other necessary files
+   - Todos los demás archivos necesarios
 
-### Initial Commit
-1. In SourceTree, you'll see all your files listed as "Unstaged files"
-2. Click "Stage All" to add all files to staging
-3. Write a commit message: "Initial blog setup"
-4. Click "Commit"
-5. Click "Push" to upload to GitHub
+### Commit Inicial
+1. En SourceTree, verás todos tus archivos listados como "Unstaged files"
+2. Haz clic en "Stage All" para agregar todos los archivos al staging
+3. Escribe un mensaje de commit: "Configuración inicial del blog"
+4. Haz clic en "Commit"
+5. Haz clic en "Push" para subir a GitHub
 
-## Step 7: Configure Deployment
+## Paso 7: Configurar Despliegue
 
-### For Netlify
-1. Go to [netlify.com](https://netlify.com)
-2. Connect your GitHub account
-3. Select your blog repository
-4. Build settings:
-   - Build command: `pnpm run build`
-   - Publish directory: `dist`
-5. Deploy!
+### Para Netlify
+1. Ve a [netlify.com](https://netlify.com)
+2. Conecta tu cuenta de GitHub
+3. Selecciona tu repositorio de blog
+4. Configuración de compilación:
+   - Comando de compilación: `pnpm run build`
+   - Directorio de publicación: `dist`
+5. ¡Despliega!
 
-### For Vercel
-1. Go to [vercel.com](https://vercel.com)
-2. Import your GitHub repository
-3. Framework preset: Astro
-4. Deploy!
+### Para Vercel
+1. Ve a [vercel.com](https://vercel.com)
+2. Importa tu repositorio de GitHub
+3. Preset de framework: Astro
+4. ¡Despliega!
 
-## Step 8: Daily Workflow with SourceTree
+## Paso 8: Flujo de Trabajo Diario con SourceTree
 
-### Making Changes
-1. Edit your blog content in Obsidian or your editor
-2. Open SourceTree
-3. Review changes in the "Working Directory" tab
-4. Stage specific files or "Stage All"
-5. Write descriptive commit message
-6. Click "Commit"
-7. Click "Push" to sync with GitHub
+### Realizar Cambios
+1. Edita el contenido de tu blog en Obsidian o tu editor
+2. Abre SourceTree
+3. Revisa los cambios en la pestaña "Working Directory"
+4. Stage archivos específicos o "Stage All"
+5. Escribe mensaje de commit descriptivo
+6. Haz clic en "Commit"
+7. Haz clic en "Push" para sincronizar con GitHub
 
-### Best Practices
-- **Commit frequently**: Small, focused commits are better
-- **Write clear messages**: "Add new blog post about X" not "Update files"
-- **Pull before pushing**: Always pull latest changes first
-- **Use branches**: Create feature branches for major changes
+### Mejores Prácticas
+- **Commit frecuentemente**: Los commits pequeños y enfocados son mejores
+- **Escribe mensajes claros**: "Agregar nuevo post de blog sobre X" no "Actualizar archivos"
+- **Pull antes de push**: Siempre extrae los últimos cambios primero
+- **Usa branches**: Crea branches de características para cambios importantes
 
-## Step 9: Advanced Git Workflows
+## Paso 9: Flujos de Trabajo Avanzados de Git
 
-### Creating Branches
-1. In SourceTree, click "Branch" → "New Branch"
-2. Name it descriptively: `feature/new-theme` or `fix/typo-correction`
-3. Make your changes
-4. Commit and push the branch
-5. Create Pull Request on GitHub
+### Crear Branches
+1. En SourceTree, haz clic en "Branch" → "New Branch"
+2. Nómbralo descriptivamente: `feature/nuevo-tema` o `fix/correccion-typo`
+3. Realiza tus cambios
+4. Commit y push del branch
+5. Crea Pull Request en GitHub
 
-### Merging Changes
-1. Switch to main branch
-2. Pull latest changes
-3. Merge your feature branch
-4. Delete the feature branch
+### Fusionar Cambios
+1. Cambia al branch principal
+2. Extrae los últimos cambios
+3. Fusiona tu branch de característica
+4. Elimina el branch de característica
 
-### Resolving Conflicts
-1. SourceTree will show conflict markers
-2. Edit files to resolve conflicts
-3. Stage resolved files
-4. Commit the resolution
+### Resolver Conflictos
+1. SourceTree mostrará marcadores de conflicto
+2. Edita archivos para resolver conflictos
+3. Stage archivos resueltos
+4. Commit de la resolución
 
-## Step 10: Backup and Recovery
+## Paso 10: Respaldo y Recuperación
 
-### Regular Backups
-- Your code is automatically backed up on GitHub
-- Consider additional backups of your content
-- Use Git's built-in history for recovery
+### Respaldos Regulares
+- Tu código se respalda automáticamente en GitHub
+- Considera respaldos adicionales de tu contenido
+- Usa el historial incorporado de Git para recuperación
 
-### Recovering from Mistakes
-- **Undo last commit**: Right-click commit → "Reset current branch to this commit"
-- **Revert changes**: Right-click file → "Discard changes"
-- **View history**: Click on any commit to see what changed
+### Recuperarse de Errores
+- **Deshacer último commit**: Clic derecho en commit → "Reset current branch to this commit"
+- **Revertir cambios**: Clic derecho en archivo → "Discard changes"
+- **Ver historial**: Haz clic en cualquier commit para ver qué cambió
 
-## Troubleshooting Common Issues
+## Solución de Problemas Comunes
 
-### Authentication Problems
-- **HTTPS**: Use Personal Access Token instead of password
-- **SSH**: Ensure SSH key is added to GitHub account
+### Problemas de Autenticación
+- **HTTPS**: Usa Personal Access Token en lugar de contraseña
+- **SSH**: Asegúrate de que la clave SSH esté agregada a la cuenta de GitHub
 
-### Merge Conflicts
-- Don't panic! Conflicts are normal
-- Read the conflict markers carefully
-- When in doubt, ask for help
+### Conflictos de Fusión
+- ¡No entres en pánico! Los conflictos son normales
+- Lee los marcadores de conflicto cuidadosamente
+- En caso de duda, pide ayuda
 
-### Large Files
-- Git isn't designed for large binary files
-- Use Git LFS for images and videos
-- Or store assets externally (CDN, etc.)
+### Archivos Grandes
+- Git no está diseñado para archivos binarios grandes
+- Usa Git LFS para imágenes y videos
+- O almacena activos externamente (CDN, etc.)
 
-### Repository Size
-- Use `.gitignore` to exclude unnecessary files
-- Clean up history if repository becomes too large
+### Tamaño del Repositorio
+- Usa `.gitignore` para excluir archivos innecesarios
+- Limpia el historial si el repositorio se vuelve demasiado grande
 
-## Integration with Obsidian
+## Integración con Obsidian
 
-### Git Integration in Obsidian
-1. Install "Obsidian Git" plugin
-2. Configure auto-commit settings
-3. Your Obsidian vault changes will be automatically committed
+### Integración de Git en Obsidian
+1. Instala el plugin "Obsidian Git"
+2. Configura ajustes de auto-commit
+3. Los cambios de tu bóveda de Obsidian se comprometerán automáticamente
 
-### Workflow
-1. Write in Obsidian
-2. Obsidian Git auto-commits changes
-3. SourceTree pulls and pushes to GitHub
-4. Netlify/Vercel auto-deploys
+### Flujo de Trabajo
+1. Escribe en Obsidian
+2. Obsidian Git auto-compromete cambios
+3. SourceTree extrae y empuja a GitHub
+4. Netlify/Vercel auto-despliega
 
-## Next Steps
+## Próximos Pasos
 
-Once you have Git and SourceTree set up:
+Una vez que tengas Git y SourceTree configurados:
 
-1. **Explore SourceTree features**: Learn about stashing, cherry-picking, and rebasing
-2. **Set up CI/CD**: Automate your deployment pipeline
-3. **Collaborate**: Invite others to contribute to your blog
-4. **Backup strategies**: Implement additional backup solutions
+1. **Explora características de SourceTree**: Aprende sobre stashing, cherry-picking y rebasing
+2. **Configura CI/CD**: Automatiza tu pipeline de despliegue
+3. **Colabora**: Invita a otros a contribuir a tu blog
+4. **Estrategias de respaldo**: Implementa soluciones de respaldo adicionales
 
-## Getting Help
+## Obtener Ayuda
 
-- **SourceTree Documentation**: [confluence.atlassian.com](https://confluence.atlassian.com/sourcetreekb)
-- **Git Documentation**: [git-scm.com/doc](https://git-scm.com/doc)
-- **GitHub Help**: [docs.github.com](https://docs.github.com)
+- **Documentación de SourceTree**: [confluence.atlassian.com](https://confluence.atlassian.com/sourcetreekb)
+- **Documentación de Git**: [git-scm.com/doc](https://git-scm.com/doc)
+- **Ayuda de GitHub**: [docs.github.com](https://docs.github.com)
 
-Remember: Git and SourceTree are powerful tools that will make managing your blog much easier. Take time to learn the basics, and don't hesitate to experiment in a test repository first!
+Recuerda: Git y SourceTree son herramientas poderosas que harán que gestionar tu blog sea mucho más fácil. Tómate el tiempo para aprender lo básico, ¡y no dudes en experimentar primero en un repositorio de prueba!

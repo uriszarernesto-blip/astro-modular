@@ -1,6 +1,6 @@
 ---
-title: About
-description: Learn more about Astro Modular and the philosophy behind its design approach.
+title: Acerca de
+description: Conoce más sobre Astro Modular y la filosofía detrás de su enfoque de diseño.
 noIndex: false
 hideTOC: false
 draft: false
@@ -8,38 +8,38 @@ aliases:
   - about-me
   - about-us
 ---
-Welcome to **Astro Modular**, an Astro blog theme template designed for Obsidian users, created by [David V. Kimball](https://davidvkimball.com). This theme turns Obsidian into a powerful CMS for instant blog publishing.
+Bienvenido a **Astro Modular**, una plantilla de tema de blog Astro diseñada para usuarios de Obsidian, creada por [David V. Kimball](https://davidvkimball.com). Este tema convierte Obsidian en un poderoso CMS para publicación instantánea de blogs.
 
-## Philosophy
+## Filosofía
 
-Great content deserves great presentation without complexity. This blog theme is built on four core principles:
+El gran contenido merece una gran presentación sin complejidad. Este tema de blog está construido sobre cuatro principios fundamentales:
 
-### Clarity First
-Content should be the star, not the design. Every element is carefully crafted to enhance readability and focus attention on what matters most - your ideas and writing.
+### Claridad Primero
+El contenido debe ser la estrella, no el diseño. Cada elemento está cuidadosamente elaborado para mejorar la legibilidad y enfocar la atención en lo que más importa - tus ideas y escritura.
 
-### Highly Performant
-Fast loading times and smooth interactions are not optional. Every aspect of this theme has been optimized to deliver exceptional performance across all devices.
+### Alto Rendimiento
+Los tiempos de carga rápidos y las interacciones fluidas no son opcionales. Cada aspecto de este tema ha sido optimizado para ofrecer un rendimiento excepcional en todos los dispositivos.
 
-### Works with Obsidian
-If you use Obsidian, this theme is a natural extension of your workflow. All rich markdown and extended markdown features, including Wikilinks, callouts, and other embedded features, display seamlessly between your vault and published site.
+### Funciona con Obsidian
+Si usas Obsidian, este tema es una extensión natural de tu flujo de trabajo. Todas las características de markdown rico y markdown extendido, incluyendo Wikilinks, callouts y otras características incrustadas, se muestran perfectamente entre tu bóveda y sitio publicado.
 
-### Modular Design
-Every feature can be toggled on or off through a single configuration file. Enable only what you need, keeping your site fast and focused on your specific use case.
-
----
-
-## Pages to Check Out
-
-- [Contact](pages/contact.md) page with a form
-- [Thank You](pages/thank-you.md) page where submitters are directed after a successful submission 
-- [Privacy Policy](pages/privacy-policy.md) page
+### Diseño Modular
+Cada característica puede activarse o desactivarse a través de un único archivo de configuración. Habilita solo lo que necesitas, manteniendo tu sitio rápido y enfocado en tu caso de uso específico.
 
 ---
 
-## Posts to Check Out
-- [[getting-started|Getting Started]]
-- [Astro Suite Vault (Modular) Guide](posts/astro-suite-vault-modular-guide.md) 
+## Páginas para Revisar
+
+- Página de [Contacto](pages/contact.md) con un formulario
+- Página de [Gracias](pages/thank-you.md) donde se dirigen los remitentes después de un envío exitoso
+- Página de [Política de Privacidad](pages/privacy-policy.md)
 
 ---
-![Water droplet](attachments/water.png)
-*Photo by [Herbert Goetsch](https://unsplash.com/@hg_photo?utm_source=Obsidian%20Image%20Inserter%20Plugin&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=Obsidian%20Image%20Inserter%20Plugin&utm_medium=referral)*
+
+## Posts para Revisar
+- [[guia-de-inicio|Guía de Inicio]]
+- [Guía de Bóveda de Astro Suite (Modular)](posts/astro-suite-vault-modular-guide.md)
+
+---
+![Gota de agua](attachments/water.png)
+*Foto de [Herbert Goetsch](https://unsplash.com/@hg_photo?utm_source=Obsidian%20Image%20Inserter%20Plugin&utm_medium=referral) en [Unsplash](https://unsplash.com/?utm_source=Obsidian%20Image%20Inserter%20Plugin&utm_medium=referral)*

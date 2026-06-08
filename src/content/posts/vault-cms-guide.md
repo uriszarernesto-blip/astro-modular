@@ -1,15 +1,14 @@
 ---
-title: Vault CMS Guide
+title: Guía de Vault CMS
 date: 2026-04-29
-description: How to use this Obsidian vault as a content management system.
+description: Cómo usar esta bóveda de Obsidian como sistema de gestión de contenido.
 tags:
   - tutorial
-  - setup
-  - configuration
+  - configuración
   - astro
   - obsidian
 image: "[[attachments/vault-cms-cover.png]]"
-imageAlt: Astro and Obsidian logos stacked vertically with a "+" (plus) sign between them.
+imageAlt: Logos de Astro y Obsidian apilados verticalmente con un signo "+" (más) entre ellos.
 imageOG: true
 hideCoverImage: true
 hideTOC: false
@@ -20,63 +19,63 @@ aliases:
   - astro-suite-obsidian-vault-guide-astro-modular
   - obsidian-vault-guide
 ---
-![Vault CMS logo](attachments/vault-cms-cover.png)
+![Logo de Vault CMS](attachments/vault-cms-cover.png)
 
-## Overview
+## Descripción General
 
-All plugins, key bindings, and the theme can be customized to your liking, but this is what's on by default.
+Todos los plugins, atajos de teclado y el tema pueden personalizarse a tu gusto, pero esto es lo que viene activado por defecto.
 
-## Philosophy 
+## Filosofía
 
-1. Plug-and-play Astro blogging experience. 
-2. Emphasis on customization and modularity. 
-3. Visual parity between backend and frontend.
+1. Experiencia de blogging con Astro plug-and-play.
+2. Énfasis en personalización y modularidad.
+3. Paridad visual entre backend y frontend.
 
-## Default Settings
+## Configuración Predeterminada
 
-1. Markdown links are used in favor of wikilinks.
-2. Default location for new notes is the `posts` folder.
-3. Some core plugins are disabled (details below).
-4. Indentation guides have been disabled.
-5. Inline title has been hidden to prioritize the `title` property.
-6. Custom hotkeys have been set (details below).
-7. Community plugins have been enabled.
+1. Se usan enlaces de Markdown en lugar de wikilinks.
+2. La ubicación predeterminada para nuevas notas es la carpeta `posts`.
+3. Algunos plugins principales están deshabilitados (detalles abajo).
+4. Las guías de indentación han sido deshabilitadas.
+5. El título en línea ha sido ocultado para priorizar la propiedad `title`.
+6. Se han establecido atajos de teclado personalizados (detalles abajo).
+7. Los plugins de la comunidad han sido habilitados.
 
-## Theme
+## Tema
 
-For out-of-the-box customization, [Oxygen](https://github.com/davidvkimball/obsidian-oxygen) theme is used, based on the [Minimal theme system](https://minimal.guide/home). It uses a slick color scheme that's highly customizable. 
+Para personalización inmediata, se usa el tema [Oxygen](https://github.com/davidvkimball/obsidian-oxygen), basado en el [sistema de tema Minimal](https://minimal.guide/home). Usa un esquema de colores elegante que es altamente personalizable.
 
-The [Oxygen Theme Settings](https://github.com/davidvkimball/obsidian-oxygen-settings) plugin is also installed by default, giving you complete control over your experience. You can even define your own color scheme presets. More on that [below](vault-cms-guide.md#Oxygen%20Theme%20Settings%20and%20Zen%20Mode).
+El plugin [Oxygen Theme Settings](https://github.com/davidvkimball/obsidian-oxygen-settings) también está instalado por defecto, dándote control completo sobre tu experiencia. Incluso puedes definir tus propios presets de esquemas de colores. Más sobre eso [abajo](vault-cms-guide.md#Configuración%20del%20Tema%20Oxygen%20y%20Modo%20Zen).
 
-## Important Hotkeys
+## Atajos de Teclado Importantes
 
-Here's a guide for some important hotkeys set especially for this theme:
-- Toggle left side panel: `CTRL + ALT + Z`
-- Toggle right side panel: `CTRL + ALT + X`
-- Toggle tab bar: `CTRL + ALT + S`
-- Navigate back: `ALT + ←`
-- Navigate forward: `ALT + →`
-- Open homepage: `CTRL + M` 
-- Add a new property: `CTRL + ;`
-- Toggle property visibility for current note: `CTRL + ALT + P`
-- Toggle reading view: `CTRL + E`
-- Toggle Editing toolbar: `CTRL + SHIFT + E`
-- Toggle Zen mode: `CTRL + SHIFT + Z`
-- Insert remote image: `CTRL + '`
-- Insert remote image into property: `CTRL + SHIFT + '`
-- Insert callout: `CTRL + SHIFT + C`
-- Rename current content: `CTRL + R` 
-- Open SEO audit: `CTRL + SHIFT + A`
-- Open Terminal: `CTRL + SHIFT + D`
-- Open Astro Modular Settings: `CTRL + SHIFT + ,`
+Aquí hay una guía de algunos atajos de teclado importantes configurados especialmente para este tema:
+- Alternar panel lateral izquierdo: `CTRL + ALT + Z`
+- Alternar panel lateral derecho: `CTRL + ALT + X`
+- Alternar barra de pestañas: `CTRL + ALT + S`
+- Navegar hacia atrás: `ALT + ←`
+- Navegar hacia adelante: `ALT + →`
+- Abrir página de inicio: `CTRL + M`
+- Agregar una nueva propiedad: `CTRL + ;`
+- Alternar visibilidad de propiedades para la nota actual: `CTRL + ALT + P`
+- Alternar vista de lectura: `CTRL + E`
+- Alternar barra de herramientas de edición: `CTRL + SHIFT + E`
+- Alternar modo Zen: `CTRL + SHIFT + Z`
+- Insertar imagen remota: `CTRL + '`
+- Insertar imagen remota en propiedad: `CTRL + SHIFT + '`
+- Insertar callout: `CTRL + SHIFT + C`
+- Renombrar contenido actual: `CTRL + R`
+- Abrir auditoría SEO: `CTRL + SHIFT + A`
+- Abrir Terminal: `CTRL + SHIFT + D`
+- Abrir Astro Modular Settings: `CTRL + SHIFT + ,`
 - Omnisearch: `CTRL + SHIFT + O`
-- Commit and sync git: `CTRL + SHIFT + S`
+- Commit y sync git: `CTRL + SHIFT + S`
 
-If you're on Mac, `CTRL` = `CMD`.
+Si estás en Mac, `CTRL` = `CMD`.
 
-## Plugins 
+## Plugins
 
-Disabled default core plugins: 
+Plugins principales deshabilitados por defecto:
 - Canvas
 - Daily notes
 - Note composer
@@ -84,7 +83,7 @@ Disabled default core plugins:
 - Templates
 - Sync
 
-Community plugins enabled: 
+Plugins de la comunidad habilitados:
 - File Name History
 - Astro Composer
 - Astro Modular Settings
@@ -107,144 +106,144 @@ Community plugins enabled:
 
 ### Astro Modular Settings
 
-The Astro Modular Settings plugin was specifically made for this theme. It has everything you need to easily tweak your blog's features. It edits the project's `config.ts` file, even though it's outside of the Obsidian vault's root directory. 
+El plugin Astro Modular Settings fue hecho específicamente para este tema. Tiene todo lo que necesitas para ajustar fácilmente las características de tu blog. Edita el archivo `config.ts` del proyecto, aunque esté fuera del directorio raíz de la bóveda de Obsidian.
 
-A wizard will open at startup which will lead you through some configuration options. You can disable this pop up if you like. 
+Un asistente se abrirá al inicio que te guiará a través de algunas opciones de configuración. Puedes deshabilitar este popup si lo deseas.
 
-Pretty much anything else you'd possible want to customize is in the settings of the plugin. You can also create your own theme, import and export configs, and a bunch more.
+Prácticamente cualquier otra cosa que quieras personalizar está en la configuración del plugin. También puedes crear tu propio tema, importar y exportar configuraciones, y mucho más.
 
-### Home Base and Bases CMS
+### Home Base y Bases CMS
 
-These plugins work together so your default screen is a `.base` file that's a directory of all of your content, listed in reverse-chronological order. A home icon is pinned to your tab bar, which makes it easy to return to. You can turn this off if you'd like in Home Base's settings. 
+Estos plugins trabajan juntos para que tu pantalla predeterminada sea un archivo `.base` que es un directorio de todo tu contenido, listado en orden cronológico inverso. Un icono de inicio está fijado en tu barra de pestañas, lo que hace fácil volver a él. Puedes desactivar esto si lo deseas en la configuración de Home Base.
 
-Bases CMS lets us treat a grid of content like a content management system. You can select multiple items and do bulk edits, rename content right from that view, or toggle the draft status of an item. You're also able to configure the CMS view and even add new views to your liking. 
+Bases CMS nos permite tratar una cuadrícula de contenido como un sistema de gestión de contenido. Puedes seleccionar múltiples elementos y hacer ediciones masivas, renombrar contenido directamente desde esa vista, o alternar el estado de borrador de un elemento. También puedes configurar la vista de CMS e incluso agregar nuevas vistas a tu gusto.
 
-To edit a view, select the current view on the top left, revealing the list, and then select the right chevron arrow to open up the "configure view" options. Configure your desired properties here. At the very bottom, you can set where new notes are created when the "new" button is clicked on the top right. By default they'll be the same location as the base folder for the content type you're viewing.
+Para editar una vista, selecciona la vista actual en la parte superior izquierda, revelando la lista, y luego selecciona la flecha derecha para abrir las opciones de "configurar vista". Configura las propiedades deseadas aquí. En la parte inferior, puedes establecer dónde se crean nuevas notas cuando se hace clic en el botón "nuevo" en la parte superior derecha. Por defecto, serán la misma ubicación que la carpeta base para el tipo de contenido que estás viendo.
 
-### Astro Composer and File Name History
+### Astro Composer y File Name History
 
-Handy for easily creating new notes as Astro blog posts, pages, projects, or docs. Just create a new note with `CTRL + N`, type in a title in Title case or with special characters, and the note or folder name generated is a kebab-case version of the title without special characters. This is ideal for automating content page slugs. 
+Útil para crear fácilmente nuevas notas como posts, páginas, proyectos o docs de blog de Astro. Simplemente crea una nueva nota con `CTRL + N`, escribe un título en Title case o con caracteres especiales, y el nombre de la nota o carpeta generado es una versión en kebab-case del título sin caracteres especiales. Esto es ideal para automatizar slugs de páginas de contenido.
 
-You can also define and set default properties that can be generated automatically or manually set for any open note as well. The "Standardize properties" command can help set or reorganize any missing properties or tags, especially if you update your properties template down the road.
+También puedes definir y establecer propiedades predeterminadas que pueden generarse automáticamente o establecerse manualmente para cualquier nota abierta. El comando "Standardize properties" puede ayudar a establecer o reorganizar cualquier propiedad o etiqueta faltante, especialmente si actualizas tu plantilla de propiedades en el futuro.
 
-Unlike other themes, you can use wikilinks or standard markdown links, ***without*** having to convert those to internal links for Astro with the "Convert internal links for Astro" command. This theme supports any internal link that works with Obsidian.
+A diferencia de otros temas, puedes usar wikilinks o enlaces estándar de markdown, ***sin*** tener que convertirlos a enlaces internos para Astro con el comando "Convert internal links for Astro". Este tema soporta cualquier enlace interno que funcione con Obsidian.
 
-You can also easily grab links to headings by right clicking one and selecting "Copy Heading Link". 
+También puedes obtener fácilmente enlaces a encabezados haciendo clic derecho en uno y seleccionando "Copy Heading Link".
 
-`CTRL + R` allows you to easily rename blog posts, and note filenames (or parent folders) get updated in kebab-case automatically. When this happens, the old filename will be stored as an alias by default via the File Name History plugin. This means redirects of the old post or page URL will go to the current post's slug, which is configured in Astro. 
+`CTRL + R` te permite renombrar fácilmente posts de blog, y los nombres de archivos de notas (o carpetas padre) se actualizan en kebab-case automáticamente. Cuando esto sucede, el nombre de archivo antiguo se almacenará como un alias por defecto a través del plugin File Name History. Esto significa que las redirecciones de la URL antigua del post o página irán al slug del post actual, que está configurado en Astro.
 
-You can adjust lots of settings including regex for ignoring names (like `Untitled` or a `_` prefix), timeout in seconds to store the name, or looking for changes in the parent folder name as well if you use the folder-based post option.
+Puedes ajustar muchas configuraciones incluyendo regex para ignorar nombres (como `Untitled` o un prefijo `_`), tiempo de espera en segundos para almacenar el nombre, o buscar cambios en el nombre de la carpeta padre también si usas la opción de post basado en carpetas.
 
-Astro Composer also has several useful commands. To open terminal quickly, use the `Open terminal` command. It's been modified for Windows, macOS, and Linux to start terminal in the relevant directory so you can easily do standard package manager commands with `pnpm` or `npm`. It can be activated with `CTRL + SHIFT + D`. 
+Astro Composer también tiene varios comandos útiles. Para abrir la terminal rápidamente, usa el comando `Open terminal`. Ha sido modificado para Windows, macOS y Linux para iniciar la terminal en el directorio relevante para que puedas ejecutar fácilmente comandos estándar de gestor de paquetes con `pnpm` o `npm`. Puede activarse con `CTRL + SHIFT + D`.
 
-You can also launch the `Edit Astro config` command, which will open your `config.ts` file. You can access this if you want, but it's a bit easier to just launch the `Open Astro Modular Settings` command instead. You can also press `CTRL + SHIFT + ,` to open it, or use the conveniently-placed icon next to the traditional Obsidian settings icon (which can be toggled off in Astro Composer's plugin settings if you don't want it there). 
+También puedes lanzar el comando `Edit Astro config`, que abrirá tu archivo `config.ts`. Puedes acceder a esto si quieres, pero es un poco más fácil simplemente lanzar el comando `Open Astro Modular Settings` en su lugar. También puedes presionar `CTRL + SHIFT + ,` para abrirlo, o usar el icono convenientemente ubicado junto al icono de configuración tradicional de Obsidian (que puede desactivarse en la configuración del plugin Astro Composer si no lo quieres allí).
 
-### Oxygen Theme Settings, UI Tweaker, Explorer Focus, and Zen Mode
+### Configuración del Tema Oxygen, UI Tweaker, Explorer Focus y Modo Zen
 
-The Oxygen Theme Settings plugin helps you customize your experience if you use the provided Oxygen Obsidian theme and can help you focus on writing.
+El plugin Oxygen Theme Settings te ayuda a personalizar tu experiencia si usas el tema Oxygen de Obsidian proporcionado y puede ayudarte a concentrarte en la escritura.
 
-You'll notice a wide variety of color scheme options, most of which were included in the [Minimal](https://github.com/kepano/obsidian-minimal) theme upon which Oxygen is based.
+Notarás una amplia variedad de opciones de esquemas de colores, la mayoría de las cuales se incluyeron en el tema [Minimal](https://github.com/kepano/obsidian-minimal) en el cual se basa Oxygen.
 
-Should you desire to hide any of the panels, you can use `CTRL + ALT Z` for the left side panel, `CTRL + ALT + X` for the right side panel, or `CTRL + ALT + S` for the tab bar. Pressing it again will reveal it again. 
+Si deseas ocultar cualquiera de los paneles, puedes usar `CTRL + ALT Z` para el panel lateral izquierdo, `CTRL + ALT + X` para el panel lateral derecho, o `CTRL + ALT + S` para la barra de pestañas. Presionarlo nuevamente lo revelará de nuevo.
 
-UI Tweaker lets you hide and adjust UI elements as well. Open it up and customize it to your liking. 
+UI Tweaker te permite ocultar y ajustar elementos de la interfaz también. Ábrelo y personalízalo a tu gusto.
 
-With the Explorer Focus plugin, you can can simplify your file explorer view to just the directory that's immediately relevant to your currently-open file. Just click the toggle focus button or right click a directory in the file explorer pane to pare down on the number of files and folder you're seeing.
+Con el plugin Explorer Focus, puedes simplificar tu vista del explorador de archivos solo al directorio que es inmediatamente relevante para tu archivo actualmente abierto. Simplemente haz clic en el botón de alternar enfoque o haz clic derecho en un directorio en el panel del explorador de archivos para reducir el número de archivos y carpetas que estás viendo.
 
-Zen Mode offers another quick option to focus on your writing. Pressing `CTRL + SHIFT + Z` will enter Zen mode. When activated, all elements removed except for your content. Use the keystroke again to exit. 
+El Modo Zen ofrece otra opción rápida para concentrarte en tu escritura. Presionar `CTRL + SHIFT + Z` entrará en modo Zen. Cuando se activa, todos los elementos se eliminan excepto tu contenido. Usa la combinación de teclas nuevamente para salir.
 
-If you like, you can install the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin for even more control over your experience.
+Si lo deseas, puedes instalar el plugin [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) para aún más control sobre tu experiencia.
 
 ### Git
 
-With the [Git](https://obsidian.md/plugins?id=obsidian-git) plugin, you can easily publish to your Astro blog without leaving Obsidian. Simply configure with git to enable it. By default, you'll see your current git status and count of files changed (if any) in the status bar on the bottom right.
+Con el plugin [Git](https://obsidian.md/plugins?id=obsidian-git), puedes publicar fácilmente en tu blog de Astro sin salir de Obsidian. Simplemente configura con git para habilitarlo. Por defecto, verás tu estado actual de git y el conteo de archivos cambiados (si los hay) en la barra de estado en la parte inferior derecha.
 
-To publish, you can use `CTRL + SHIFT + S` or click the "commit-and-sync" button on the status bar. Your changes will be committed and pushed to your remote repository automatically. By default it's pinned to the far right of the status bar. You can also re-arrange status bar items to your liking using UI Tweaker.
+Para publicar, puedes usar `CTRL + SHIFT + S` o hacer clic en el botón "commit-and-sync" en la barra de estado. Tus cambios serán comprometidos y empujados a tu repositorio remoto automáticamente. Por defecto está fijado en el extremo derecho de la barra de estado. También puedes reorganizar los elementos de la barra de estado a tu gusto usando UI Tweaker.
 
 ### Image Manager
 
-Quickly drag and drop image files, insert images with a command, or paste images directly from your clipboard. Each works directly in note content or within properties. Pull in images from Unsplash, Pexels, or Pixabay easily with just a few keystrokes. Just use `CTRL + '` to insert a remote image - and immediately set SEO-friendly alt text and a file name. Insert into the designated property with `CTRL + SHIFT + '` 
+Arrastra y suelta rápidamente archivos de imagen, inserta imágenes con un comando, o pega imágenes directamente desde tu portapapeles. Cada uno funciona directamente en el contenido de la nota o dentro de las propiedades. Trae imágenes de Unsplash, Pexels o Pixabay fácilmente con solo algunas pulsaciones de teclas. Simplemente usa `CTRL + '` para insertar una imagen remota - e inmediatamente establece texto alt amigable con SEO y un nombre de archivo. Inserta en la propiedad designada con `CTRL + SHIFT + '`
 
-You can also insert local images with a command - which get converted to local images by default.
+También puedes insertar imágenes locales con un comando - que se convierten a imágenes locales por defecto.
 
-You can add a nice-looking banner on the top of any Markdown file, as long as a valid `image` property is defined. Matches the cover image used in the Bases CMS view by default.
+Puedes agregar un banner de aspecto agradable en la parte superior de cualquier archivo Markdown, siempre que se defina una propiedad `image` válida. Coincide con la imagen de portada usada en la vista de Bases CMS por defecto.
 
 ### Tag Wrangler
 
-Makes managing tabs more useful. Can easily bulk-rename tags or search your content by tags.
+Hace que la gestión de etiquetas sea más útil. Puede renombrar etiquetas masivamente o buscar tu contenido por etiquetas.
 
 ### Property Over File Name
 
-When linking, searching, or displaying notes, you can use the `title` property as its primary label instead of its file name. Using title properties is more helpful visually and semantically for linking, searching, and displaying content, since note file names are actually page slugs in kebab case instead of traditional titles. 
+Al enlazar, buscar o mostrar notas, puedes usar la propiedad `title` como su etiqueta principal en lugar de su nombre de archivo. Usar propiedades de título es más útil visual y semánticamente para enlazar, buscar y mostrar contenido, ya que los nombres de archivo de notas son realmente slugs de página en kebab case en lugar de títulos tradicionales.
 
-When you link to another note, its `title` is automatically set as the hyperlinked text, but you can easily change it to something else after it's been inserted. 
+Cuando enlazas a otra nota, su `title` se establece automáticamente como el texto hiperenlazado, pero puedes cambiarlo fácilmente a otra cosa después de que haya sido insertado.
 
-Tabs display the note's `title` property instead of the file name as well. 
+Las pestañas muestran la propiedad `title` de la nota en lugar del nombre de archivo también.
 
-You can adjust this behavior in Property Over File Name settings.
+Puedes ajustar este comportamiento en la configuración de Property Over File Name.
 
 ### Settings Search
 
-Simply provides a global search option for all settings in Obsidian.
+Simplemente proporciona una opción de búsqueda global para todas las configuraciones en Obsidian.
 
 ### Omnisearch
 
-A powerful search for your entire vault or an individual note. You can search and find notes based on a note's content rather than merely just a note's title. Activate it with `CTRL + SHIFT + O` when the quick switcher (`CTRL + O`) isn't enough.
+Una búsqueda poderosa para toda tu bóveda o una nota individual. Puedes buscar y encontrar notas basándote en el contenido de una nota en lugar de solo el título de una nota. Actívalo con `CTRL + SHIFT + O` cuando el selector rápido (`CTRL + O`) no sea suficiente.
 
 ### SEO
 
-Get a snappy audit of your content for search engine rankings and AI parsing. You can get a quick snapshot of your whole vault or drill down into specific posts. You can configure the settings to turn off checks you don't care about or tweak the logic in the calculations.
+Obtén una auditoría rápida de tu contenido para clasificaciones de motores de búsqueda y análisis de IA. Puedes obtener una instantánea rápida de toda tu bóveda o profundizar en posts específicos. Puedes configurar los ajustes para desactivar verificaciones que no te importan o ajustar la lógica en los cálculos.
 
 ### Editing Toolbar
 
-This adds a WYSIWYG toolbar to Obsidian. Click the "toggle editing toolbar" button (added with UI Tweaker) on the title bar to show or hide it. It's hidden until revealed and completely disabled on mobile by default..
+Esto agrega una barra de herramientas WYSIWYG a Obsidian. Haz clic en el botón "toggle editing toolbar" (agregado con UI Tweaker) en la barra de título para mostrarla u ocultarla. Está oculta hasta que se revela y completamente deshabilitada en móvil por defecto.
 
 ### BRAT
 
-Used to load Astro Modular Settings and the beta plugins that aren't included in the community directory yet. Future versions of this vault will remove BRAT versions in favor of the official releases.
+Usado para cargar Astro Modular Settings y los plugins beta que aún no están incluidos en el directorio de la comunidad. Las versiones futuras de esta bóveda eliminarán las versiones de BRAT en favor de los lanzamientos oficiales.
 
 ### Disable Tabs
 
-This is off by default, but if enabled, opening any new tab replaces the current one only. Especially nice for when you're hiding the tab bar and don't want multiple tabs. If you enable this plugin, you might consider disabling the tab button on mobile and adjusting some of the UI Tweaker settings under the Hider > Navigation section.
+Esto está desactivado por defecto, pero si se habilita, abrir cualquier nueva pestaña reemplaza solo la actual. Especialmente agradable cuando estás ocultando la barra de pestañas y no quieres múltiples pestañas. Si habilitas este plugin, podrías considerar deshabilitar el botón de pestaña en móvil y ajustar algunas de las configuraciones de UI Tweaker bajo la sección Hider > Navigation.
 
 ### Folder Notes
 
-Also off by default, but an option for anyone using a folder-based system of content who might want to simplify their file explorer view. Instead of hunting down the `index.md` or similar file in each folder, each parent folder assumes the name of the content housed within it, and the Markdown file can be opened by simply clicking the folder itself.
+También desactivado por defecto, pero una opción para cualquiera que use un sistema basado en carpetas de contenido que podría querer simplificar su vista del explorador de archivos. En lugar de buscar el archivo `index.md` o similar en cada carpeta, cada carpeta padre asume el nombre del contenido alojado dentro de ella, y el archivo Markdown puede abrirse simplemente haciendo clic en la carpeta misma.
 
-## Mobile 
+## Móvil
 
-### Disabling the Git Plugin
+### Deshabilitar el Plugin de Git
 
-It's recommended to disable the Git plugin on mobile and use something like [Git Sync](https://github.com/ViscousPot/GitSync) for iOS and Android (or [MGit](https://github.com/maks/MGit) just for Android) instead. The Git plugin is notoriously buggy on mobile so it's better to use something else. 
+Se recomienda deshabilitar el plugin de Git en móvil y usar algo como [Git Sync](https://github.com/ViscousPot/GitSync) para iOS y Android (o [MGit](https://github.com/maks/MGit) solo para Android) en su lugar. El plugin de Git es notoriamente problemático en móvil, por lo que es mejor usar otra cosa.
 
-Here's how to disable it: 
+Aquí está cómo deshabilitarlo:
 
-1. On your mobile device, open Obsidian, and open your Astro Modular site's `src/content` folder as a vault. 
-2. Open the left sidebar and open Settings. 
-3. Scroll down to community plugins and tap on Git from the list.
-4. Scroll all the way down and select "Disable on this device".
-5. Restart Obsidian. 
+1. En tu dispositivo móvil, abre Obsidian, y abre la carpeta `src/content` de tu sitio de Astro Modular como una bóveda.
+2. Abre la barra lateral izquierda y abre Configuración.
+3. Desplázate hacia abajo hasta plugins de la comunidad y toca Git de la lista.
+4. Desplázate hasta el final y selecciona "Disable on this device".
+5. Reinicia Obsidian.
 
-This method is recommended rather than merely disabling the plugin, since if you sync with your desktop it will also get disabled there, too. This way it's disabled per-device.
+Este método es recomendado en lugar de simplemente deshabilitar el plugin, ya que si sincronizas con tu escritorio también se deshabilitará allí. De esta manera está deshabilitado por dispositivo.
 
-### Limitations
+### Limitaciones
 
-Aspects of the UI Tweaker plugin and some Image Manager features are disabled on mobile. 
+Aspectos del plugin UI Tweaker y algunas características de Image Manager están deshabilitadas en móvil.
 
-### Customization 
+### Personalización
 
-To tweak the mobile-specific experience on the mobile version of Obsidian, you can use the UI Tweaker plugin's settings and also visit Toolbar and Appearance in settings.
+Para ajustar la experiencia específica de móvil en la versión móvil de Obsidian, puedes usar la configuración del plugin UI Tweaker y también visitar Toolbar y Appearance en configuración.
 
 #### Toolbar
 
-Under the Toolbar settings, you can set the mobile quick action which is triggered by pulling down from the top of the screen by tapping the "Configure" option. 
+Bajo la configuración de Toolbar, puedes establecer la acción rápida de móvil que se activa al deslizar hacia abajo desde la parte superior de la pantalla tocando la opción "Configure".
 
-Below that you can adjust what options are available to you on the mobile toolbar.
+Debajo de eso puedes ajustar qué opciones están disponibles para ti en la barra de herramientas de móvil.
 
-#### Appearance 
+#### Appearance
 
-Under the Appearance settings, locate "Interface" and the "Ribbon menu configuration" option's "Manage" button. You can set your preferred quick access item from the list, and customize which items appear on the ribbon menu. 
+Bajo la configuración de Appearance, localiza "Interface" y el botón "Manage" de la opción "Ribbon menu configuration". Puedes establecer tu elemento de acceso rápido preferido de la lista, y personalizar qué elementos aparecen en el menú de cinta.
 
-### You're All Set
+### Todo Listo
 
-Assuming you have git working on your phone in another capacity, you now have seamless content sync between your desktop, laptop, tablet, and mobile devices.
+Asumiendo que tienes git funcionando en tu teléfono de otra manera, ahora tienes sincronización de contenido fluida entre tu escritorio, laptop, tableta y dispositivos móviles.

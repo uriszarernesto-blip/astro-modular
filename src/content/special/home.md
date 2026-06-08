@@ -1,8 +1,8 @@
 ---
-title: Homepage
+title: Inicio
 description:
 ---
-%%The title and description frontmatter properties are not used for SEO. Set homepageTitle in config.ts for the homepage meta title.%%
-## Thanks for Reading
+%%Las propiedades title y description del frontmatter no se usan para SEO. Configura homepageTitle en config.ts para el meta título de la página de inicio.%%
+## Gracias por Leer
 
-If you're looking for more, check out the [posts](/posts/) page.
+Si buscas más contenido, visita la página de [posts](/posts/).

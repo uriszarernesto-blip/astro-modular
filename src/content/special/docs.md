@@ -1,6 +1,6 @@
 ---
-title: Documentation
-description: Comprehensive guides, tutorials, and reference materials to help you get the most out of this project.
+title: Documentación
+description: Guías completas, tutoriales y materiales de referencia para ayudarte a aprovechar al máximo este proyecto.
 hideTOC: false
 ---
-Find everything you need to understand, use, and contribute to this project. 
+Encuentra todo lo que necesitas para entender, usar y contribuir a este proyecto.

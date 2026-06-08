@@ -1,6 +1,6 @@
 ---
 title: Vault CMS
-description: Use Obsidian as a content management system for your Astro website.
+description: Usa Obsidian como sistema de gestión de contenido para tu sitio web de Astro.
 date: 2025-08-25
 categories:
   - Obsidian
@@ -11,7 +11,7 @@ repositoryUrl:
 projectUrl: https://github.com/davidvkimball/vault-cms
 status: in-progress
 image: "[[glacier.png]]"
-imageAlt: Blue glaciers and mountains.
+imageAlt: Glaciares azules y montañas.
 hideCoverImage: false
 hideTOC: false
 draft: false
@@ -19,92 +19,92 @@ featured: true
 aliases:
   - obsidian-astro-suite
 ---
-## Project Overview
+## Descripción del Proyecto
 
-Vault CMS (formerly Obsidian Astro Suite) is a collection of pre-configured Obsidian vaults designed to seamlessly integrate with Astro static sites. It provides a complete content management solution that bridges the gap between note-taking and web publishing, with three optimized vault options: **Default**, **Minimal**, and **Docs**.
+Vault CMS (anteriormente Obsidian Astro Suite) es una colección de bóvedas de Obsidian preconfiguradas diseñadas para integrarse perfectamente con sitios estáticos de Astro. Proporciona una solución completa de gestión de contenido que cierra la brecha entre la toma de notas y la publicación web, con tres opciones de bóveda optimizadas: **Default**, **Minimal** y **Docs**.
 
-## Philosophy
+## Filosofía
 
-Vault CMS is built on three core principles:
+Vault CMS está construido sobre tres principios fundamentales:
 
-1. **Plug-and-play Astro blogging experience** - Pre-configured vaults ready for immediate use
-2. **Emphasis on customization and modularity** - Flexible configuration for different use cases
-3. **Visual parity between backend and frontend** - Seamless workflow from Obsidian to Astro publishing
+1. **Experiencia de blogging con Astro plug-and-play** - Bóvedas preconfiguradas listas para uso inmediato
+2. **Énfasis en personalización y modularidad** - Configuración flexible para diferentes casos de uso
+3. **Paridad visual entre backend y frontend** - Flujo de trabajo fluido desde Obsidian hasta la publicación en Astro
 
-## Vault Options
+## Opciones de Bóveda
 
 ### Default
-Optimized for general-purpose Astro blogs, configured for the Slate blog theme.
+Optimizado para blogs de Astro de propósito general, configurado para el tema de blog Slate.
 
 ### Minimal
-Optimized for minimal Astro themes, prioritizing visual minimalism and distraction-free writing, configured for the Chiri theme.
+Optimizado para temas minimalistas de Astro, priorizando el minimalismo visual y la escritura sin distracciones, configurado para el tema Chiri.
 
 ### Docs
-Optimized for Starlight and other documentation-focused Astro themes.
+Optimizado para Starlight y otros temas de Astro enfocados en documentación.
 
-## Included Community Plugins
+## Plugins de la Comunidad Incluidos
 
-### Core Content Management
-- **Astro Composer**: Automated post creation and management with kebab-case slug generation
-- **Bases CMS**: CMS-like homepage using Obsidian Bases for content management
-- **Homepage**: Customizable homepage experience
-- **Default New Tab Page**: CMS-like directory view of all blog posts
+### Gestión Central de Contenido
+- **Astro Composer**: Creación y gestión automatizada de posts con generación de slugs en kebab-case
+- **Bases CMS**: Página de inicio tipo CMS usando Obsidian Bases para gestión de contenido
+- **Homepage**: Experiencia de página de inicio personalizable
+- **Default New Tab Page**: Vista de directorio tipo CMS de todos los posts del blog
 
-### Image & Media Management
-- **Image Inserter**: Pull images from Unsplash or other sources with `CTRL + '`
-- **Paste Image Rename**: Automatic kebab-case, SEO-friendly image renaming
-- **Paste Image Into Property**: Insert images directly into frontmatter properties
+### Gestión de Imágenes y Medios
+- **Image Inserter**: Trae imágenes de Unsplash u otras fuentes con `CTRL + '`
+- **Paste Image Rename**: Renombrado automático en kebab-case, amigable con SEO
+- **Paste Image Into Property**: Inserta imágenes directamente en propiedades del frontmatter
 
-### Content Organization
-- **Property Over Filename**: Use `title` property as primary identifier instead of filename
-- **Tag Wrangler**: Bulk tag management and organization
+### Organización de Contenido
+- **Property Over Filename**: Usa la propiedad `title` como identificador principal en lugar del nombre de archivo
+- **Tag Wrangler**: Gestión y organización masiva de etiquetas
 
-### Writing & Editing
-- **Editing Toolbar**: Microsoft Word-style toolbar for markdown editing
-- **SEO**: Content audit tool for search engine optimization
-- **Simple Banner**: Automatic banner display for posts with cover images
+### Escritura y Edición
+- **Editing Toolbar**: Barra de herramientas estilo Microsoft Word para edición de markdown
+- **SEO**: Herramienta de auditoría de contenido para optimización de motores de búsqueda
+- **Simple Banner**: Visualización automática de banner para posts con imágenes de portada
 
-### Theme & Customization
-- **Simple Focus**: Simplify file explorer to relevant directories
-- **Zen Mode**: Full-screen writing mode (`CTRL + SHIFT + Z`)
-- **Status Bar Organizer**: Customize status bar layout
+### Tema y Personalización
+- **Simple Focus**: Simplifica el explorador de archivos a directorios relevantes
+- **Zen Mode**: Modo de escritura a pantalla completa (`CTRL + SHIFT + Z`)
+- **Status Bar Organizer**: Personaliza el diseño de la barra de estado
 
-### Publishing & Workflow
-- **Git**: Optional instant-publish functionality via Git plugin (`CTRL + SHIFT + S`)
-- **Settings Search**: Global search for all Obsidian settings
+### Publicación y Flujo de Trabajo
+- **Git**: Funcionalidad opcional de publicación instantánea a través del plugin Git (`CTRL + SHIFT + S`)
+- **Settings Search**: Búsqueda global para todos los ajustes de Obsidian
 
-## Key Features
+## Características Clave
 
-- **Plug-and-Play Setup**: Pre-configured vaults ready for immediate use with optimized plugins and settings
-- **CMS-Like Homepage**: "Home Base" view showing all posts in reverse-chronological order with bulk editing
-- **Astro Integration**: Seamless workflow from Obsidian to Astro publishing without link conversion
-- **Optimized Hotkeys**: Custom keyboard shortcuts designed for Astro workflows (see [Vault Guide](/posts/vault-cms-guide))
-- **Git Integration**: Optional instant-publish functionality via Git plugin
-- **Visual Parity**: Oxygen theme matches frontend styling for consistent experience
+- **Configuración Plug-and-Play**: Bóvedas preconfiguradas listas para uso inmediato con plugins y ajustes optimizados
+- **Página de Inicio Tipo CMS**: Vista "Home Base" mostrando todos los posts en orden cronológico inverso con edición masiva
+- **Integración con Astro**: Flujo de trabajo fluido desde Obsidian hasta la publicación en Astro sin conversión de enlaces
+- **Atajos Optimizados**: Atajos de teclado personalizados diseñados para flujos de trabajo de Astro (ver [Guía de Vault](/posts/vault-cms-guide))
+- **Integración con Git**: Funcionalidad opcional de publicación instantánea a través del plugin Git
+- **Paridad Visual**: El tema Oxygen coincide con el estilo del frontend para una experiencia consistente
 
-## Default Settings
+## Configuración Predeterminada
 
-- Markdown links used in favor of wikilinks
-- Default location for new notes set per-vault
-- Indentation guides disabled
-- Custom hotkeys optimized for Astro workflows
+- Se usan enlaces de Markdown en lugar de wikilinks
+- Ubicación predeterminada para nuevas notas establecida por bóveda
+- Guías de indentación deshabilitadas
+- Atajos de teclado personalizados optimizados para flujos de trabajo de Astro
 
-## Technical Implementation
+## Implementación Técnica
 
-The suite is built on Obsidian's plugin ecosystem and designed to work with Astro's content collections system. It provides a complete development environment for content creators who want to use Obsidian as their primary writing tool, with seamless integration that requires no link conversion or manual configuration.
+El conjunto está construido sobre el ecosistema de plugins de Obsidian y diseñado para trabajar con el sistema de colecciones de contenido de Astro. Proporciona un entorno de desarrollo completo para creadores de contenido que quieren usar Obsidian como su herramienta principal de escritura, con integración fluida que no requiere conversión de enlaces ni configuración manual.
 
-## Installation & Setup
+## Instalación y Configuración
 
-1. Clone or download your Astro theme of choice
-2. Clone or download Vault CMS repository
-3. Open the folder of the version you want (Default, Minimal, or Docs)
-4. Copy the contents into your Astro project's `src/content` folder
-5. Open Obsidian and select "Open folder as vault", choosing the folder with the `.obsidian` directory
+1. Clona o descarga tu tema de Astro elegido
+2. Clona o descarga el repositorio de Vault CMS
+3. Abre la carpeta de la versión que quieras (Default, Minimal o Docs)
+4. Copia los contenidos en la carpeta `src/content` de tu proyecto de Astro
+5. Abre Obsidian y selecciona "Open folder as vault", eligiendo la carpeta con el directorio `.obsidian`
 
-## Project Status
+## Estado del Proyecto
 
-This project is actively maintained and provides a complete solution for Obsidian-based content management with Astro publishing workflows. The suite is designed to work seamlessly with the above examples and [Astro Modular](https://github.com/davidvkimball/astro-modular) but can be integrated into any Astro project.
+Este proyecto se mantiene activamente y proporciona una solución completa para la gestión de contenido basada en Obsidian con flujos de trabajo de publicación de Astro. El conjunto está diseñado para funcionar perfectamente con los ejemplos anteriores y [Astro Modular](https://github.com/davidvkimball/astro-modular) pero puede integrarse en cualquier proyecto de Astro.
 
 <a href="https://github.com/davidvkimball/vault-cms" class="no-styling no-underline" target="_blank"><button class="btn btn-primary w-full">  
-    View Project  
+    Ver Proyecto  
   </button></a>

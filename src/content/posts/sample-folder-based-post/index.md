@@ -1,44 +1,45 @@
 ---
-title: Sample Folder-Based Post
-description: This is a test post to demonstrate the folder-based approach, which differs from file-based by using an index.md file and a folder name as the slug.
+title: Ejemplo de Post Basado en Carpeta
+description: Este es un post de prueba para demostrar el enfoque basado en carpetas, que difiere del basado en archivos al usar un archivo index.md y el nombre de la carpeta como slug.
 date: 2025-09-08
 tags:
   - astro
-  - folder-based
+  - basado-en-carpetas
 image: "[[cover.png]]"
-imageAlt: A beautiful multi-tiered waterfall cascading into a turquoise lake surrounded by lush green forest.
+imageAlt: Una hermosa cascada de múltiples niveles que cae en un lago turquesa rodeado de un exuberante bosque verde.
 imageOG: false
 hideCoverImage: false
 hideTOC: true
 targetKeyword: ""
 draft: false
 ---
-This is a test post to demonstrate how the folder-based approach works. The folder name `sample-folder-post` should become the slug for this post.
+Este es un post de prueba para demostrar cómo funciona el enfoque basado en carpetas. El nombre de la carpeta `sample-folder-post` debería convertirse en el slug para este post.
 
-## Testing Image References
+## Probando Referencias de Imágenes
 
-Here's an image that should be stored in the same folder:
+Aquí hay una imagen que debería estar almacenada en la misma carpeta:
 
-![Forest.](forest.png)
+![Bosque.](forest.png)
 
-Standard markdown image embed: 
+Embed de imagen con markdown estándar:
 
 ```
-![Forest.](forest.png)
+![Bosque.](forest.png)
 ```
 
-Wikilink image embed: 
+Embed de imagen con wikilink:
 
 ```
 ![[forest.png]]
 ```
 
-Don't worry, the `/post-title/attachment` folder works also. 
+No te preocupes, la carpeta `/post-title/attachment` también funciona.
 
-![Lush forest](attachments/lush-forest.jpg)
-## Benefits of Folder-Based Approach
+![Bosque exuberante](attachments/lush-forest.jpg)
 
-- **Organization**: Keep all post assets in one place
-- **Maintenance**: Easier to manage related files
-- **Clarity**: Clear separation between different posts
-- **Scalability**: Better structure for larger content collections
+## Beneficios del Enfoque Basado en Carpetas
+
+- **Organización**: Mantén todos los activos del post en un solo lugar
+- **Mantenimiento**: Más fácil de gestionar archivos relacionados
+- **Claridad**: Separación clara entre diferentes posts
+- **Escalabilidad**: Mejor estructura para colecciones de contenido más grandes
