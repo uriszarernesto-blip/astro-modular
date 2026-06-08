@@ -185,7 +185,7 @@ export const siteConfig: SiteConfig = {
   // [CONFIG:SITE_URL]
   site: "https://astro-modular.netlify.app",
   // [CONFIG:SITE_TITLE]
-  title: "Astro Modular",
+  title: "MyBrain",
   // [CONFIG:HOMEPAGE_TITLE]
   homepageTitle: "MyBrain",
   // [CONFIG:SITE_DESCRIPTION]
@@ -197,7 +197,7 @@ export const siteConfig: SiteConfig = {
   // [CONFIG:FAVICON_THEME_ADAPTIVE]
   faviconThemeAdaptive: true, // If true, favicon switches between favicon-dark.png and favicon-light.png based on browser's system theme preference. If false, always uses favicon.png
   // [CONFIG:DEFAULT_OG_IMAGE_ALT]
-  defaultOgImageAlt: "Logo de Astro Modular.", // Alt text for the default Open Graph image, public/open-graph.png
+  defaultOgImageAlt: "Logo de MyBrain.", // Alt text for the default Open Graph image, public/open-graph.png
 
   // Global Settings
   // [CONFIG:THEME]
@@ -234,7 +234,7 @@ export const siteConfig: SiteConfig = {
     // [CONFIG:FOOTER_ENABLED]
     enabled: true,
     // [CONFIG:FOOTER_CONTENT]
-    content: `© 2026 {author}. Construido con el tema <a href="https://github.com/davidvkimball/astro-modular" target="_blank">Astro Modular</a> theme.`,
+    content: `Construido con el tema <a href="https://github.com/davidvkimball/astro-modular" target="_blank">Astro Modular</a>.`,
     // [CONFIG:FOOTER_SHOW_SOCIAL_ICONS]
     showSocialIconsInFooter: true,
   },
@@ -322,18 +322,18 @@ export const siteConfig: SiteConfig = {
         children: [
           { title: "Política de Privacidad", url: "/privacy-policy/" }
         ] },
-      { title: "GitHub", url: "https://github.com/davidvkimball/astro-modular" }
+      { title: "GitHub", url: "https://github.com/uriszarernesto-blip/astro-modular" }
     ],
     // [CONFIG:NAVIGATION_SOCIAL]
     social: [
       {
         title: "X",
-        url: "https://x.com/davidvkimball",
+        url: "https://x.com/splitzforx",
         icon: "x-twitter",
       },
       {
         title: "GitHub",
-        url: "https://github.com/davidvkimball",
+        url: "https://github.com/uriszarernesto-blip",
         icon: "github",
       },
     ],
@@ -612,36 +612,36 @@ function validateSiteConfig(config: SiteConfig): { isValid: boolean; errors: str
 
   // Required fields
   if (!config.site || !config.site.startsWith('http')) {
-    errors.push('Site URL is missing or invalid. Please set a complete URL like "https://yourdomain.com" in the site field.');
+    errors.push('La URL del sitio falta o es inválida. Por favor, establece una URL completa como "https://tudominio.com" en el campo site.');
   }
   if (!config.title || config.title.trim() === '') {
-    errors.push('Site title is required and cannot be empty. Set a descriptive title for your blog.');
+    errors.push('El título del sitio es obligatorio y no puede estar vacío. Establece un título descriptivo para tu blog.');
   }
   if (!config.description || config.description.trim() === '') {
-    errors.push('Site description is required and cannot be empty. Set a brief description of your blog.');
+    errors.push('La descripción del sitio es obligatoria y no puede estar vacía. Establece una breve descripción de tu blog.');
   }
   if (!config.author || config.author.trim() === '') {
-    errors.push('Author name is required and cannot be empty. Set your name or the blog author.');
+    errors.push('El nombre del autor es obligatorio y no puede estar vacío. Establece tu nombre o el autor del blog.');
   }
 
   // Theme validation
   const validThemes = ['minimal', 'oxygen', 'atom', 'ayu', 'catppuccin', 'charcoal', 'dracula', 'everforest', 'flexoki', 'gruvbox', 'macos', 'nord', 'obsidian', 'rose-pine', 'sky', 'solarized', 'things', 'custom'];
   if (!validThemes.includes(config.theme)) {
-    errors.push(`Invalid theme selected: "${config.theme}". Choose from: Minimal, Oxygen, Atom, Ayu, Catppuccin, Charcoal, Dracula, Everforest, Flexoki, Gruvbox, macOS, Nord, Obsidian, Rose Pine, Sky, Solarized, or Things. For custom themes, use "custom" and set customThemeFile.`);
+    errors.push(`Tema seleccionado inválido: "${config.theme}". Choose from: Minimal, Oxygen, Atom, Ayu, Catppuccin, Charcoal, Dracula, Everforest, Flexoki, Gruvbox, macOS, Nord, Obsidian, Rose Pine, Sky, Solarized, or Things. For custom themes, use "custom" and set customThemeFile.`);
   }
   if (config.theme === 'custom') {
     if (!config.customThemeFile || config.customThemeFile.trim() === '') {
-      errors.push('Custom theme file is required when theme is set to "custom". Set customThemeFile to the filename (without .ts extension) in src/themes/custom/');
+      errors.push('El archivo de tema personalizado es obligatorio cuando el tema está establecido en "custom". Establece customThemeFile al nombre del archivo (sin extensión .ts) en src/themes/custom/');
     }
   }
 
   // Available themes validation
   if (config.availableThemes !== 'default' && !Array.isArray(config.availableThemes)) {
-    errors.push('availableThemes must be either "default" or an array of theme names.');
+    errors.push('availableThemes debe ser "default" o un array de nombres de temas.');
   }
   if (Array.isArray(config.availableThemes)) {
     if (config.availableThemes.length === 0) {
-      errors.push('availableThemes array cannot be empty. Use "default" to show all built-in themes or specify theme names in the array.');
+      errors.push('El array availableThemes no puede estar vacío. Usa "default" para mostrar todos los temas integrados o especifica nombres de temas en el array.');
     }
     // Note: We can't validate custom theme files exist at build time since they're dynamic
     // The runtime will handle missing custom theme files gracefully
@@ -649,120 +649,120 @@ function validateSiteConfig(config: SiteConfig): { isValid: boolean; errors: str
 
   // Font configuration validation
   if (!['local', 'cdn'].includes(config.fonts.source)) {
-    errors.push(`Font source must be either "local" (self-hosted fonts) or "cdn" (Google Fonts). Current value "${config.fonts.source}" is invalid.`);
+    errors.push(`La fuente de las tipografías debe ser "local" (fuentes auto-hospedadas) o "cdn" (Google Fonts). Valor actual "${config.fonts.source}" is invalid.`);
   }
   if (!config.fonts.families.body || config.fonts.families.body.trim() === '') {
-    errors.push('Body font family is required. Set fonts.families.body to a valid font name like "Inter", "Roboto", or "Open Sans".');
+    errors.push('La familia de fuentes del cuerpo es obligatoria. Establece fonts.families.body a un nombre de fuente válido como "Inter", "Roboto", o "Open Sans".');
   }
   if (!config.fonts.families.heading || config.fonts.families.heading.trim() === '') {
-    errors.push('Heading font family is required. Set fonts.families.heading to a valid font name like "Inter", "Roboto", or "Playfair Display".');
+    errors.push('La familia de fuentes de encabezados es obligatoria. Establece fonts.families.heading a un nombre de fuente válido como "Inter", "Roboto", o "Playfair Display".');
   }
   if (!config.fonts.families.mono || config.fonts.families.mono.trim() === '') {
-    errors.push('Monospace font family is required. Set fonts.families.mono to a valid font name like "JetBrains Mono", "Fira Code", or "Source Code Pro".');
+    errors.push('La familia de fuentes monoespaciada es obligatoria. Establece fonts.families.mono a un nombre de fuente válido como "JetBrains Mono", "Fira Code", o "Source Code Pro".');
   }
   if (!['swap', 'fallback', 'optional'].includes(config.fonts.display)) {
-    errors.push('Font display strategy must be one of: "swap", "fallback", or "optional". Current value is invalid.');
+    errors.push('La estrategia de visualización de fuentes debe ser: "swap", "fallback", u "optional". El valor actual es inválido.');
   }
 
   // Numeric validations
   if (config.postOptions.postsPerPage < 1 || config.postOptions.postsPerPage > 50) {
-    errors.push(`Posts per page must be between 1 and 50. Current value is ${config.postOptions.postsPerPage}. Adjust postOptions.postsPerPage.`);
+    errors.push(`Los posts por página deben estar entre 1 y 50. El valor actual es ${config.postOptions.postsPerPage}. Ajusta postOptions.postsPerPage.`);
   }
   if (config.tableOfContents.depth < 2 || config.tableOfContents.depth > 6) {
-    errors.push(`Table of contents depth must be between 2 and 6 (where 2=H2, 3=H3, etc.). Current value is ${config.tableOfContents.depth}. Adjust tableOfContents.depth.`);
+    errors.push(`La profundidad de la tabla de contenidos debe estar entre 2 y 6 (donde 2=H2, 3=H3, etc.). El valor actual es ${config.tableOfContents.depth}. Ajusta tableOfContents.depth.`);
   }
   if (config.homeOptions.recentPosts.count < 1) {
-    errors.push('Recent posts count must be at least 1. Adjust homeOptions.recentPosts.count.');
+    errors.push('El conteo de posts recientes debe ser al menos 1. Ajusta homeOptions.recentPosts.count.');
   }
   if (config.homeOptions.projects.count < 1) {
-    errors.push('Projects count must be at least 1. Adjust homeOptions.projects.count.');
+    errors.push('El conteo de proyectos debe ser al menos 1. Ajusta homeOptions.projects.count.');
   }
   if (config.homeOptions.docs.count < 1) {
-    errors.push('Documentation count must be at least 1. Adjust homeOptions.docs.count.');
+    errors.push('El conteo de documentación debe ser al menos 1. Ajusta homeOptions.docs.count.');
   }
 
   // Content width validation
   if (!config.layout.contentWidth || !config.layout.contentWidth.match(/^\d+(\.\d+)?(rem|px|em)$/)) {
-    errors.push(`Content width must be a valid CSS length value like "45rem", "800px", or "90em". Current value "${config.layout.contentWidth}" is invalid.`);
+    errors.push(`El ancho del contenido debe ser un valor de longitud CSS válido como "45rem", "800px", o "90em". Valor actual "${config.layout.contentWidth}" is invalid.`);
   }
 
   // Navigation style validation
   if (!['minimal', 'traditional'].includes(config.navigation.style)) {
-    errors.push(`Navigation style must be either "minimal" or "traditional". Current value "${config.navigation.style}" is invalid.`);
+    errors.push(`El estilo de navegación debe ser "minimal" o "traditional". Valor actual "${config.navigation.style}" is invalid.`);
   }
 
   // Cover image options validation
   const validCoverImageOptions = ['all', 'featured', 'home', 'posts', 'featured-and-posts', 'none'];
   if (!validCoverImageOptions.includes(config.postOptions.showPostCardCoverImages)) {
-    errors.push(`Show post card cover images must be one of: "all", "featured", "home", "posts", "featured-and-posts", or "none". Current value "${config.postOptions.showPostCardCoverImages}" is invalid.`);
+    errors.push(`Mostrar imágenes de portada en tarjetas de posts debe ser: "all", "featured", "home", "posts", "featured-and-posts", o "none". Valor actual "${config.postOptions.showPostCardCoverImages}" is invalid.`);
   }
 
   // Aspect ratio validation
   const validAspectRatios = ['16:9', '4:3', '3:2', 'og', 'square', 'golden', 'custom'];
   if (!validAspectRatios.includes(config.postOptions.postCardAspectRatio)) {
-    errors.push(`Post card aspect ratio must be one of: "16:9", "4:3", "3:2", "og", "square", "golden", or "custom". Current value "${config.postOptions.postCardAspectRatio}" is invalid.`);
+    errors.push(`La relación de aspecto de la tarjeta de post debe ser: "16:9", "4:3", "3:2", "og", "square", "golden", o "custom". Valor actual "${config.postOptions.postCardAspectRatio}" is invalid.`);
   }
 
   // Custom aspect ratio validation
   if (config.postOptions.postCardAspectRatio === 'custom') {
     if (!config.postOptions.customPostCardAspectRatio || !config.postOptions.customPostCardAspectRatio.match(/^\d+(\.\d+)?\s*\/\s*\d+(\.\d+)?$/)) {
-      errors.push(`Custom aspect ratio must be provided in format "width / height" (e.g., "2.5 / 1") when postCardAspectRatio is "custom". Current value "${config.postOptions.customPostCardAspectRatio}" is invalid.`);
+      errors.push(`La relación de aspecto personalizada debe proporcionarse en formato "ancho / alto" (ej., "2.5 / 1") cuando postCardAspectRatio es "custom". Valor actual "${config.postOptions.customPostCardAspectRatio}" is invalid.`);
     }
   }
 
   // Home options validation
   if (!['above', 'below', 'none'].includes(config.homeOptions.blurb.placement)) {
-    errors.push(`Home blurb placement must be "above", "below", or "none". Current value "${config.homeOptions.blurb.placement}" is invalid.`);
+    errors.push(`La ubicación del blurb de inicio debe ser "above", "below", o "none". Valor actual "${config.homeOptions.blurb.placement}" is invalid.`);
   }
   
   // Featured post validation
   if (!['latest', 'featured'].includes(config.homeOptions.featuredPost.type)) {
-    errors.push(`Featured post type must be either "latest" or "featured". Current value "${config.homeOptions.featuredPost.type}" is invalid.`);
+    errors.push(`El tipo de post destacado debe ser "latest" o "featured". Valor actual "${config.homeOptions.featuredPost.type}" is invalid.`);
   }
   
   // Only validate slug when type is "featured" - slug is optional when type is "latest"
   if (config.homeOptions.featuredPost.type === 'featured' && (!config.homeOptions.featuredPost.slug || config.homeOptions.featuredPost.slug.trim() === '')) {
-    errors.push('Featured post slug is required when type is "featured". Set homeOptions.featuredPost.slug to the post slug (the part after /posts/ in the URL).');
+    errors.push('El slug del post destacado es obligatorio cuando el tipo es "featured". Establece homeOptions.featuredPost.slug al slug del post (la parte después de /posts/ en la URL).');
   }
 
   // Language validation
   if (!config.language || !config.language.match(/^[a-z]{2}(-[A-Z]{2})?$/)) {
-    errors.push('Language must be a valid language code like "en" or "en-US". Current value is invalid.');
+    errors.push('El idioma debe ser un código de idioma válido como "es" o "es-ES". El valor actual es inválido.');
   }
 
   // Footer validation
   if (typeof config.footer.enabled !== 'boolean') {
-    errors.push('Footer enabled setting must be a boolean value (true or false).');
+    errors.push('La configuración de activación del footer debe ser un valor booleano (true o false).');
   }
   if (config.footer.enabled && (!config.footer.content || config.footer.content.trim() === '')) {
-    errors.push('Footer content is required when footer is enabled. Set footer.content to your footer text.');
+    errors.push('El contenido del footer es obligatorio cuando el footer está activado. Establece footer.content a tu texto de footer.');
   }
   if (typeof config.footer.showSocialIconsInFooter !== 'boolean') {
-    errors.push('Footer social icons setting must be a boolean value (true or false).');
+    errors.push('La configuración de iconos sociales en el footer debe ser un valor booleano (true o false).');
   }
 
   // Profile picture validation
   if (config.profilePicture.enabled) {
     if (!config.profilePicture.image || config.profilePicture.image.trim() === '') {
-      errors.push('Profile picture image path is required when profilePicture.enabled is true. Set profilePicture.image to the path of your image (e.g., "/profile.jpg" in the public/ directory).');
+      errors.push('La ruta de la imagen de perfil es obligatoria cuando profilePicture.enabled es true. Establece profilePicture.image a la ruta de tu imagen (ej., "/profile.jpg" en el directorio public/).');
     }
     if (!config.profilePicture.alt || config.profilePicture.alt.trim() === '') {
-      errors.push('Profile picture alt text is required when profilePicture.enabled is true. Set profilePicture.alt to describe your profile picture for accessibility.');
+      errors.push('El texto alternativo de la imagen de perfil es obligatorio cuando profilePicture.enabled es true. Establece profilePicture.alt para describir tu imagen de perfil para accesibilidad.');
     }
     if (!['sm', 'md', 'lg'].includes(config.profilePicture.size)) {
-      errors.push(`Profile picture size must be "sm" (32px), "md" (48px), or "lg" (64px). Current value "${config.profilePicture.size}" is invalid.`);
+      errors.push(`El tamaño de la imagen de perfil debe ser "sm" (32px), "md" (48px), o "lg" (64px). Valor actual "${config.profilePicture.size}" is invalid.`);
     }
     if (!['footer', 'header'].includes(config.profilePicture.placement)) {
-      errors.push(`Profile picture placement must be "footer" or "header". Current value "${config.profilePicture.placement}" is invalid.`);
+      errors.push(`La ubicación de la imagen de perfil debe ser "footer" o "header". Valor actual "${config.profilePicture.placement}" is invalid.`);
     }
     if (!['circle', 'square', 'none'].includes(config.profilePicture.style)) {
-      errors.push(`Profile picture style must be "circle", "square", or "none". Current value "${config.profilePicture.style}" is invalid.`);
+      errors.push(`El estilo de la imagen de perfil debe ser "circle", "square", o "none". Valor actual "${config.profilePicture.style}" is invalid.`);
     }
         if (config.profilePicture.url && !config.profilePicture.url.startsWith('/') && !config.profilePicture.url.startsWith('http')) {
-          errors.push(`Profile picture URL must be a valid path starting with "/" or "http". Current value "${config.profilePicture.url}" is invalid.`);
+          errors.push(`La URL de la imagen de perfil debe ser una ruta válida que comience con "/" o "http". Valor actual "${config.profilePicture.url}" is invalid.`);
         }
         if (config.profilePicture.url && config.profilePicture.url.trim() === '') {
-          errors.push('Profile picture URL cannot be empty if provided.');
+          errors.push('La URL de la imagen de perfil no puede estar vacía si se proporciona.');
         }
   }
 
@@ -775,7 +775,7 @@ function validateSiteConfig(config: SiteConfig): { isValid: boolean; errors: str
 // Validate configuration on import
 const validation = validateSiteConfig(siteConfig);
 if (!validation.isValid) {
-  throw new Error(`Site configuration is invalid. Please fix the following issues:\n${validation.errors.join('\n')}`);
+  throw new Error(`La configuración del sitio es inválida. Por favor, corrige los siguientes problemas:\n${validation.errors.join('\n')}`);
 }
 
 // Export the configuration as default

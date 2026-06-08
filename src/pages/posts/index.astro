@@ -55,7 +55,7 @@ const allTags = extractTags(sortedPosts);
 // Generate SEO data
 const pageTitle = selectedTag
   ? `Posts tagged "${selectedTag}"`
-  : (postsPageData?.data.title || 'All Posts');
+  : (postsPageData?.data.title || 'Todos los Posts');
 const pageDescription = selectedTag
   ? `All posts tagged with "${selectedTag}"`
   : (postsPageData?.data.description || `Browse all ${totalPosts} posts on ${siteConfig.title}`);
@@ -138,7 +138,7 @@ const pagination = {
               </span>
             </>
           ) : (
-            <>Explore all <strong>{totalPosts}</strong> posts</>
+            <>Explora todos los <strong>{totalPosts}</strong> posts</>
           )}
         </p>
 

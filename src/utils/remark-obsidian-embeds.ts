@@ -310,7 +310,7 @@ export const remarkObsidianEmbeds: Plugin<[], Root> = () => {
 <div class="base-embed base-embed--table" data-base-config='${JSON.stringify(cfg).replace(/'/g, '&apos;')}'>
   <div class="prose w-full overflow-x-auto">
     <div class="rounded-lg border border-primary-200 dark:border-primary-600 p-4 bg-primary-50 dark:bg-primary-800 text-primary-600 dark:text-primary-300">
-      <strong>Loading base…</strong>
+      <strong>Cargando base…</strong>
     </div>
   </div>
 </div>`;
@@ -511,7 +511,7 @@ export const remarkObsidianEmbeds: Plugin<[], Root> = () => {
 <div class="base-embed base-embed--table" data-base-config='${JSON.stringify(cfg).replace(/'/g, '&apos;')}'>
   <div class="prose w-full overflow-x-auto">
     <div class="rounded-lg border border-primary-200 dark:border-primary-600 p-4 bg-primary-50 dark:bg-primary-800 text-primary-600 dark:text-primary-300">
-      <strong>Loading base…</strong>
+      <strong>Cargando base…</strong>
     </div>
   </div>
 </div>`;

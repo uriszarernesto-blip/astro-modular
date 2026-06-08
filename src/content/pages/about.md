@@ -8,7 +8,7 @@ aliases:
   - about-me
   - about-us
 ---
-Bienvenido a **Astro Modular**, una plantilla de tema de blog Astro diseñada para usuarios de Obsidian, creada por [David V. Kimball](https://davidvkimball.com). Este tema convierte Obsidian en un poderoso CMS para publicación instantánea de blogs.
+Bienvenido a Astro Modular, una plantilla de tema de blog Astro diseñada para usuarios de Obsidian, creada por [David V. Kimball](https://davidvkimball.com) y adaptada por [Ernesto Uriszar](https://github.com/uriszarernesto-blip). Este tema convierte Obsidian en un poderoso CMS para publicación instantánea de blogs.
 
 ## Filosofía
 

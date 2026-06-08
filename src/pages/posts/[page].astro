@@ -70,11 +70,11 @@ const allTags = extractTags(posts);
 
 // Generate SEO data
 const pageTitle = selectedTag
-  ? `Posts tagged "${selectedTag}" - Page ${currentPage}`
-  : `All Posts - Page ${currentPage}`;
+  ? `Posts etiquetados "${selectedTag}" - Página ${currentPage}`
+  : `Todos los Posts - Página ${currentPage}`;
 const pageDescription = selectedTag
-  ? `Page ${currentPage} of posts tagged with "${selectedTag}"`
-  : `Page ${currentPage} of all posts on ${siteConfig.title}`;
+  ? `Página ${currentPage} de posts etiquetados con "${selectedTag}"`
+  : `Página ${currentPage} de todos los posts en ${siteConfig.title}`;
 
 const seoData = {
   title: `${pageTitle} | ${siteConfig.title}`,
@@ -102,9 +102,9 @@ const pagination = {
         <div class="flex items-start justify-between mb-3">
           <h1 class="text-lg font-bold text-primary-900 dark:text-primary-50">
             {selectedTag ? (
-              <>Posts tagged "{selectedTag}"</>
+              <>Posts etiquetados "{selectedTag}"</>
             ) : (
-              <>All Posts</>
+              <>Todos los Posts</>
             )}
           </h1>
           <div class="flex items-center space-x-2">
@@ -178,7 +178,7 @@ const pagination = {
               </p>
               <div class="space-x-4">
                 <a href="/posts" class="btn-secondary">
-                  View All Posts
+                  View Todos los Posts
                 </a>
                 {currentPage > 1 && (
                   <a href={pagination.prevUrl} class="btn-outline">

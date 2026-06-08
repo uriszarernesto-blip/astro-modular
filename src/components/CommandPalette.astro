@@ -11,7 +11,7 @@ import Icon from './Icon.astro';
   window.getThemeDisplayName = getThemeDisplayName;
 </script>
 
-<!-- Command Palette Overlay -->
+<!-- Paleta de Comandos Overlay -->
 <div 
   id="command-palette-overlay" 
   class="fixed inset-0 z-50 hidden bg-black/50 backdrop-blur-sm animate-fade-in"
@@ -24,7 +24,7 @@ import Icon from './Icon.astro';
       <!-- Header -->
       <div class="flex items-center justify-between p-4 border-b border-primary-200 dark:border-primary-700">
         <h2 id="command-palette-title" class="text-lg font-semibold text-primary-900 dark:text-primary-50">
-          Command Palette
+          Paleta de Comandos
         </h2>
         <button 
           id="command-palette-close"
@@ -62,7 +62,7 @@ import Icon from './Icon.astro';
         <!-- Loading state -->
         <div id="command-palette-loading" class="hidden p-4 text-center">
           <div class="inline-flex items-center justify-center space-x-2 text-primary-500 dark:text-primary-400">
-            <span>Searching...</span>
+            <span>Buscando...</span>
             <div class="animate-spin rounded-full h-4 w-4 border-2 border-primary-300 dark:border-primary-600 border-t-highlight-500"></div>
           </div>
         </div>
@@ -76,14 +76,14 @@ import Icon from './Icon.astro';
 
         <!-- Default items (shown when no search) -->
         <div id="command-palette-default" class="divide-y divide-primary-200 dark:divide-primary-700">
-          <!-- Quick Actions -->
+          <!-- Acciones Rápidas -->
           {siteConfig.commandPalette.sections.quickActions && siteConfig.commandPalette.quickActions.enabled && 
            (siteConfig.commandPalette.quickActions.toggleMode || 
             siteConfig.commandPalette.quickActions.graphView || 
             siteConfig.commandPalette.quickActions.changeTheme) && (
             <div class="p-2">
               <div class="px-3 py-2 text-xs font-medium text-primary-500 dark:text-primary-400 uppercase tracking-wide">
-                Quick Actions
+                Acciones Rápidas
               </div>
               {siteConfig.commandPalette.quickActions.toggleMode && (
                 <button 
@@ -91,7 +91,7 @@ import Icon from './Icon.astro';
                   class="w-full flex items-center space-x-3 px-3 py-2 text-left hover:bg-primary-50 dark:hover:bg-primary-800 rounded-lg transition-colors group"
                 >
                   <Icon name="sun-moon" class="w-4 h-4 text-primary-500 dark:text-primary-400 group-hover:text-highlight-500" />
-                  <span class="text-primary-900 dark:text-primary-50">Toggle Light/Dark Mode</span>
+                  <span class="text-primary-900 dark:text-primary-50">Cambiar Modo Claro/Oscuro</span>
                 </button>
               )}
               
@@ -101,7 +101,7 @@ import Icon from './Icon.astro';
                   class="w-full flex items-center space-x-3 px-3 py-2 text-left hover:bg-primary-50 dark:hover:bg-primary-800 rounded-lg transition-colors group"
                 >
                   <Icon name="git-fork" class="w-4 h-4 text-primary-500 dark:text-primary-400 group-hover:text-highlight-500" />
-                  <span class="text-primary-900 dark:text-primary-50">Graph View</span>
+                  <span class="text-primary-900 dark:text-primary-50">Vista de Grafo</span>
                 </button>
               )}
               
@@ -111,17 +111,17 @@ import Icon from './Icon.astro';
                   class="w-full flex items-center space-x-3 px-3 py-2 text-left hover:bg-primary-50 dark:hover:bg-primary-800 rounded-lg transition-colors group"
                 >
                   <Icon name="palette" class="w-4 h-4 text-primary-500 dark:text-primary-400 group-hover:text-highlight-500" />
-                  <span class="text-primary-900 dark:text-primary-50">Change Theme</span>
+                  <span class="text-primary-900 dark:text-primary-50">Cambiar Tema</span>
                 </button>
               )}
             </div>
           )}
 
-          <!-- Pages -->
+          <!-- Páginas -->
           {siteConfig.commandPalette.sections.pages && siteConfig.navigation.pages.length > 0 && (
             <div class="p-2">
               <div class="px-3 py-2 text-xs font-medium text-primary-500 dark:text-primary-400 uppercase tracking-wide">
-                Pages
+                Páginas
               </div>
               {siteConfig.navigation.pages.map(page => {
                 const hasChildren = page.children && page.children.length > 0;
@@ -227,7 +227,7 @@ import Icon from './Icon.astro';
       <!-- Footer -->
       <div class="p-3 border-t border-primary-200 dark:border-primary-700 bg-primary-50 dark:bg-primary-800 rounded-b-xl">
         <div class="flex items-center justify-between text-xs text-primary-500 dark:text-primary-400">
-          <span>Use ↑↓ to navigate, ↵ to select, ESC to close</span>
+          <span>Usa ↑↓ para navegar, ↵ para seleccionar, ESC para cerrar</span>
           <!-- <span>Press <kbd class="px-1 py-0.5 bg-white dark:bg-primary-700 rounded border">{siteConfig.commandPalette.shortcut.replace('ctrl', '⌘').replace('+', '').toUpperCase()}</kbd> to return</span> -->
         </div>
       </div>
@@ -247,7 +247,7 @@ import Icon from './Icon.astro';
     tags?: string[]; // Tags for posts
   }
 
-  // Command Palette Class Definition
+  // Paleta de Comandos Class Definition
   class CommandPalette {
     private overlay: HTMLElement;
     private input: HTMLInputElement;
@@ -881,7 +881,7 @@ import Icon from './Icon.astro';
           // Format section titles
           const sectionTitles = {
             posts: 'Posts',
-            pages: 'Pages', 
+            pages: 'Páginas', 
             projects: 'Projects',
             docs: 'Documentation'
           };

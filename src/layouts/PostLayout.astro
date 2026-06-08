@@ -224,7 +224,7 @@ if (siteConfig.postOptions.graphView.enabled && siteConfig.postOptions.graphView
                 <span class="text-primary-300 dark:text-primary-600 hidden sm:inline">•</span>
                 <span class="text-primary-300 dark:text-primary-600 sm:hidden">•</span>
                 <span>
-                  <span class="hidden sm:inline">{readingTime.text && readingTime.text !== 'read0' && readingTime.text !== '' ? readingTime.text : '1 min read'}</span>
+                  <span class="hidden sm:inline">{readingTime.text && readingTime.text !== 'read0' && readingTime.text !== '' ? readingTime.text : '1 min de lectura'}</span>
                   <span class="sm:hidden">{getReadingTimeMobile(readingTime)}</span>
                 </span>
               </>
@@ -235,8 +235,8 @@ if (siteConfig.postOptions.graphView.enabled && siteConfig.postOptions.graphView
                 <span class="text-primary-300 dark:text-primary-600 hidden sm:inline">•</span>
                 <span class="text-primary-300 dark:text-primary-600 sm:hidden">•</span>
                 <span class="min-w-0">
-                  <span class="hidden sm:inline">{wordCount === 1 ? '1 word' : `${wordCount} words`}</span>
-                  <span class="sm:hidden">{wordCount === 1 ? '1 word' : `${wordCount.toLocaleString()} words`}</span>
+                  <span class="hidden sm:inline">{wordCount === 1 ? '1 word' : `${wordCount} palabras`}</span>
+                  <span class="sm:hidden">{wordCount === 1 ? '1 word' : `${wordCount.toLocaleString()} palabras`}</span>
                 </span>
               </>
             )}
