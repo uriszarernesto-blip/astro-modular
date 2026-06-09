@@ -1,0 +1,72 @@
+---
+import { slugify } from '@/utils/slugify';
+
+interface Props {
+  categories: string[];
+  activeCategory?: string | null;
+  variant?: 'horizontal' | 'vertical';
+}
+
+const { categories, activeCategory = null, variant = 'horizontal' } = Astro.props;
+const sortedCategories = [...categories].sort();
+---
+
+{sortedCategories.length > 0 && (
+  <nav class={`blog-selector ${variant === 'vertical' ? 'blog-selector-vertical' : 'blog-selector-horizontal'}`} aria-label="Selector de blogs">
+    {variant === 'vertical' && (
+      <h3 class="text-xs font-bold text-primary-500 dark:text-primary-400 uppercase tracking-wider mb-3">
+        Blogs
+      </h3>
+    )}
+    
+    <ul class={`flex ${variant === 'vertical' ? 'flex-col space-y-1.5' : 'flex-wrap gap-2'}`}>
+      <!-- Botón "Todos" -->
+      <li>
+        <a
+          href="/posts"
+          class:list={[
+            'inline-flex items-center px-3 py-1.5 text-sm font-medium rounded-full transition-all duration-200 border',
+            activeCategory === null
+              ? 'bg-highlight-500 text-white border-highlight-500 shadow-sm'
+              : 'bg-primary-50 dark:bg-primary-800/50 text-primary-700 dark:text-primary-300 border-primary-200 dark:border-primary-700 hover:bg-highlight-50 dark:hover:bg-highlight-900/20 hover:text-highlight-600 dark:hover:text-highlight-400 hover:border-highlight-200 dark:hover:border-highlight-800'
+          ]}
+          aria-current={activeCategory === null ? 'page' : undefined}
+        >
+          Todos los posts
+        </a>
+      </li>
+      
+      <!-- Botones por categoría -->
+      {sortedCategories.map((category) => (
+        <li>
+          <a
+            href={`/posts/${slugify(category)}`}
+            class:list={[
+              'inline-flex items-center px-3 py-1.5 text-sm font-medium rounded-full transition-all duration-200 border capitalize',
+              activeCategory === category
+                ? 'bg-highlight-500 text-white border-highlight-500 shadow-sm'
+                : 'bg-primary-50 dark:bg-primary-800/50 text-primary-700 dark:text-primary-300 border-primary-200 dark:border-primary-700 hover:bg-highlight-50 dark:hover:bg-highlight-900/20 hover:text-highlight-600 dark:hover:text-highlight-400 hover:border-highlight-200 dark:hover:border-highlight-800'
+            ]}
+            aria-current={activeCategory === category ? 'page' : undefined}
+          >
+            {category}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+)}
+
+<style>
+  .blog-selector-horizontal { margin-bottom: 1.5rem; }
+  .blog-selector-vertical {
+    padding: 1rem;
+    background: var(--color-primary-50, #f9fafb);
+    border-radius: 0.75rem;
+    border: 1px solid var(--color-primary-200, #e5e7eb);
+  }
+  :global(.dark) .blog-selector-vertical {
+    background: rgba(17, 24, 39, 0.4);
+    border-color: var(--color-primary-700, #374151);
+  }
+</style>

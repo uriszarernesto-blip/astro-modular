@@ -20,7 +20,7 @@ export const GET: APIRoute = async () => {
       description: post.data.description,
       url: `/posts/${post.id}`,
       type: "post" as const,
-      date: post.data.date,
+      date: post.data.pubDate,
       tags: post.data.tags || [],
     }));
 

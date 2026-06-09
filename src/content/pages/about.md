@@ -1,12 +1,19 @@
 ---
 title: Acerca de
-description: Conoce más sobre Astro Modular y la filosofía detrás de su enfoque de diseño.
-noIndex: false
-hideTOC: false
+description: Conoce más sobre Astro Modular y la filosofía detrás de su enfoque de
+  diseño.
+type: page
+lang: es-ES
 draft: false
+image: null
+imageAlt: null
+hideTOC: false
+showTOC: false
+hideCoverImage: false
+noIndex: false
 aliases:
-  - about-me
-  - about-us
+- about-me
+- about-us
 ---
 Bienvenido a Astro Modular, una plantilla de tema de blog Astro diseñada para usuarios de Obsidian, creada por [David V. Kimball](https://davidvkimball.com) y adaptada por [Ernesto Uriszar](https://github.com/uriszarernesto-blip). Este tema convierte Obsidian en un poderoso CMS para publicación instantánea de blogs.
 

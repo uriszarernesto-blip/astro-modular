@@ -1,0 +1,220 @@
+{
+  "main": {
+    "id": "db40b4ec55b723ff",
+    "type": "split",
+    "children": [
+      {
+        "id": "d447391f9b3a0ce7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fea8c28fa2aba5ca",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "content/posts/Material-Design-3.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Material-Design-3"
+            }
+          },
+          {
+            "id": "4e5fb47d3018f81d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "content/docs/installing-obsidian.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "installing-obsidian"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "783860f380067dee",
+    "type": "split",
+    "children": [
+      {
+        "id": "0db8a20cb94ab290",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0dd0ef4df43d4ff1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "7caecb6b85210938",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "42534826fa07739c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "39f496b3c2de0ee5",
+    "type": "split",
+    "children": [
+      {
+        "id": "ad7f2cbc9df6ab47",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "eae65ae22881bd42",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "content/posts/uiverse-ecosistema-abierto-elementos-interfaz-css-html.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de uiverse-ecosistema-abierto-elementos-interfaz-css-html"
+            }
+          },
+          {
+            "id": "fa06eed84c288c25",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "content/posts/uiverse-ecosistema-abierto-elementos-interfaz-css-html.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de uiverse-ecosistema-abierto-elementos-interfaz-css-html"
+            }
+          },
+          {
+            "id": "105080535b7aee37",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "44111e12352e34db",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "c89c9950fd0a8d87",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "content/posts/uiverse-ecosistema-abierto-elementos-interfaz-css-html.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de uiverse-ecosistema-abierto-elementos-interfaz-css-html"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "4e5fb47d3018f81d",
+  "lastOpenFiles": [
+    "pages/posts/[categoria]/[page].astro",
+    "pages/posts/[categoria]",
+    "content/docs/configuration.md",
+    "content/docs/sourcetree-and-git-setup/index.md",
+    "content/posts/Literatura/El-libro-del-desasosiego.md",
+    "content/posts/Librerías-Tailwind-CSS.md",
+    "content/docs/multiblog-frontmatter.md",
+    "content/posts/Los-mejores-templates-gratis-de-Tailwind.md",
+    "content/docs/multiblog-guide.md",
+    "content/docs/api.md",
+    "content/docs/installing-obsidian.md",
+    "content/posts/uiverse-ecosistema-abierto-elementos-interfaz-css-html.md",
+    "utils/slugify.js",
+    "content/posts/Material-Design-3.md",
+    "content/bases/Home.base"
+  ]
+}

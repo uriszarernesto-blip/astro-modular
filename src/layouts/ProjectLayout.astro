@@ -70,8 +70,8 @@ const structuredData = {
       "url": siteConfig.site + "/favicon.ico"
     }
   },
-  "dateCreated": project.data.date.toISOString(),
-  "dateModified": project.data.date.toISOString(),
+  "dateCreated": project.data.pubDate.toISOString(),
+  "dateModified": project.data.pubDate.toISOString(),
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": Astro.url.href
@@ -241,18 +241,18 @@ const { prev: prevProject, next: nextProject } = getAdjacentPosts(visibleProject
             </div>
 
             <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-primary-600 dark:text-primary-300 mb-6">
-              {isValidDate(project.data.date) && (
-                <time datetime={project.data.date.toISOString()} class="font-medium">
+              {isValidDate(project.data.pubDate) && (
+                <time datetime={project.data.pubDate.toISOString()} class="font-medium">
                   <span class="hidden sm:inline">
-                    {formatDate(project.data.date)}
+                    {formatDate(project.data.pubDate)}
                   </span>
                   <span class="sm:hidden">
-                    {formatDateMobile(project.data.date)}
+                    {formatDateMobile(project.data.pubDate)}
                   </span>
                 </time>
               )}
 
-              {isValidDate(project.data.date) && status && hasStatusStyling(status) && (
+              {isValidDate(project.data.pubDate) && status && hasStatusStyling(status) && (
                 <>
                   <span class="text-primary-300 dark:text-primary-600 hidden sm:inline">•</span>
                   <span class="text-primary-300 dark:text-primary-600 sm:hidden">•</span>

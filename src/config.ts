@@ -315,8 +315,14 @@ export const siteConfig: SiteConfig = {
     showMobileMenu: true,
     // [CONFIG:NAVIGATION_PAGES]
     pages: [
-      { title: "Posts", url: "/posts/" },
-      { title: "Proyectos", url: "/projects/" },
+      { title: "Blogs", url: "/posts/",
+        children: [
+          { title: "Todos los posts", url: "/posts/" },
+          { title: "Biodanza", url: "/posts/biodanza/" },
+          { title: "Literatura", url: "/posts/literatura/" },
+          { title: "Tecnología", url: "/posts/tecnologia/" },
+          { title: "Bienestar", url: "/posts/bienestar/" }
+        ] },
       { title: "Documentación", url: "/docs/" },
       { title: "Acerca de", url: "/about/",
         children: [

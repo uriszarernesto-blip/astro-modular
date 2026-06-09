@@ -106,7 +106,7 @@ export const GET: APIRoute = async () => {
     urls.push(`
       <url>
         <loc>${siteUrl}posts/${(post as any).id}/</loc>
-        <lastmod>${post.data.date.toISOString()}</lastmod>
+        <lastmod>${post.data.pubDate.toISOString()}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
       </url>
@@ -128,7 +128,7 @@ export const GET: APIRoute = async () => {
 
   // Individual projects
   visibleProjects.forEach((project) => {
-    const lastmod = project.data.date;
+    const lastmod = project.data.pubDate;
     const slug = getSlugFromId(project.id);
     urls.push(`
       <url>

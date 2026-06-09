@@ -38,8 +38,8 @@ export const GET: APIRoute = async () => {
     <title>${post.data.title}</title>
     <link href="${siteUrl}posts/${(post as any).id}/"/>
     <id>${siteUrl}posts/${(post as any).id}/</id>
-    <published>${new Date(post.data.date).toISOString()}</published>
-    <updated>${new Date(post.data.date).toISOString()}</updated>
+    <published>${new Date(post.data.pubDate).toISOString()}</published>
+    <updated>${new Date(post.data.pubDate).toISOString()}</updated>
     <summary>${post.data.description || ""}</summary>
     ${
       post.data.tags

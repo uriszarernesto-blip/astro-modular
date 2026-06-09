@@ -1,22 +1,32 @@
 ---
 title: Demo de Embeds de Obsidian
-date: 2025-09-09
 description: Demostración de embeds estilo Obsidian.
+type: post
+lang: es-ES
+draft: false
+authors:
+  - 'Ernesto Uriszar'
+pubDate: '2025-09-09T00:00:00.000Z'
+updatedDate: '2025-09-09T00:00:00.000Z'
+categories: []
 tags:
   - obsidian
   - tutorial
   - formato
-image: "[[attachments/galaxy.png]]"
+featured: false
+allowComments: true
+share: true
+image: '/attachments/galaxy.webp'
 imageAlt: Galaxia
-imageOG: false
-hideCoverImage: false
-hideTOC: false
-targetKeyword: obsidian embeds
-draft: false
+canonicalUrl: null
 aliases:
   - mermaid-test
   - mermaid-diagram-test
   - mermaid-diagrams
+noIndex: false
+hideTOC: false
+showTOC: false
+hideCoverImage: false
 ---
 ### Embeds multimedia
 

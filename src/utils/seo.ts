@@ -43,7 +43,7 @@ function extractImagePath(image: string): string {
 
 // Generate SEO data for posts
 export function generatePostSEO(post: Post, url: string): SEOData {
-  const { title, description, image, imageOG, tags, date } = post.data;
+  const { title, description, image, imageOG, tags, pubDate } = post.data;
 
   let ogImage: OpenGraphImage | undefined;
 
@@ -87,8 +87,8 @@ export function generatePostSEO(post: Post, url: string): SEOData {
     canonical: url,
     ogImage,
     ogType: "article",
-    publishedTime: date.toISOString(),
-    modifiedTime: date.toISOString(),
+    publishedTime: pubDate.toISOString(),
+    modifiedTime: pubDate.toISOString(),
     tags: tags?.filter((tag) => tag !== null) || undefined,
     noIndex: post.data.noIndex || false, // Add this line
   };
@@ -146,7 +146,7 @@ export function generatePageSEO(page: Page, url: string): SEOData {
 
 // Generate SEO data for projects
 export function generateProjectSEO(project: Project, url: string): SEOData {
-  const { title, description, image, date } = project.data;
+  const { title, description, image, pubDate } = project.data;
 
   let ogImage: OpenGraphImage | undefined;
 
@@ -190,8 +190,8 @@ export function generateProjectSEO(project: Project, url: string): SEOData {
     canonical: url,
     ogImage,
     ogType: "article",
-    publishedTime: date.toISOString(),
-    modifiedTime: date.toISOString(),
+    publishedTime: pubDate.toISOString(),
+    modifiedTime: pubDate.toISOString(),
     tags: project.data.categories?.filter((cat) => cat !== null) || undefined,
     noIndex: project.data.noIndex || false,
   };

@@ -1,18 +1,25 @@
 ---
 title: Configuración
-description: Guía completa para configurar, personalizar y adaptar tu tema de blog Astro Modular.
-category: Astro Modular
+description: Guía completa para configurar, personalizar y adaptar tu tema de blog
+  Astro Modular.
+type: doc
+lang: es-ES
+draft: false
+authors:
+- Ernesto Uriszar
+updatedDate: '2026-02-22T00:00:00.000Z'
+categories:
+- astro-modular
 order: 1
 version: 0.8.1
-lastModified: 2026-02-22
-image: "[[attachments/astro-modular-configuration.png]]"
+image: '[[attachments/astro-modular-configuration.png]]'
 imageAlt: Vista previa de Astro Modular, mostrando diferentes opciones de tema y diseño.
-hideCoverImage: false
 hideTOC: false
-draft: false
-featured: true
+showTOC: false
+hideCoverImage: false
+noIndex: false
 aliases:
-  - astro-modular-configuration
+- astro-modular-configuration
 ---
 Esta guía completa cubre todo lo necesario para configurar y personalizar tu blog modular de Astro, diseñado para usuarios de Obsidian que quieren publicar contenido con mínima fricción.
 

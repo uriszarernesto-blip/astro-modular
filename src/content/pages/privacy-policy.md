@@ -1,11 +1,18 @@
 ---
 title: Política de Privacidad
-description: Esta política de privacidad explica cómo se recopila, usa y protege tu información cuando visitas este sitio web.
-noIndex: true
-hideTOC: false
+description: Esta política de privacidad explica cómo se recopila, usa y protege tu
+  información cuando visitas este sitio web.
+type: page
+lang: es-ES
 draft: false
+image: null
+imageAlt: null
+hideTOC: false
+showTOC: false
+hideCoverImage: false
+noIndex: true
 aliases:
-  - privacy
+- privacy
 ---
 Última actualización: 5 de septiembre de 2025
 

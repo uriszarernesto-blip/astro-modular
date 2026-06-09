@@ -1,0 +1,176 @@
+---
+import { getCollection } from 'astro:content';
+import { siteConfig } from '@/config';
+import { shouldShowPost, sortPostsByDate, extractTags } from '@/utils/markdown';
+import { optimizePostImagePath } from '@/utils/images';
+import { slugify } from '@/utils/slugify';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PostCard from '@/components/PostCard.astro';
+import Tags from '@/components/Tags.astro';
+import Pagination from '@/components/Pagination.astro';
+import BlogSelector from '@/components/BlogSelector.astro';
+import Icon from '@/components/Icon.astro';
+
+export async function getStaticPaths() {
+  const allPosts = await getCollection('posts');
+  const isDev = import.meta.env.DEV;
+  const visiblePosts = allPosts.filter(post => shouldShowPost(post, isDev));
+  
+  const allCategories = Array.from(
+    new Set(visiblePosts.flatMap(post => post.data.categories || []))
+  ).filter(Boolean);
+  
+  const paths = [];
+  
+  for (const category of allCategories) {
+    const postsInCategory = visiblePosts.filter(post => 
+      post.data.categories?.includes(category)
+    );
+    
+    const postsPerPage = siteConfig.postOptions.postsPerPage;
+    const totalPages = Math.ceil(postsInCategory.length / postsPerPage);
+    
+    // Generar rutas para cada página de esta categoría (desde página 2)
+    for (let page = 2; page <= totalPages; page++) {
+      paths.push({
+        params: { 
+          categoria: slugify(category),
+          page: page.toString()
+        },
+        props: { 
+          category,
+          currentPage: page,
+          totalPages
+        }
+      });
+    }
+  }
+  
+  return paths;
+}
+
+const { category, currentPage, totalPages } = Astro.props;
+
+const allPosts = await getCollection('posts');
+const isDev = import.meta.env.DEV;
+const visiblePosts = allPosts.filter(post => shouldShowPost(post, isDev));
+
+// Filtrar posts de esta categoría
+const postsInCategory = visiblePosts.filter(post => 
+  post.data.categories?.includes(category)
+);
+
+const sortedPosts = sortPostsByDate(postsInCategory);
+
+const url = new URL(Astro.request.url);
+const selectedTag = url.searchParams.get('tag');
+
+const filteredPosts = selectedTag
+  ? sortedPosts.filter(post => post.data.tags?.includes(selectedTag))
+  : sortedPosts;
+
+const postsPerPage = siteConfig.postOptions.postsPerPage;
+const totalPosts = filteredPosts.length;
+const totalPagesCalc = Math.ceil(totalPosts / postsPerPage);
+
+// Calcular posts para esta página
+const startIndex = (currentPage - 1) * postsPerPage;
+const endIndex = startIndex + postsPerPage;
+const paginatedPosts = filteredPosts.slice(startIndex, endIndex);
+
+const allTags = extractTags(sortedPosts);
+
+// Extraer todas las categorías únicas
+const allCategories = Array.from(
+  new Set(visiblePosts.flatMap(post => post.data.categories || []))
+).filter(Boolean).sort();
+
+const seoData = {
+  title: selectedTag ? `${category} - Página ${currentPage} | ${siteConfig.title}` : `${category} - Página ${currentPage} | ${siteConfig.title}`,
+  description: `Página ${currentPage} de posts de ${category}`,
+  canonical: Astro.url.href,
+  ogType: 'website' as const
+};
+
+const baseUrl = selectedTag ? `/posts/${slugify(category)}?tag=${encodeURIComponent(selectedTag)}` : `/posts/${slugify(category)}`;
+const pagination = {
+  currentPage,
+  totalPages: totalPagesCalc,
+  hasNext: currentPage < totalPagesCalc,
+  hasPrev: currentPage > 1,
+  nextUrl: currentPage < totalPagesCalc ? `/posts/${slugify(category)}/${currentPage + 1}` : undefined,
+  prevUrl: currentPage > 1 ? (currentPage === 2 ? `/posts/${slugify(category)}` : `/posts/${slugify(category)}/${currentPage - 1}`) : undefined
+};
+---
+
+<BaseLayout seoData={seoData}>
+  <Fragment slot="head">
+    {paginatedPosts.length > 0 && paginatedPosts[0].data.image && typeof paginatedPosts[0].data.image === 'string' && !paginatedPosts[0].data.image.startsWith('http') && (
+      <link rel="preload" as="image" href={optimizePostImagePath(paginatedPosts[0].data.image, undefined, paginatedPosts[0].id)} fetchpriority="high" />
+    )}
+  </Fragment>
+
+  <div class="py-8 relative">
+    <div class="mx-auto px-4 sm:px-6 lg:px-8 mb-12" style={`max-width: ${siteConfig.layout.contentWidth}`}>
+      
+      <header class="mb-8">
+        <h1 class="text-2xl font-bold text-primary-900 dark:text-primary-50 mb-2">
+          {selectedTag ? `Posts de ${category} etiquetados: ` : `${category} - Página ${currentPage}`}
+        </h1>
+        <p class="text-base text-primary-600 dark:text-primary-300 mb-4">
+          {selectedTag 
+            ? <>Mostrando página {currentPage} de posts de <span class="font-semibold">{category}</span> con el tag <span class="inline-flex items-center px-2 py-1 bg-highlight-100 dark:bg-highlight-900/30 text-highlight-800 dark:text-highlight-200 rounded text-sm font-medium ml-1">#{selectedTag}</span></>
+            : `Página ${currentPage} de posts de ${category}.`}
+        </p>
+        {selectedTag && (
+          <a href={`/posts/${slugify(category)}`} class="inline-flex items-center text-sm text-primary-600 dark:text-primary-300 hover:text-highlight-600 transition-colors">
+            <Icon name="arrow-left" class="w-4 h-4 mr-1" /> Volver a {category}
+          </a>
+        )}
+      </header>
+
+      <!-- Selector de blogs (Móvil) -->
+      {allCategories.length > 0 && (
+        <div class="xl:hidden mb-6">
+          <BlogSelector categories={allCategories} activeCategory={category} variant="horizontal" />
+        </div>
+      )}
+
+      <div class="relative">
+        <div class="max-w-none">
+          {paginatedPosts.length > 0 ? (
+            <>
+              <div class="space-y-4 mb-12">
+                {paginatedPosts.map((post, index) => (
+                  <PostCard post={post} eager={index < 2} context="posts" />
+                ))}
+              </div>
+              <Pagination pagination={pagination} baseUrl={baseUrl} />
+            </>
+          ) : (
+            <div class="text-center py-16">
+              <Icon name="file-text" class="w-16 h-16 text-primary-400 dark:text-primary-500 mx-auto mb-6" />
+              <h2 class="text-xl font-semibold text-primary-900 dark:text-primary-50 mb-2">No hay posts</h2>
+              <p class="text-primary-600 dark:text-primary-300">No se encontraron posts en {category} con estos criterios.</p>
+            </div>
+          )}
+        </div>
+
+        <!-- Sidebar Móvil -->
+        <div class="xl:hidden mt-12 space-y-6">
+          {siteConfig.postOptions.tags && allTags.length > 0 && <Tags tags={allTags} />}
+        </div>
+
+        <!-- Sidebar Desktop -->
+        <div class="hidden xl:block absolute top-0 left-full ml-8 w-64 h-full">
+          <div class="sticky top-24 pb-6 space-y-6" id="sidebar">
+            {allCategories.length > 0 && (
+              <BlogSelector categories={allCategories} activeCategory={category} variant="vertical" />
+            )}
+            {siteConfig.postOptions.tags && allTags.length > 0 && <Tags tags={allTags} />}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</BaseLayout>

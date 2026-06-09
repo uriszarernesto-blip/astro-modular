@@ -1,18 +1,24 @@
 ---
 title: API
 description: Referencia completa de la API para el tema Astro Modular
-category: Astro Modular
+type: doc
+lang: es-ES
+draft: false
+authors:
+- Ernesto Uriszar
+updatedDate: '2026-02-22T00:00:00.000Z'
+categories:
+- astro-modular
 order: 2
 version: 0.8.1
-lastModified: 2026-02-22
-image:
-imageAlt:
-hideCoverImage: false
+image: null
+imageAlt: null
 hideTOC: false
-draft: false
-featured: true
+showTOC: false
+hideCoverImage: false
+noIndex: false
 aliases:
-  - api-reference
+- api-reference
 ---
 Este documento proporciona una referencia completa para las APIs, utilidades y opciones de configuración del tema Astro Modular.
 

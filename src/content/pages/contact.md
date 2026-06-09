@@ -1,12 +1,18 @@
 ---
 title: Contacto
 description: Contáctame.
-noIndex: false
-hideTOC: false
+type: page
+lang: es-ES
 draft: false
+image: null
+imageAlt: null
+hideTOC: false
+showTOC: false
+hideCoverImage: false
+noIndex: false
 aliases:
-  - contact-me
-  - contact-us
+- contact-me
+- contact-us
 ---
 Envíame un mensaje.
 

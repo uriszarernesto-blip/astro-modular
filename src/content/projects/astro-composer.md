@@ -1,22 +1,29 @@
 ---
 title: Astro Composer
-description: Un plugin de Obsidian para crear y gestionar posts de blog de Astro fácilmente con renombrado automático de archivos, gestión de propiedades de notas y conversión de enlaces internos.
-date: 2025-08-20
-categories:
-  - Obsidian
-  - Astro
-  - Plugin
-repositoryUrl:
-projectUrl: https://github.com/davidvkimball/obsidian-astro-composer
-status: in-progress
-image: "[[attachments/rock.png]]"
-imageAlt: Pared rocosa gris
-hideCoverImage: false
-hideTOC: false
+description: Un plugin de Obsidian para crear y gestionar posts de blog de Astro fácilmente
+  con renombrado automático de archivos, gestión de propiedades de notas y conversión
+  de enlaces internos.
+type: project
+lang: es-ES
 draft: false
+authors:
+- Ernesto Uriszar
+pubDate: '2025-08-20T00:00:00.000Z'
+categories:
+- Obsidian
+- Astro
+- Plugin
+repositoryUrl: null
+projectUrl: https://github.com/davidvkimball/obsidian-astro-composer
+demoUrl: null
+status: in-progress
 featured: true
-aliases:
-  - obsidian-astro-composer
+image: '[[attachments/rock.png]]'
+imageAlt: Pared rocosa gris
+hideTOC: false
+showTOC: false
+hideCoverImage: false
+noIndex: false
 ---
 ## Descripción del Proyecto
 

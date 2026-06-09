@@ -1,151 +1,179 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
-// Define schema for blog posts
+// Helper para procesar imágenes (acepta string, array de Obsidian, o null)
+const imageSchema = z.any().nullable().optional().transform((val) => {
+  if (Array.isArray(val)) return val[0] || null;
+  if (typeof val === 'string') return val;
+  return null;
+});
+
+// === POSTS ===
 const postsCollection = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/posts' }),
   schema: z.object({
+    // Identificación
     title: z.string().default('Untitled Post'),
-    description: z.string().nullable().optional().default('No description provided'),
-    date: z.coerce.date().default(() => new Date()),
-    tags: z.array(z.string()).nullable().optional(),
-    draft: z.boolean().optional(),
-    image: z.any().nullable().optional().transform((val) => {
-      // Handle various Obsidian syntax formats
-      if (Array.isArray(val)) {
-        // Handle array format from [[...]] syntax - take first element
-        return val[0] || null;
-      }
-      if (typeof val === 'string') {
-        // Handle string format - return as-is
-        return val;
-      }
-      return null;
-    }),
-    imageOG: z.boolean().optional(),
+    slug: z.string().optional(),
+    description: z.string().nullable().optional().default(''),
+    type: z.literal('post').default('post'),
+    lang: z.string().default('es-ES'),
+    
+    // Autores y fechas
+    authors: z.array(z.string()).default(['Ernesto Uriszar']),
+    pubDate: z.coerce.date(),
+    updatedDate: z.coerce.date().optional(),
+    
+    // Clasificación
+    categories: z.array(z.string()).default([]),
+    tags: z.array(z.string()).default([]),
+    
+    // Visibilidad y control
+    draft: z.boolean().default(false),
+    featured: z.boolean().default(false),
+    allowComments: z.boolean().default(true),
+    share: z.boolean().default(true),
+    
+    // Imagen
+    image: imageSchema,
     imageAlt: z.string().nullable().optional(),
-    hideCoverImage: z.boolean().optional(),
-    hideTOC: z.boolean().optional(),
-    showTOC: z.boolean().optional(),
-    targetKeyword: z.string().nullable().optional(),
-    author: z.string().nullable().optional(),
-    noIndex: z.boolean().optional(),
+    
+    // SEO
+    canonicalUrl: z.string().nullable().optional(),
+    
+    // Control de visualización
+    aliases: z.array(z.string()).default([]),
+    noIndex: z.boolean().default(false),
+    hideTOC: z.boolean().default(false),
+    showTOC: z.boolean().default(false),
+    hideCoverImage: z.boolean().default(false),
   }),
 });
 
-// Define schema for static pages
-const pagesCollection = defineCollection({
-  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/pages' }),
-  schema: z.object({
-    title: z.string().default('Untitled Page'),
-    description: z.string().nullable().optional().default('No description provided'),
-    draft: z.boolean().optional(),
-    lastModified: z.coerce.date().optional(),
-    image: z.any().nullable().optional().transform((val) => {
-      // Handle various Obsidian syntax formats
-      if (Array.isArray(val)) {
-        // Handle array format from [[...]] syntax - take first element
-        return val[0] || null;
-      }
-      if (typeof val === 'string') {
-        // Handle string format - return as-is
-        return val;
-      }
-      return null;
-    }),
-    imageAlt: z.string().nullable().optional(),
-    hideCoverImage: z.boolean().optional(),
-    hideTOC: z.boolean().optional(),
-    showTOC: z.boolean().optional(),
-    noIndex: z.boolean().optional(),
-  }),
-});
-
-// Define schema for projects
-const projectsCollection = defineCollection({
-  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/projects' }),
-  schema: z.object({
-    title: z.string().default('Untitled Project'),
-    description: z.string().nullable().optional().default('No description provided'),
-    date: z.coerce.date().default(() => new Date()),
-    categories: z.array(z.string()).nullable().optional().default([]),
-    repositoryUrl: z.union([z.string(), z.null(), z.undefined()]).optional().transform(val => val || ''),
-    projectUrl: z.union([z.string(), z.null(), z.undefined()]).optional().transform(val => val || ''),
-    demoUrl: z.union([z.string(), z.null(), z.undefined()]).optional().transform(val => val || ''),
-    demoURL: z.union([z.string(), z.null(), z.undefined()]).optional().transform(val => val || ''),
-    status: z.string().nullable().optional(),
-    image: z.any().nullable().optional().transform((val) => {
-      // Handle various Obsidian syntax formats
-      if (Array.isArray(val)) {
-        // Handle array format from [[...]] syntax - take first element
-        return val[0] || null;
-      }
-      if (typeof val === 'string') {
-        // Handle string format - return as-is
-        return val;
-      }
-      return null;
-    }),
-    imageAlt: z.string().nullable().optional(),
-    hideCoverImage: z.boolean().optional(),
-    hideTOC: z.boolean().optional(),
-    showTOC: z.boolean().optional(),
-    draft: z.boolean().optional(),
-    noIndex: z.boolean().optional(),
-    featured: z.boolean().optional(),
-  }),
-});
-
-// Define schema for docs
+// === DOCS ===
 const docsCollection = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/docs' }),
   schema: z.object({
+    // Identificación
     title: z.string().default('Untitled Documentation'),
-    description: z.string().nullable().optional().default('No description provided'),
-    category: z.string().nullable().optional().default('General'),
+    slug: z.string().optional(),
+    description: z.string().nullable().optional().default(''),
+    type: z.literal('doc').default('doc'),
+    lang: z.string().default('es-ES'),
+    
+    // Autores y fechas
+    authors: z.array(z.string()).default(['Ernesto Uriszar']),
+    pubDate: z.coerce.date().optional(),
+    updatedDate: z.coerce.date().optional(),
+    
+    // Clasificación y orden
+    categories: z.array(z.string()).default([]),
     order: z.number().default(0),
-    lastModified: z.coerce.date().optional(),
     version: z.string().nullable().optional(),
-    image: z.any().nullable().optional().transform((val) => {
-      // Handle various Obsidian syntax formats
-      if (Array.isArray(val)) {
-        // Handle array format from [[...]] syntax - take first element
-        return val[0] || null;
-      }
-      if (typeof val === 'string') {
-        // Handle string format - return as-is
-        return val;
-      }
-      return null;
-    }),
+    
+    // Visibilidad
+    draft: z.boolean().default(false),
+    featured: z.boolean().default(false),
+    
+    // Imagen
+    image: imageSchema,
     imageAlt: z.string().nullable().optional(),
-    hideCoverImage: z.boolean().optional(),
-    hideTOC: z.boolean().optional(),
-    draft: z.boolean().optional(),
-    noIndex: z.boolean().optional(),
-    showTOC: z.boolean().optional(),
-    featured: z.boolean().optional(),
+    
+    // Control
+    aliases: z.array(z.string()).default([]),
+    noIndex: z.boolean().default(false),
+    hideTOC: z.boolean().default(false),
+    showTOC: z.boolean().default(false),
+    hideCoverImage: z.boolean().default(false),
   }),
 });
 
-// Define schema for special home pages (homepage blurb, 404, projects index, docs index)
+// === PROJECTS ===
+const projectsCollection = defineCollection({
+  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/projects' }),
+  schema: z.object({
+    // Identificación
+    title: z.string().default('Untitled Project'),
+    slug: z.string().optional(),
+    description: z.string().nullable().optional().default(''),
+    type: z.literal('project').default('project'),
+    lang: z.string().default('es-ES'),
+    
+    // Autores y fechas
+    authors: z.array(z.string()).default(['Ernesto Uriszar']),
+    pubDate: z.coerce.date().optional(),
+    updatedDate: z.coerce.date().optional(),
+    
+    // Clasificación
+    categories: z.array(z.string()).default([]),
+    
+    // URLs del proyecto
+    repositoryUrl: z.string().nullable().optional(),
+    projectUrl: z.string().nullable().optional(),
+    demoUrl: z.string().nullable().optional(),
+    status: z.string().nullable().optional(),
+    
+    // Visibilidad
+    draft: z.boolean().default(false),
+    featured: z.boolean().default(false),
+    
+    // Imagen
+    image: imageSchema,
+    imageAlt: z.string().nullable().optional(),
+    
+    // Control
+    aliases: z.array(z.string()).default([]),
+    noIndex: z.boolean().default(false),
+    hideTOC: z.boolean().default(false),
+    showTOC: z.boolean().default(false),
+    hideCoverImage: z.boolean().default(false),
+  }),
+});
+
+// === PAGES ===
+const pagesCollection = defineCollection({
+  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/pages' }),
+  schema: z.object({
+    // Identificación
+    title: z.string().default('Untitled Page'),
+    slug: z.string().optional(),
+    description: z.string().nullable().optional().default(''),
+    type: z.literal('page').default('page'),
+    lang: z.string().default('es-ES'),
+    
+    // Visibilidad
+    draft: z.boolean().default(false),
+    
+    // Imagen (opcional)
+    image: imageSchema,
+    imageAlt: z.string().nullable().optional(),
+    
+    // Control
+    aliases: z.array(z.string()).default([]),
+    noIndex: z.boolean().default(false),
+    hideTOC: z.boolean().default(false),
+    showTOC: z.boolean().default(false),
+    hideCoverImage: z.boolean().default(false),
+  }),
+});
+
+// === SPECIAL ===
 const specialCollection = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/special' }),
   schema: z.object({
     title: z.string().default('Untitled Page'),
-    description: z.string().nullable().optional().default('No description provided'),
-    hideTOC: z.boolean().optional(),
-    // These pages have fixed URLs and special logic
-    // URLs are determined by the file location, not frontmatter
+    description: z.string().nullable().optional().default(''),
+    type: z.literal('special').default('special'),
+    lang: z.string().default('es-ES'),
+    hideTOC: z.boolean().default(false),
   }),
 });
 
 // Export collections
 export const collections = {
   posts: postsCollection,
-  pages: pagesCollection,
-  projects: projectsCollection,
   docs: docsCollection,
+  projects: projectsCollection,
+  pages: pagesCollection,
   special: specialCollection,
 };
-

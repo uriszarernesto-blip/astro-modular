@@ -5,10 +5,10 @@
   "description": "A flexible blog theme designed for Obsidian users.",
   "main": "index.js",
   "scripts": {
-    "dev": "cross-env ASTRO_CONTENT_COLLECTION_CACHE=false node scripts/setup-dev.mjs && node scripts/sync-images.js && node scripts/process-aliases.js && node scripts/generate-deployment-config.js && node scripts/generate-graph-data.js && node scripts/dev-with-port.js",
+    "dev": "cross-env ASTRO_CONTENT_COLLECTION_CACHE=false node scripts/setup-dev.mjs && node scripts/process-aliases.js && node scripts/generate-deployment-config.js && node scripts/generate-graph-data.js && concurrently \"node scripts/watch-and-convert.js\" \"node scripts/dev-with-port.js\"",
     "build": "node scripts/sync-images.js && node scripts/process-aliases.js && node scripts/generate-deployment-config.js && node scripts/generate-graph-data.js --production && astro build",
     "preview": "pnpm run build && node scripts/dev-with-port.js preview",
-    "sync-images": "node scripts/sync-images.js",
+    "sync-images": "node scripts/watch-and-convert.js",
     "process-aliases": "node scripts/process-aliases.js",
     "generate-deployment-config": "node scripts/generate-deployment-config.js",
     "generate-deployment-config:dry-run": "node scripts/generate-deployment-config.js --dry-run",
@@ -64,6 +64,8 @@
   "devDependencies": {
     "@types/hast": "^3.0.4",
     "@types/unist": "^3.0.3",
+    "chokidar": "^5.0.0",
+    "concurrently": "^10.0.3",
     "cross-env": "^10.1.0",
     "vite": "^7.3.1",
     "wrangler": "^4.71.0"

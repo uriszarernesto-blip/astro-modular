@@ -1,23 +1,29 @@
 ---
 title: Vault CMS
-description: Usa Obsidian como sistema de gestión de contenido para tu sitio web de Astro.
-date: 2025-08-25
-categories:
-  - Obsidian
-  - Astro
-  - Vault
-  - Template
-repositoryUrl:
-projectUrl: https://github.com/davidvkimball/vault-cms
-status: in-progress
-image: "[[glacier.png]]"
-imageAlt: Glaciares azules y montañas.
-hideCoverImage: false
-hideTOC: false
+description: Usa Obsidian como sistema de gestión de contenido para tu sitio web de
+  Astro.
+type: project
+lang: es-ES
 draft: false
+authors:
+- Ernesto Uriszar
+pubDate: '2025-08-25T00:00:00.000Z'
+categories:
+- Obsidian
+- Astro
+- Vault
+- Template
+repositoryUrl: null
+projectUrl: https://github.com/davidvkimball/vault-cms
+demoUrl: null
+status: in-progress
 featured: true
-aliases:
-  - obsidian-astro-suite
+image: '[[glacier.png]]'
+imageAlt: Glaciares azules y montañas.
+hideTOC: false
+showTOC: false
+hideCoverImage: false
+noIndex: false
 ---
 ## Descripción del Proyecto
 

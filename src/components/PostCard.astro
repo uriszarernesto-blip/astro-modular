@@ -18,7 +18,7 @@ const { post, featured = false, eager = false, context = 'posts' } = Astro.props
 const { excerpt, wordCount } = processMarkdown(post.body || '');
 const readingTime = calculateReadingTime(post.body || '');
 
-const { title, description, date, tags, image: rawImage, imageAlt } = post.data;
+const { title, description, pubDate, tags, image: rawImage, imageAlt } = post.data;
 
 // Process Obsidian bracket syntax in image field
 const image = (() => {
@@ -153,9 +153,9 @@ const shouldShowCoverImage = (() => {
 
     <div class={`p-4 ${image && shouldShowCoverImage ? 'rounded-b-lg' : 'rounded-lg'}`}>
       <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-primary-500 dark:text-primary-400 mb-1">
-        <time datetime={date.toISOString()}>
-          <span class="hidden sm:inline">{formatDate(date)}</span>
-          <span class="sm:hidden">{formatDateMobile(date)}</span>
+        <time datetime={pubDate.toISOString()}>
+          <span class="hidden sm:inline">{formatDate(pubDate)}</span>
+          <span class="sm:hidden">{formatDateMobile(pubDate)}</span>
         </time>
 
         {siteConfig.postOptions.readingTime && readingTime && (
@@ -207,9 +207,9 @@ const shouldShowCoverImage = (() => {
           {tags.length > 3 && (
             <span 
               class="inline-block text-xs text-primary-500 dark:text-primary-400 bg-primary-50 dark:bg-primary-800 px-2.5 py-1 rounded-full border border-primary-200 dark:border-primary-700 mr-2 mb-1"
-              aria-label={`${tags.length - 3} more tags available`}
+              aria-label={`${tags.length - 3} más etiquetas disponibles`}
             >
-              + {tags.length - 3} more
+              + {tags.length - 3} más
             </span>
           )}
         </div>

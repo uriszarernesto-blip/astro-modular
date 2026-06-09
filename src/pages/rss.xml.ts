@@ -68,7 +68,7 @@ export async function GET() {
       return {
         title: post.data.title,
         description: post.data.description || "",
-        pubDate: post.data.date,
+        pubDate: post.data.pubDate,
         link: postUrl,
         categories: post.data.tags || [],
         author: siteConfig.author,

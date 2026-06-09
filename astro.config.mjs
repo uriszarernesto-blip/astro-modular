@@ -93,10 +93,9 @@ export default defineConfig({
   '/posts/astro-suite-vault-modular-guide': '/posts/vault-cms-guide',
   '/posts/astro-suite-obsidian-vault-guide-astro-modular': '/posts/vault-cms-guide',
   '/posts/obsidian-vault-guide': '/posts/vault-cms-guide',
-  '/projects/obsidian-astro-composer': '/projects/astro-composer',
-  '/projects/obsidian-astro-suite': '/projects/vault-cms',
   '/docs/api-reference': '/docs/api',
   '/docs/astro-modular-configuration': '/docs/configuration',
+  '/docs/alias-del-documento': '/docs/multiblog-guide',
   '/docs/sourcetree-and-git': '/docs/sourcetree-and-git-setup'
 } : {},
 image: {

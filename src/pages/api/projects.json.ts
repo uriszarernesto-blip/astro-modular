@@ -14,7 +14,7 @@ export async function GET() {
       url: `/projects/${project.id}`,
       type: "project" as const,
       tags: project.data.categories || [],
-      date: project.data.date.toISOString(),
+      date: project.data.pubDate.toISOString(),
       status: project.data.status,
     }));
 

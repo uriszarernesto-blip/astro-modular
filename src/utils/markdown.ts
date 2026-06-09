@@ -236,10 +236,10 @@ function isDevelopmentMode(): boolean {
 
 // Check if a post should be shown in production
 export function shouldShowPost(post: Post, isDev: boolean | undefined = undefined): boolean {
-  const { draft, title, date } = post.data;
+  const { draft, title, pubDate } = post.data;
 
   // Always require title and date
-  if (!title || !date) {
+  if (!title || !pubDate) {
     return false;
   }
 
@@ -286,10 +286,10 @@ export function shouldShowContent(
 }
 
 // Sort content by date (newest first)
-export function sortPostsByDate<T extends { data: { date: Date } }>(
+export function sortPostsByDate<T extends { data: { pubDate: Date } }>(
   posts: T[]
 ): T[] {
-  return posts.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+  return posts.sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
 }
 
 // Get next and previous content items
@@ -430,8 +430,8 @@ export function validatePostData(data: Partial<PostData>): {
     errors.push("Title is required");
   }
 
-  if (!data.date) {
-    errors.push("Date is required");
+  if (!data.pubDate) {
+    errors.push("Publication date is required");
   }
 
   if (!data.description) {

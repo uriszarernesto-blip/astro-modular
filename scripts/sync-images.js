@@ -16,27 +16,27 @@ const log = {
 const IMAGE_SYNC_CONFIGS = [
   {
     source: 'src/content/posts/attachments',
-    target: 'public/posts/attachments',
+    target: 'public/attachments',
     name: 'posts'
   },
   {
     source: 'src/content/pages/attachments',
-    target: 'public/pages/attachments',
+    target: 'public/attachments',
     name: 'pages'
   },
   {
     source: 'src/content/projects/attachments',
-    target: 'public/projects/attachments',
+    target: 'public/attachments',
     name: 'projects'
   },
   {
     source: 'src/content/docs/attachments',
-    target: 'public/docs/attachments',
+    target: 'public/attachments',
     name: 'docs'
   },
   {
     source: 'src/content/special/attachments',
-    target: 'public/special/attachments',
+    target: 'public/attachments',
     name: 'special'
   }
 ];
@@ -101,6 +101,11 @@ async function syncFolderBasedImages(contentType) {
       const itemPath = path.join(contentDir, item);
       const stat = await fs.stat(itemPath);
       
+      // Skip the 'attachments' folder - it's handled by syncImagesForConfig
+      if (item === 'attachments') {
+        continue;
+      }
+      
       // Check if it's a directory (folder-based content)
       if (stat.isDirectory()) {
         const targetDir = path.join(publicContentDir, item);
@@ -127,7 +132,7 @@ async function syncFolderBasedImages(contentType) {
           let needsUpdate = true;
           
           // Check if this is an image that would be converted to WebP
-          if (/\.(jpg|jpeg|png|gif|bmp|tiff|tif)$/i.test(imageFile.relativePath)) {
+          if (/\.(jpg|jpeg|png|gif|bmp|tiff|tif|webp)$/i.test(imageFile.relativePath)) {
             const webpPath = path.join(targetDir, targetRelativePath.replace(/\.(jpg|jpeg|png|gif|bmp|tiff|tif)$/i, '.webp'));
             try {
               const sourceStats = await fs.stat(imageFile.sourcePath);
@@ -152,7 +157,7 @@ async function syncFolderBasedImages(contentType) {
           
           if (needsUpdate) {
             // Optimize image if it's an image format (not audio, video, or PDF)
-            if (/\.(jpg|jpeg|png|gif|bmp|tiff|tif)$/i.test(imageFile.relativePath)) {
+            if (/\.(jpg|jpeg|png|gif|bmp|tiff|tif|webp)$/i.test(imageFile.relativePath)) {
               try {
                 // Convert to WebP and optimize
                 const webpPath = targetPath.replace(/\.(jpg|jpeg|png|gif|bmp|tiff|tif)$/i, '.webp');
@@ -232,7 +237,7 @@ async function syncImagesForConfig(config) {
       let needsUpdate = true;
       
       // Check if this is an image that would be converted to WebP
-      if (/\.(jpg|jpeg|png|gif|bmp|tiff|tif)$/i.test(imageFile.relativePath)) {
+      if (/\.(jpg|jpeg|png|gif|bmp|tiff|tif|webp)$/i.test(imageFile.relativePath)) {
         const webpPath = targetPath.replace(/\.(jpg|jpeg|png|gif|bmp|tiff|tif)$/i, '.webp');
         try {
           const sourceStats = await fs.stat(imageFile.sourcePath);
@@ -257,7 +262,7 @@ async function syncImagesForConfig(config) {
 
       if (needsUpdate) {
         // Optimize image if it's an image format (not audio, video, or PDF)
-        if (/\.(jpg|jpeg|png|gif|bmp|tiff|tif)$/i.test(imageFile.relativePath)) {
+        if (/\.(jpg|jpeg|png|gif|bmp|tiff|tif|webp)$/i.test(imageFile.relativePath)) {
           try {
             // Convert to WebP and optimize
             const webpPath = targetPath.replace(/\.(jpg|jpeg|png|gif|bmp|tiff|tif)$/i, '.webp');
@@ -281,11 +286,8 @@ async function syncImagesForConfig(config) {
       }
     }
 
-    // Cleanup: Remove files from target that no longer exist in source
-    // We need to recursively clean up the target directory
-    await cleanupTargetDirectory(config.target, imageFiles);
-
-    return { synced, skipped, removed: 0 }; // removed count handled in cleanup function
+    // Cleanup moved to syncAllImages to handle shared targets correctly
+    return { synced, skipped, removed: 0, imageFiles };
   } catch (error) {
     log.error(`❌ Error syncing ${config.name} images:`, error);
     process.exit(1);
@@ -296,14 +298,16 @@ async function syncImagesForConfig(config) {
 async function cleanupTargetDirectory(targetDir, sourceImageFiles) {
   // Create a set that maps both original paths and attachments subfolder paths
   const sourceFileSet = new Set();
+  console.log(`🔍 Construyendo sourceFileSet para ${targetDir} con ${sourceImageFiles.length} archivos`);
   sourceImageFiles.forEach(f => {
+    console.log(`   - Source: ${f.relativePath}`);
     sourceFileSet.add(f.relativePath);
     // Also add the path without attachments/ prefix for cleanup
     if (f.relativePath.startsWith('attachments/') || f.relativePath.startsWith('attachments\\')) {
       sourceFileSet.add(f.relativePath.replace(/^attachments[/\\]/, ''));
     }
     // Add WebP version of image paths (since we generate WebP from originals)
-    if (/\.(jpg|jpeg|png|gif|bmp|tiff|tif)$/i.test(f.relativePath)) {
+    if (/\.(jpg|jpeg|png|gif|bmp|tiff|tif|webp)$/i.test(f.relativePath)) {
       const webpPath = f.relativePath.replace(/\.(jpg|jpeg|png|gif|bmp|tiff|tif)$/i, '.webp');
       sourceFileSet.add(webpPath);
       if (f.relativePath.startsWith('attachments/') || f.relativePath.startsWith('attachments\\')) {
@@ -312,6 +316,7 @@ async function cleanupTargetDirectory(targetDir, sourceImageFiles) {
       }
     }
   });
+  console.log(`📦 sourceFileSet contiene ${sourceFileSet.size} entradas:`, Array.from(sourceFileSet).slice(0, 10));
   let removed = 0;
 
   try {
@@ -339,6 +344,7 @@ async function cleanupTargetDirectory(targetDir, sourceImageFiles) {
         // Check if this file exists in source
         const relativePath = path.relative(targetDir, itemPath).replace(/\\/g, '/');
         if (!sourceFileSet.has(relativePath)) {
+          console.log(`🗑️  Eliminando: ${relativePath} (no está en sourceFileSet)`);
           await fs.unlink(itemPath);
           removed++;
         }
@@ -357,12 +363,19 @@ async function cleanupTargetDirectory(targetDir, sourceImageFiles) {
 async function syncAllImages() {
   log.info('🖼️ Syncing images from content to public directory...');
 
+  // Accumulate all image files from all sources for unified cleanup
+  const allImageFiles = [];
+
   for (const config of IMAGE_SYNC_CONFIGS) {
     const result = await syncImagesForConfig(config);
     if (result.synced > 0 || result.skipped > 0) {
       log.info(`📁 Syncing ${config.name} images...`);
       if (result.synced > 0) log.info(`   Synced ${result.synced} files`);
       if (result.skipped > 0) log.info(`   Skipped ${result.skipped} files that were unchanged`);
+    }
+    // Accumulate image files for unified cleanup
+    if (result.imageFiles) {
+      allImageFiles.push(...result.imageFiles);
     }
   }
 
@@ -371,6 +384,10 @@ async function syncAllImages() {
   for (const contentType of contentTypes) {
     await syncFolderBasedImages(contentType);
   }
+
+  // Unified cleanup: consider ALL sources before removing anything
+  log.info('🧹 Running unified cleanup...');
+  await cleanupTargetDirectory('public/attachments', allImageFiles);
 
   log.info('🎉 Image sync complete!');
 }

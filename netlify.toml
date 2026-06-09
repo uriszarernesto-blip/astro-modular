@@ -212,18 +212,6 @@
   force = true
 
 [[redirects]]
-  from = "/projects/obsidian-astro-composer"
-  to = "/projects/astro-composer"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/projects/obsidian-astro-suite"
-  to = "/projects/vault-cms"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/docs/api-reference"
   to = "/docs/api"
   status = 301
@@ -232,6 +220,12 @@
 [[redirects]]
   from = "/docs/astro-modular-configuration"
   to = "/docs/configuration"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/docs/alias-del-documento"
+  to = "/docs/multiblog-guide"
   status = 301
   force = true
 

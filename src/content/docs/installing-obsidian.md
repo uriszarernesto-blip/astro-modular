@@ -1,16 +1,22 @@
 ---
 title: Instalación de Obsidian
 description: Guía simple para instalar Obsidian para tu blog Astro Modular
-category: Software Opcional
-order: 1
-version: 1.0.0
-lastModified: 2026-02-22
-image: "[[attachments/obsidian-cover.png]]"
-imageAlt: Logo de Obsidian con fondo negro.
-hideCoverImage: false
-hideTOC: false
+type: doc
+lang: es-ES
 draft: false
-featured: true
+authors:
+- Ernesto Uriszar
+updatedDate: '2026-02-22T00:00:00.000Z'
+categories:
+- software-opcional
+order: 1
+image: '/attachments/obsidian-cover.webp'
+imageAlt: Logo de Obsidian con fondo negro.
+hideTOC: false
+showTOC: false
+hideCoverImage: false
+noIndex: false
+aliases: []
 ---
 Esta guía te muestra cómo instalar Obsidian para usarlo con tu blog Astro Modular.
 

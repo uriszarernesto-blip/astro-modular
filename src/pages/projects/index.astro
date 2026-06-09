@@ -36,8 +36,8 @@ const isDev = import.meta.env.DEV;
 const visibleProjects = allProjects
   .filter(project => shouldShowContent(project, isDev))
   .sort((a, b) => {
-    const dateA = isValidDate(a.data.date) ? a.data.date : new Date(0);
-    const dateB = isValidDate(b.data.date) ? b.data.date : new Date(0);
+    const dateA = isValidDate(a.data.pubDate) ? a.data.pubDate : new Date(0);
+    const dateB = isValidDate(b.data.pubDate) ? b.data.pubDate : new Date(0);
     return dateB.getTime() - dateA.getTime();
   });
 

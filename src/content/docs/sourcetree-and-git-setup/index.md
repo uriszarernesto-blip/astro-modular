@@ -1,18 +1,24 @@
 ---
 title: Configuración de SourceTree y Git
 description: Guía completa para configurar SourceTree y Git para tu blog Astro Modular
-category: Software Opcional
+type: doc
+lang: es-ES
+draft: false
+authors:
+- Ernesto Uriszar
+updatedDate: '2024-01-15T00:00:00.000Z'
+categories:
+- software-opcional
 order: 2
 version: 1.0.0
-lastModified: 2024-01-15
-image: "[[sourcetree.png]]"
+image: /attachments/sourcetree.webp
 imageAlt: Logo de SourceTree con fondo azul.
-hideCoverImage: false
 hideTOC: false
-draft: false
-featured: false
+showTOC: false
+hideCoverImage: false
+noIndex: false
 aliases:
-  - sourcetree-and-git
+- sourcetree-and-git
 ---
 Esta guía completa te guiará a través de la configuración de SourceTree y Git para tu blog Astro Modular, habilitando flujos de trabajo de control de versiones y despliegue fluidos.
 

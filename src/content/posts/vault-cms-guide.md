@@ -1,23 +1,33 @@
 ---
-title: Guía de Vault CMS
-date: 2026-04-29
+title: 'Guía de Vault CMS'
 description: Cómo usar esta bóveda de Obsidian como sistema de gestión de contenido.
+type: post
+lang: es-ES
+draft: false
+authors:
+  - 'Ernesto Uriszar'
+pubDate: '2026-04-29T00:00:00.000Z'
+updatedDate: '2026-04-29T00:00:00.000Z'
+categories: []
 tags:
   - tutorial
   - configuración
   - astro
   - obsidian
-image: "[[attachments/vault-cms-cover.png]]"
-imageAlt: Logos de Astro y Obsidian apilados verticalmente con un signo "+" (más) entre ellos.
-imageOG: true
-hideCoverImage: true
-hideTOC: false
-targetKeyword: vault cms
-draft: false
+featured: false
+allowComments: true
+share: true
+image: '/attachments/vault-cms-cover.webp'
+imageAlt: 'Logos de Astro y Obsidian apilados verticalmente con un signo "+" (más) entre ellos.'
+canonicalUrl: null
 aliases:
   - astro-suite-vault-modular-guide
   - astro-suite-obsidian-vault-guide-astro-modular
   - obsidian-vault-guide
+noIndex: false
+hideTOC: false
+showTOC: false
+hideCoverImage: true
 ---
 ![Logo de Vault CMS](attachments/vault-cms-cover.png)
 

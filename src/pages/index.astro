@@ -56,8 +56,8 @@ if (siteConfig.homeOptions.projects.enabled && siteConfig.optionalContentTypes.p
     // Show up to configured count of featured projects
             featuredProjects = featuredOnly
               .sort((a, b) => {
-                const dateA = isValidDate(a.data.date) ? a.data.date : new Date(0);
-                const dateB = isValidDate(b.data.date) ? b.data.date : new Date(0);
+                const dateA = isValidDate(a.data.pubDate) ? a.data.pubDate : new Date(0);
+                const dateB = isValidDate(b.data.pubDate) ? b.data.pubDate : new Date(0);
                 return dateB.getTime() - dateA.getTime();
               })
               .slice(0, siteConfig.homeOptions.projects.count);
@@ -65,8 +65,8 @@ if (siteConfig.homeOptions.projects.enabled && siteConfig.optionalContentTypes.p
     // Fallback to most recent projects if no featured ones
     featuredProjects = visibleProjects
       .sort((a, b) => {
-        const dateA = isValidDate(a.data.date) ? a.data.date : new Date(0);
-        const dateB = isValidDate(b.data.date) ? b.data.date : new Date(0);
+        const dateA = isValidDate(a.data.pubDate) ? a.data.pubDate : new Date(0);
+        const dateB = isValidDate(b.data.pubDate) ? b.data.pubDate : new Date(0);
         return dateB.getTime() - dateA.getTime();
       })
       .slice(0, siteConfig.homeOptions.projects.count);
