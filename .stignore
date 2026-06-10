@@ -1,0 +1,32 @@
+// Archivos pesados de desarrollo (se regeneran solos)
+node_modules
+.astro
+dist
+build
+.cache
+
+// Archivos basura del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+.Spotlight-V100
+.Trashes
+.fseventsd
+Icon
+._*
+
+// Archivos temporales y logs
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+// Conflictos de Syncthing
+*.sync-conflict-*
+*.sync-conflict-archived-*

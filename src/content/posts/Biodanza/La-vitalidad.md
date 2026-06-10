@@ -1,12 +1,12 @@
 ---
-title: 'La línea de vitalidad en Biodanza: Fundamentos y vivencia'
-slug: la-linea-de-vitalidad-en-biodanza-fundamentos-y-vivencia
-description: Análisis conceptual de la línea de vitalidad dentro del sistema Biodanza, su impacto en la autorregulación orgánica y la renovación celular.
+title: 'La Línea de Vitalidad en Biodanza: Fundamentos y Vivencia'
+slug: la-vitalidad
+description: 'Análisis conceptual de la línea de vitalidad dentro del sistema Biodanza, su impacto en la autorregulación orgánica y la renovación celular.'
 type: post
 lang: es-ES
 draft: false
 authors:
-  - 'Admin'
+  - Admin
 pubDate: 2026-06-01T10:27:00.000Z
 updatedDate: 2026-06-01T10:27:00.000Z
 categories:
@@ -22,34 +22,16 @@ share: true
 image: '/attachments/vitalidad.webp'
 imageAlt: 'Representación conceptual del dinamismo, el movimiento integrado y la energía biológica en el ser humano.'
 canonicalUrl: null
-aliases: []
+aliases:
+  - 'La Línea de Vitalidad en Biodanza: Fundamentos y Vivencia'
+  - la-vitalidad
+  - La Vitalidad
 noIndex: false
 hideTOC: false
 showTOC: false
 hideCoverImage: false
 ---
-# La línea de vitalidad en Biodanza: Fundamentos y vivencia
-
-> **Resumen:** Análisis conceptual de la línea de vitalidad dentro del sistema Biodanza, su impacto en la autorregulación orgánica y la renovación celular.
-> *Este documento sirve para comprender cómo el movimiento integrado y la música estimulan el potencial homeostático y la alegría de vivir.*
-
-**Palabras clave:** [[biodanza]], [[vitalidad]], [[vivencia]], [[autorregulacion]]
-
----
-
-| Campo | Valor |
-| :--- | :--- |
-| **Código Numérico** | 202606011227 |
-| **Clasificación** | analisis |
-| **Origen** | Sistema Biodanza y bases biocéntricas |
-| **Fecha de Creación** | 2026-06-01 |
-| **Tiempo de Lectura** | 2 min |
-
----
-
-## Introducción a la Línea de Vitalidad
-
-En el marco teórico de [[Biodanza]], la **vitalidad** es una de las cinco líneas prioritarias de la [vivencia][1]. Representa el desarrollo del potencial genético vinculado al equilibrio biológico, la [[energía]] para la acción y el instinto de conservación. 
+n el marco teórico de [[biodanza]], la **vitalidad** es una de las cinco líneas prioritarias de la [vivencia][1]. Representa el desarrollo del potencial genético vinculado al equilibrio biológico, la [[energía]] para la acción y el instinto de conservación. 
 
 No se limita a la fuerza física, sino a la capacidad de experimentar el cuerpo como un organismo integrado, saludable y pulsante.
 
@@ -141,9 +123,3 @@ Cuando estos componentes interactúan armónicamente, el organismo transita desd
 1. **[1] [[Vivencia]]:** Un estado psicofísico de plenitud vivido en el momento presente, con intensa percepción de uno mismo y del entorno.
 2. **[2] Renovación celular:** Proceso fisiológico de reparación y limpieza metabólica optimizado durante los estados de reposo integrativos.
 3. **[3] Homeostasis biológica:** Capacidad del organismo para mantener una condición interna estable compensando los cambios del entorno.
-
----
-
-## Registro de Modificaciones
-
-* **2026-06-01:** Creación e indexación original del documento sobre la línea de vitalidad en formato Markdown para Obsidian.

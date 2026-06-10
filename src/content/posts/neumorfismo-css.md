@@ -1,16 +1,16 @@
 ---
 title: 'Neumorfismo en el Desarrollo Web: Estética de Interfaces Blandas con Astro'
-slug: neumorfismo-en-el-desarrollo-web-estetica-de-interfaces-blandas-con-astro
-description: Análisis técnico y práctico del neumorfismo como tendencia de diseño UI, su implementación mediante CSS moderno y su integración eficiente en el framework Astro.
+slug: neumorfismo-css
+description: 'Análisis técnico y práctico del neumorfismo como tendencia de diseño UI, su implementación mediante CSS moderno y su integración eficiente en el framework Astro.'
 type: post
 lang: es-ES
 draft: false
 authors:
-  - 'Admin'
+  - Admin
 pubDate: 2026-05-27T23:40:00.000Z
 updatedDate: 2026-05-27T23:40:00.000Z
 categories:
-  - tecnología
+  - tecnologia
 tags:
   - neumorfismo
   - css
@@ -24,7 +24,11 @@ share: true
 image: '/attachments/Neumorfismo.webp'
 imageAlt: 'Representación conceptual de interfaces de usuario basadas en el estilo neumorfista'
 canonicalUrl: 'https://neumorphism.io/'
-aliases: []
+aliases:
+  - 'Neumorfismo en el Desarrollo Web: Estética de Interfaces Blandas con Astro'
+  - Neumorfismo CSS
+  - neumorfismo-css
+  - neumorfismo
 noIndex: false
 hideTOC: false
 showTOC: false

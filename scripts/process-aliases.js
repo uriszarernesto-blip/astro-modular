@@ -235,7 +235,7 @@ async function processMarkdownFile(filePath) {
       delete frontmatter.aliases;
     } else {
       // Update frontmatter with cleaned aliases
-      frontmatter.aliases = cleanAliases.length === 1 ? cleanAliases[0] : cleanAliases;
+      frontmatter.aliases = cleanAliases; // FORCE ARRAY ALWAYS
     }
     
     // Only write back if we made changes (removed aliases or cleaned them)

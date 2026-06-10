@@ -1,12 +1,12 @@
 ---
 title: 'El Aura'
-slug: el-aura-1
-description: Análisis conceptual del aura como campo electromagnético y sutil que rodea a los seres vivos y refleja su estado interior.
+slug: el-aura
+description: 'Análisis conceptual del aura como campo electromagnético y sutil que rodea a los seres vivos y refleja su estado interior.'
 type: post
 lang: es-ES
 draft: false
 authors:
-  - 'Admin'
+  - Admin
 pubDate: 2026-05-27T23:12:00.000Z
 updatedDate: 2026-05-27T23:12:00.000Z
 categories:
@@ -19,7 +19,10 @@ share: true
 image: '/attachments/aura.webp'
 imageAlt: 'Representación visual de los campos sutiles y vibracionales que componen el aura humana.'
 canonicalUrl: 'https://es.wikipedia.org/wiki/aura'
-aliases: []
+aliases:
+  - 'El Aura'
+  - el-aura
+  - Aura
 noIndex: false
 hideTOC: false
 showTOC: false
@@ -97,7 +100,7 @@ Cuando la ansiedad toma el control, el aura sufre cambios específicos que puede
 |**Técnica**|**Efecto en el Aura**|
 |---|---|
 |**[[respiración consciente]] profunda**|"Limpia" las impurezas del aura y la expande con aire fresco (Prana).|
-|**[[Biodanza]]**|Al moverte con intención, "alineas" las capas de tu aura y eliminas los bloqueos que quedaron de la ansiedad.|
+|**[[biodanza]]**|Al moverte con intención, "alineas" las capas de tu aura y eliminas los bloqueos que quedaron de la ansiedad.|
 |**[[Grounding]]**|Actúa como un cable a tierra que descarga la estática del aura, dándole estructura y densidad.|
 |**[[Agua]]**|El agua es un excelente conductor energético; un baño (o incluso mojarte las manos y la cara) limpia físicamente las cargas que el aura ha acumulado.|
 

@@ -1,14 +1,16 @@
 ---
 title: Demo de Embeds de Obsidian
+slug: obsidian-embeds-demo
 description: Demostración de embeds estilo Obsidian.
 type: post
 lang: es-ES
 draft: false
 authors:
-  - 'Ernesto Uriszar'
-pubDate: '2025-09-09T00:00:00.000Z'
-updatedDate: '2025-09-09T00:00:00.000Z'
-categories: []
+  - Ernesto Uriszar
+pubDate: 2025-09-09T00:00:00.000Z
+updatedDate: 2025-09-09T00:00:00.000Z
+categories:
+  - tecnologia
 tags:
   - obsidian
   - tutorial
@@ -16,13 +18,11 @@ tags:
 featured: false
 allowComments: true
 share: true
-image: '/attachments/galaxy.webp'
+image: /attachments/galaxy.webp
 imageAlt: Galaxia
 canonicalUrl: null
 aliases:
-  - mermaid-test
-  - mermaid-diagram-test
-  - mermaid-diagrams
+  - Demo de Embeds de Obsidian
 noIndex: false
 hideTOC: false
 showTOC: false

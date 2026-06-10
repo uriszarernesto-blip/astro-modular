@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: uajvn-yrgst
+created: 2026-06-09T03:52:10+02:00

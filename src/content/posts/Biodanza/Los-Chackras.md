@@ -1,12 +1,12 @@
 ---
-title: 'Los chakras y el sistema energético humano'
-slug: los-chakras-y-el-sistema-energetico-humano
-description: Análisis conceptual de los siete chakras principales como centros de actividad y transformación de la energía vital en el cuerpo.
+title: 'Los Chakras y el Sistema Energético Humano'
+slug: los-chakras
+description: 'Análisis conceptual de los siete chakras principales como centros de actividad y transformación de la energía vital en el cuerpo.'
 type: post
 lang: es-ES
 draft: false
 authors:
-  - 'Admin'
+  - Admin
 pubDate: 2026-05-27T23:48:00.000Z
 updatedDate: 2026-05-27T23:48:00.000Z
 categories:
@@ -22,33 +22,15 @@ share: true
 image: '/attachments/chackras.webp'
 imageAlt: 'Representación de la alineación de los siete chakras principales a lo largo de la columna vertebral.'
 canonicalUrl: 'https://ejemplo.com/recurso'
-aliases: []
+aliases:
+  - 'Los Chakras y el Sistema Energético Humano'
+  - los-chakras
+  - Los Chakras
 noIndex: false
 hideTOC: false
 showTOC: false
 hideCoverImage: false
 ---
-# Los chakras y el sistema energético humano
-
-> **Resumen:** Análisis conceptual de los siete chakras principales como centros de actividad y transformación de la [[energía vital ]]en el [[cuerpo]].
-> *Este documento sirve para comprender la distribución de las frecuencias vibracionales y su impacto en la estabilidad psicoemocional.*
-
-**Palabras clave:** [[chakras]], [[energia]], [[vortices]], anatomia-sutil
-
----
-
-| Campo | Valor |
-| :--- | :--- |
-| **Código Numérico** | 202606011207 |
-| **Clasificación** | analisis |
-| **Origen** | Tradición [[bioenergética]] y del [[esoterismo]] |
-| **Fecha de Creación** | 2026-06-01 |
-| **Tiempo de Lectura** | 2 min |
-
----
-
-## Introducción a los Centros Energéticos
-
 Los **chakras** son vórtices o centros de fuerza que se localizan en el cuerpo sutil del ser humano. Su función principal es recibir, transformar y distribuir la [energia-vital][1] a través de toda la estructura anatómica, actuando como puentes de conexión entre el plano físico, el emocional y el mental.
 
 La palabra chakra proviene del sánscrito y significa **"rueda" o "disco"**, haciendo alusión a su constante movimiento giratorio y dinámico.
@@ -80,9 +62,3 @@ Cada centro opera bajo una **[[frecuencia vibratoria a]]scendente**. Cuando un v
 1. **[1] [[Energía vital]]:** Conocida en diversas tradiciones como [[Prana]] o [[Qi]], es la fuerza primordial que sustenta y anima todos los procesos vivos.
 2. **[2] Relaciones afectivas:** Vínculos e interacciones emocionales que el individuo establece con su entorno y con otros seres.
 3. **[3] [[Homeostasis]] sutil:** Estado de equilibrio dinámico y armonía entre los diferentes cuerpos energéticos y sus respectivos centros.
-
----
-
-## Registro de Modificaciones
-
-* **2026-06-01:** Creación del documento original y codificación de metadatos para la gestión del conocimiento.

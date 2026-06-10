@@ -1,26 +1,29 @@
 ---
-title: 'Guía de Vault CMS'
+title: Guía de Vault CMS
+slug: vault-cms-guide
 description: Cómo usar esta bóveda de Obsidian como sistema de gestión de contenido.
 type: post
 lang: es-ES
 draft: false
 authors:
-  - 'Ernesto Uriszar'
-pubDate: '2026-04-29T00:00:00.000Z'
-updatedDate: '2026-04-29T00:00:00.000Z'
-categories: []
+  - Ernesto Uriszar
+pubDate: 2026-04-29T00:00:00.000Z
+updatedDate: 2026-04-29T00:00:00.000Z
+categories:
+  - tecnologia
 tags:
   - tutorial
-  - configuración
+  - configuracion
   - astro
   - obsidian
 featured: false
 allowComments: true
 share: true
-image: '/attachments/vault-cms-cover.webp'
-imageAlt: 'Logos de Astro y Obsidian apilados verticalmente con un signo "+" (más) entre ellos.'
+image: /attachments/vault-cms-cover.webp
+imageAlt: Logos de Astro y Obsidian apilados verticalmente con un signo "+" (más) entre ellos.
 canonicalUrl: null
 aliases:
+  - Guía de Vault CMS
   - astro-suite-vault-modular-guide
   - astro-suite-obsidian-vault-guide-astro-modular
   - obsidian-vault-guide
@@ -29,10 +32,6 @@ hideTOC: false
 showTOC: false
 hideCoverImage: true
 ---
-![Logo de Vault CMS](attachments/vault-cms-cover.png)
-
-## Descripción General
-
 Todos los plugins, atajos de teclado y el tema pueden personalizarse a tu gusto, pero esto es lo que viene activado por defecto.
 
 ## Filosofía
@@ -250,7 +249,7 @@ Bajo la configuración de Toolbar, puedes establecer la acción rápida de móvi
 
 Debajo de eso puedes ajustar qué opciones están disponibles para ti en la barra de herramientas de móvil.
 
-#### Appearance
+#### Apariencia
 
 Bajo la configuración de Appearance, localiza "Interface" y el botón "Manage" de la opción "Ribbon menu configuration". Puedes establecer tu elemento de acceso rápido preferido de la lista, y personalizar qué elementos aparecen en el menú de cinta.
 

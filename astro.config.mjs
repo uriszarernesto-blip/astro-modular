@@ -2,7 +2,8 @@ import { defineConfig } from 'astro/config';
 import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
 import mdx from '@astrojs/mdx';
-import { remarkInternalLinks, remarkFolderImages, remarkImageCaptions } from './src/utils/internallinks.ts';
+import { remarkWikilinksSmart, remarkFolderImages, remarkImageCaptions } from './src/utils/internallinks.ts';
+import { remarkWikilinksSmart } from './src/utils/remark-wikilinks-smart.ts';
 import remarkCallouts from './src/utils/remark-callouts.ts';
 import remarkImageGrids from './src/utils/remark-image-grids.ts';
 import remarkMermaid from './src/utils/remark-mermaid.ts';
@@ -87,9 +88,13 @@ export default defineConfig({
   '/contact-me': '/contact',
   '/contact-us': '/contact',
   '/privacy': '/privacy-policy',
-  '/posts/mermaid-test': '/posts/obsidian-embeds-demo',
-  '/posts/mermaid-diagram-test': '/posts/obsidian-embeds-demo',
-  '/posts/mermaid-diagrams': '/posts/obsidian-embeds-demo',
+  '/posts/Titulo de Ejemplo': '/posts/librerias-tailwind-css',
+  '/posts/Librerías Tailwind CSS': '/posts/librerias-tailwind-css',
+  '/posts/Directorio Avanzado de Plantillas Gratuitas para Tailwind CSS': '/posts/los-mejores-templates-gratis-tailwind',
+  '/posts/templates-gratis-tailwind': '/posts/los-mejores-templates-gratis-tailwind',
+  '/posts/Los mejores templates gratis de Tailwind': '/posts/los-mejores-templates-gratis-tailwind',
+  '/posts/Demo de Embeds de Obsidian': '/posts/obsidian-embeds-demo',
+  '/posts/Guía de Vault CMS': '/posts/vault-cms-guide',
   '/posts/astro-suite-vault-modular-guide': '/posts/vault-cms-guide',
   '/posts/astro-suite-obsidian-vault-guide-astro-modular': '/posts/vault-cms-guide',
   '/posts/obsidian-vault-guide': '/posts/vault-cms-guide',
@@ -138,7 +143,7 @@ image: {
   markdown: {
       remarkPlugins: [
       remarkObsidianImageSize, // Parse Obsidian image size syntax first
-      remarkInternalLinks,
+      remarkWikilinksSmart,
       remarkInlineTags,
       remarkObsidianComments, // Remove Obsidian comments (%%...%%) early in processing
       remarkFolderImages,

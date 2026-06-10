@@ -1,12 +1,12 @@
 ---
 title: 'Prueba: Sistema Multiblog'
-slug: prueba-multiblog
-description: Post de prueba para validar el nuevo sistema de frontmatter multiblog.
+slug: test-multiblog
+description: 'Post de prueba para validar el nuevo sistema de frontmatter multiblog.'
 type: post
 lang: es-ES
 draft: false
 authors:
-  - 'Ernesto Uriszar'
+  - Ernesto Uriszar
 pubDate: 2026-06-08T12:00:00Z
 updatedDate: 2026-06-08T12:00:00Z
 categories:
@@ -21,7 +21,10 @@ share: true
 image: null
 imageAlt: null
 canonicalUrl: null
-aliases: []
+aliases:
+  - 'Prueba: Sistema Multiblog'
+  - test-multiblog
+  - Prueba Multiblog
 noIndex: false
 hideTOC: false
 showTOC: false

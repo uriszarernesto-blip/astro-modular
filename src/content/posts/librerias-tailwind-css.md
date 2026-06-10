@@ -1,50 +1,33 @@
 ---
-title: 'Titulo de Ejemplo'
-slug: titulo-de-ejemplo-1
+title: Titulo de Ejemplo
+slug: librerias-tailwind-css
 description: Descripción conceptual...
 type: post
 lang: es-ES
 draft: false
 authors:
-  - 'Admin'
+  - Admin
 pubDate: 2026-06-04T00:00:57.000Z
 updatedDate: 2026-06-04T00:00:57.000Z
 categories:
-  - tecnología
+  - tecnologia
 tags:
   - tag-1
   - tag-2
 featured: false
 allowComments: true
 share: true
-image: '/attachments/placeholder.webp'
-imageAlt: 'Imagen placeholder.'
-canonicalUrl: 'https://ejemplo.com/recurso'
-aliases: []
+image: /attachments/placeholder.webp
+imageAlt: Imagen placeholder.
+canonicalUrl: https://ejemplo.com/recurso
+aliases:
+  - Titulo de Ejemplo
+  - Librerías Tailwind CSS
 noIndex: false
 hideTOC: false
 showTOC: false
 hideCoverImage: false
 ---
-# `= this.title`
-
-> [!abstract] `= this.description`
-> Una recopilación exhaustiva y estructurada de las 50 mejores librerías de componentes y plantillas de [[Tailwind CSS]] para optimizar tu flujo de trabajo en desarrollo frontend.
-
-`= this.file.tags`
-
----
-
-## Contexto y Metadatos
-
-* **ID:** `= this.id`
-* **Clasificación:** `= this.type` ➔ `= this.subtype`
-* **Origen:** `= this.url`
-
----
-
-## Desarrollo del Contenido
-
 El ecosistema de [[Tailwind CSS]] ha transformado la ingeniería frontend mediante su enfoque *utility-first*. A diferencia de frameworks monolíticos, Tailwind otorga un control absoluto del diseño, aunque conlleva el desafío de construir cada elemento desde cero. Las librerías de componentes actúan como el puente necesario para escalar esta productividad, especialmente en proyectos de alto rendimiento con Astro.
 
 ### Clasificación de Recursos UI

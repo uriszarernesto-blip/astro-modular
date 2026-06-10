@@ -176,20 +176,44 @@
   force = true
 
 [[redirects]]
-  from = "/posts/mermaid-test"
+  from = "/posts/Titulo de Ejemplo"
+  to = "/posts/librerias-tailwind-css"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/posts/Librerías Tailwind CSS"
+  to = "/posts/librerias-tailwind-css"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/posts/Directorio Avanzado de Plantillas Gratuitas para Tailwind CSS"
+  to = "/posts/los-mejores-templates-gratis-tailwind"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/posts/templates-gratis-tailwind"
+  to = "/posts/los-mejores-templates-gratis-tailwind"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/posts/Los mejores templates gratis de Tailwind"
+  to = "/posts/los-mejores-templates-gratis-tailwind"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/posts/Demo de Embeds de Obsidian"
   to = "/posts/obsidian-embeds-demo"
   status = 301
   force = true
 
 [[redirects]]
-  from = "/posts/mermaid-diagram-test"
-  to = "/posts/obsidian-embeds-demo"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/posts/mermaid-diagrams"
-  to = "/posts/obsidian-embeds-demo"
+  from = "/posts/Guía de Vault CMS"
+  to = "/posts/vault-cms-guide"
   status = 301
   force = true
 

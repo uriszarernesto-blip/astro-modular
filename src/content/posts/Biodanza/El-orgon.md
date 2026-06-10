@@ -1,12 +1,12 @@
 ---
 title: 'El Orgón'
 slug: el-orgon
-description: Descubre qué es el orgón y cómo funcionan las orgonitas. Explora la teoría de la energía vital de Wilhelm Reich, su composición y sus usos actuales.
+description: 'Descubre qué es el orgón y cómo funcionan las orgonitas. Explora la teoría de la energía vital de Wilhelm Reich, su composición y sus usos actuales.'
 type: post
 lang: es-ES
 draft: false
 authors:
-  - 'Admin'
+  - Admin
 pubDate: 2026-05-16T00:00:00.000Z
 updatedDate: 2026-05-16T00:00:00.000Z
 categories:
@@ -24,16 +24,15 @@ share: true
 image: '/attachments/orgon.webp'
 imageAlt: 'El Orgón'
 canonicalUrl: 'https://ejemplo.com/recurso'
-aliases: []
+aliases:
+  - 'El Orgón'
+  - el-orgon
+  - Orgón
 noIndex: false
 hideTOC: false
 showTOC: false
 hideCoverImage: false
 ---
-# El Orgón
-
-# El Orgón
-
 El **orgón** (u *orgonita*) es una estructura compuesta por resina orgánica, virutas de metal y un cristal de cuarzo. Este concepto se basa en las teorías de **[[Wilhelm Reich]]** (década de 1930), quien postuló la existencia de una [[energía vital]] cósmica universal no medible por la ciencia convencional.
 
 ## Composición Técnica del Dispositivo

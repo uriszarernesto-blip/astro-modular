@@ -1,12 +1,12 @@
 ---
-title: 'La trascendencia: Superación de los límites del yo'
-slug: la-trascendencia-superacion-de-los-limites-del-yo
-description: Análisis conceptual y filosófico de la trascendencia como el estado de ir más allá del ego, la experiencia ordinaria y los límites físicos.
+title: 'La Trascendencia: Superación de los Límites del Yo'
+slug: la-trascendencia
+description: 'Análisis conceptual y filosófico de la trascendencia como el estado de ir más allá del ego, la experiencia ordinaria y los límites físicos.'
 type: post
 lang: es-ES
 draft: false
 authors:
-  - 'Admin'
+  - Admin
 pubDate: 2026-06-01T10:25:00.000Z
 updatedDate: 2026-06-01T10:25:00.000Z
 categories:
@@ -22,33 +22,15 @@ share: true
 image: '/attachments/trascendencia.webp'
 imageAlt: 'Representación simbólica de la expansión de la mente y la disolución de los límites de la individualidad.'
 canonicalUrl: null
-aliases: []
+aliases:
+  - 'La Trascendencia: Superación de los Límites del Yo'
+  - la-trascendencia
+  - La Trascendencia
 noIndex: false
 hideTOC: false
 showTOC: false
 hideCoverImage: false
 ---
-# La trascendencia: Superación de los límites del yo
-
-> **Resumen:** Análisis conceptual y filosófico de la trascendencia como el estado de ir más allá del ego, la experiencia ordinaria y los límites físicos.
-> *Este documento explora la necesidad inherente del ser humano de conectar con realidades superiores y la disolución de la barrera del yo individual.*
-
-**Palabras clave:** trascendencia, conciencia, filosofia, espiritualidad
-
----
-
-| Campo | Valor |
-| :--- | :--- |
-| **Código Numérico** | 202606011225 |
-| **Clasificación** | análisis / filosofía |
-| **Origen** | Filosofía existencial y tradiciones místicas |
-| **Fecha de Creación** | 2026-06-01 |
-| **Tiempo de Lectura** | 3 min |
-
----
-
-## Introducción al Concepto de Trascendencia
-
 La **trascendencia** (del latín *transcedere*, que significa "ir más allá", "escalar por encima") hace referencia al acto y la consecuencia de superar las fronteras de la experiencia puramente física, empírica y biológica. En la historia del pensamiento, representa la transición desde la inmanencia —lo que está contenido dentro de los límites del mundo material observable— hacia una dimensión de orden superior.
 
 No se trata de una huida de la realidad, sino de una **ampliación de la percepción** que permite al individuo reconocerse como parte de una totalidad más vasta.
@@ -96,9 +78,3 @@ El equilibrio entre la experiencia terrenal y la búsqueda de lo absoluto define
 1. **[1] Conciencia unitaria:** El estado de percepción en el que se disuelve la dualidad sujeto-objeto, experimentando una unión intrínseca con todo lo existente.
 2. **[2] Constructo del [[ego]]:** La estructura psíquica mental que crea la ilusión de separación, identidad personal y continuidad del "[[yo]]" en oposición al mundo exterior.
 3. **[3] Escapismo espiritual:** El uso de prácticas o conceptos espirituales para evitar afrontar heridas psicológicas, traumas personales o responsabilidades del plano físico.
-
----
-
-## Registro de Modificaciones
-
-* **2026-06-01:** Creación e indexación del documento bajo la estructura estandarizada de gestión del conocimiento.

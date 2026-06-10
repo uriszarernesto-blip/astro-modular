@@ -1,16 +1,16 @@
 ---
 title: 'Directorio Avanzado de Plantillas Gratuitas para Tailwind CSS'
-slug: directorio-avanzado-de-plantillas-gratuitas-para-tailwind-css
-description: Compilación curada y clasificada de repositorios y sitios web que ofrecen plantillas 100% gratuitas basadas en Tailwind CSS para desarrollo frontend rápido.
+slug: templates-gratis-tailwind
+description: 'Compilación curada y clasificada de repositorios y sitios web que ofrecen plantillas 100% gratuitas basadas en Tailwind CSS para desarrollo frontend rápido.'
 type: post
 lang: es-ES
 draft: false
 authors:
-  - 'Admin'
+  - Admin
 pubDate: 2026-05-27T23:48:00.000Z
 updatedDate: 2026-05-27T23:48:00.000Z
 categories:
-  - tecnología
+  - tecnologia
 tags:
   - tailwindcss
   - templates
@@ -24,7 +24,10 @@ share: true
 image: '/attachments/tailwind.webp'
 imageAlt: 'Representación conceptual de plantillas de diseño web moderno'
 canonicalUrl: 'https://htmlrev.com/free-tailwind-templates.html'
-aliases: []
+aliases:
+  - 'Directorio Avanzado de Plantillas Gratuitas para Tailwind CSS'
+  - templates-gratis-tailwind
+  - Los mejores templates gratis de Tailwind
 noIndex: false
 hideTOC: false
 showTOC: false

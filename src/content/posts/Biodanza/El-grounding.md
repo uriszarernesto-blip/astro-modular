@@ -1,12 +1,12 @@
 ---
 title: 'Grounding: La Ciencia de la Conexión Biológica'
-slug: grounding-la-ciencia-de-la-conexion-biologica
-description: Un análisis profundo sobre la práctica del grounding o earthing. Exploramos su impacto en la fisiología humana y su integración como herramienta de autorregulación en Biodanza.
+slug: el-grounding
+description: 'Un análisis profundo sobre la práctica del grounding o earthing. Exploramos su impacto en la fisiología humana y su integración como herramienta de autorregulación en Biodanza.'
 type: post
 lang: es-ES
 draft: false
 authors:
-  - 'Admin'
+  - Admin
 pubDate: 2026-05-27T23:19:00.000Z
 updatedDate: 2026-05-27T23:19:00.000Z
 categories:
@@ -23,34 +23,16 @@ share: true
 image: '/attachments/grounding.webp'
 imageAlt: 'Representación conceptual de la conexión eléctrica del cuerpo humano con la superficie terrestre'
 canonicalUrl: 'https://en.wikipedia.org/wiki/Earthing'
-aliases: []
+aliases:
+  - 'Grounding: La Ciencia de la Conexión Biológica'
+  - el-grounding
+  - Grounding
 noIndex: false
 hideTOC: false
 showTOC: false
 hideCoverImage: false
 ---
-heroImageAlt: Representación conceptual de la conexión eléctrica del cuerpo humano con la superficie terrestre
----
-# `= this.title`
-
-> [!abstract] `= this.description`
-> Un análisis profundo sobre la práctica del grounding o earthing. Exploramos su impacto en la fisiología humana y su integración como herramienta de autorregulación en Biodanza.
-
-`= this.file.tags`
-
----
-
-## Contexto y Metadatos
-
-* **ID:** `= this.id`
-* **Clasificación:** `= this.type` ➔ `= this.subtype`
-* **Origen:** `= this.url`
-
----
-
-## Desarrollo del Contenido
-
-El **Grounding**, también conocido como *Earthing*, es la práctica de establecer un contacto físico directo con la superficie de la Tierra. Desde la perspectiva de la [[Biodanza]], esta no es solo una acción mecánica, sino una necesidad biológica profunda para restaurar la [[Homeostasis]] del organismo y fortalecer el sentido de realidad y presencia.
+El **Grounding**, también conocido como *Earthing*, es la práctica de establecer un contacto físico directo con la superficie de la Tierra. Desde la perspectiva de la [[biodanza]], esta no es solo una acción mecánica, sino una necesidad biológica profunda para restaurar la [[Homeostasis]] del organismo y fortalecer el sentido de realidad y presencia.
 
 ### Fundamentos Biofísicos
 El principio operativo es el intercambio de electrones. La Tierra actúa como un reservorio inagotable de electrones con carga negativa. Cuando el cuerpo humano —altamente conductor debido a su composición mineral y acuosa— entra en contacto con ella, se produce un flujo electrónico.
@@ -70,7 +52,7 @@ La práctica constante del enraizamiento reporta beneficios significativos, espe
 * **Salud Mental:** La conexión con el suelo facilita la autorregulación, reduciendo la ansiedad técnica y mejorando la resiliencia emocional ante procesos de cambio.
 
 ### Integración en la Vivencia
-En nuestras sesiones en **Valladolid**, el contacto de la planta del pie con el suelo es el punto de partida fundamental para la seguridad existencial. En el marco de la [[Biodanza]], el enraizamiento permite:
+En nuestras sesiones en **Valladolid**, el contacto de la planta del pie con el suelo es el punto de partida fundamental para la seguridad existencial. En el marco de la [[biodanza]], el enraizamiento permite:
 
 1. **Recuperación del Vínculo:** Restaurar la sensación de pertenencia al ecosistema.
 2. **Presencia:** Sostener la propia presencia física como base de la identidad.
@@ -78,10 +60,3 @@ En nuestras sesiones en **Valladolid**, el contacto de la planta del pie con el 
 
 > [!tip] Nota de Implementación
 > Para maximizar los efectos del grounding, se recomienda un contacto de al menos 20-30 minutos en superficies naturales (tierra, césped, arena) con la piel limpia y libre de calzado sintético.
-
----
-
-## Historial de Cambios
-
-> **Publicado:** `= this.pubDate`
-> **Actualizado:** `= this.updatedDate`

@@ -1,12 +1,12 @@
 ---
 title: 'El Libro del desasosiego: Anatomía del Tedio Existencial'
-slug: el-libro-del-desasosiego-anatomia-del-tedio-existencial-1
-description: Un análisis profundo de la obra cumbre de Fernando Pessoa, explorando la fragmentación del yo, la heteronimia y la filosofía del desasosiego como forma de resistencia existencial.
+slug: el-libro-del-desasosiego
+description: 'Un análisis profundo de la obra cumbre de Fernando Pessoa, explorando la fragmentación del yo, la heteronimia y la filosofía del desasosiego como forma de resistencia existencial.'
 type: post
 lang: es-ES
 draft: false
 authors:
-  - 'Admin'
+  - Admin
 pubDate: 2026-05-27T23:26:00.000Z
 updatedDate: 2026-05-27T23:26:00.000Z
 categories:
@@ -23,32 +23,17 @@ share: true
 image: '/attachments/el-libro-del-desasosiego-anatomia-del-tedio-existencial.webp'
 imageAlt: 'Representación conceptual de la melancolía y el fragmentarismo literario en la obra de Pessoa'
 canonicalUrl: 'https://es.wikipedia.org/wiki/Libro_del_desasosiego'
-aliases: []
+aliases:
+  - 'El Libro del desasosiego: Anatomía del Tedio Existencial'
+  - El Libro del Desasosiego
+  - el-libro-del-desasosiego
+  - libro-del-desasosiego
 noIndex: false
 hideTOC: false
 showTOC: false
 hideCoverImage: false
 ---
-# `= this.title`
-
-> [!abstract] `= this.description`
-> Un análisis profundo de la obra cumbre de [[content/articulos/Literatura/Fernando-Pessoa]], explorando la fragmentación del yo, la heteronimia y la filosofía del desasosiego como forma de resistencia existencial.
-
-`= this.file.tags`
-
----
-
-## Contexto y Metadatos
-
-* **ID:** `= this.id`
-* **Clasificación:** `= this.type` ➔ `= this.subtype`
-* **Origen:** `= this.url`
-
----
-
-## Desarrollo del Contenido
-
-El *Libro del desasosiego* es, fundamentalmente, la bitácora de un alma que ha decidido retirarse de la arquitectura social para habitar en la introspección pura. Atribuido a [[Bernardo Soares]], este texto trasciende la categoría de diario íntimo para convertirse en un tratado sobre la condición humana y la disolución de la identidad.
+El *Libro del desasosiego* es, fundamentalmente, la bitácora de un alma que ha decidido retirarse de la arquitectura social para habitar en la introspección pura. Atribuido a Bernardo Soares, este texto trasciende la categoría de diario íntimo para convertirse en un tratado sobre la condición humana y la disolución de la identidad.
 
 ### La Filosofía del Fragmento
 La estructura de la obra es intrínsecamente moderna y precursora de las dinámicas de [[PKM]] actuales. Al estar compuesta por impresiones atomizadas, el texto permite una lectura no lineal que resuena con la estructura de una base de datos de conocimientos interconectados.
@@ -74,9 +59,7 @@ Al analizar esta obra desde una perspectiva técnica, se puede observar cómo el
 > [!tip] Conclusión Literaria
 > El desasosiego pessoano no debe entenderse como una derrota, sino como una sofisticada estrategia de preservación de la intimidad frente a la estandarización del mundo moderno.
 
----
-
-## Historial de Cambios
-
-> **Publicado:** `= this.pubDate`
-> **Actualizado:** `= this.updatedDate`
+[[fernando-pessoa]]
+[[fernando-pessoa|Fernando Pessoa]]
+[[fernando-pessoa|fernando-pessoa]]
+[[fernando-pessoa|La Esencia y el Sistema: El Legado de Fernando Pessoa]]

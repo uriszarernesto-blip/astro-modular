@@ -1,12 +1,12 @@
 ---
-title: 'El Elemento Fuego: Vitalidad, Transformacion e Identidad'
-slug: el-elemento-fuego-vitalidad-transformacion-e-identidad
-description: Analisis profundo sobre el elemento fuego como arquetipo de la voluntad, la pasion y la capacidad transformadora en la identidad humana y la expresion vital.
+title: 'El Elemento Fuego: Vitalidad, Transformación e Identidad'
+slug: el-fuego
+description: 'Análisis profundo sobre el elemento fuego como arquetipo de la voluntad, la pasión y la capacidad transformadora en la identidad humana y la expresión vital.'
 type: post
 lang: es-ES
 draft: false
 authors:
-  - 'Admin'
+  - Admin
 pubDate: 2026-05-27T23:19:00.000Z
 updatedDate: 2026-05-27T23:19:00.000Z
 categories:
@@ -21,34 +21,18 @@ featured: false
 allowComments: true
 share: true
 image: '/attachments/fuego.webp'
-imageAlt: 'Representacion del elemento fuego como fuente de energia vital y cambio'
+imageAlt: 'Representación del elemento fuego como fuente de energía vital y cambio'
 canonicalUrl: 'https://es.wikipedia.org/wiki/Fuego_(elemento)'
-aliases: []
+aliases:
+  - 'El Elemento Fuego: Vitalidad, Transformación e Identidad'
+  - el-fuego
+  - El Fuego
 noIndex: false
 hideTOC: false
 showTOC: false
 hideCoverImage: false
 ---
-# `= this.title`
-
-> [!abstract] `= this.description`
-> Analisis profundo sobre el elemento fuego como arquetipo de la voluntad, la pasion y la capacidad transformadora en la identidad humana y la expresion vital.
-
-`= this.file.tags`
-
----
-
-## Contexto y Metadatos
-
-* **ID:** `= this.id`
-* **Clasificación:** `= this.type` ➔ `= this.subtype`
-* **Origen:** `= this.url`
-
----
-
-## Desarrollo del Contenido
-
-El [[Fuego]] es el arquetipo elemental de la accion, la voluntad y el cambio. A diferencia de otros elementos, su naturaleza es intrinsecamente dinamica: consume para transformar y emite luz para revelar.
+El Fuego es el arquetipo elemental de la accion, la voluntad y el cambio. A diferencia de otros elementos, su naturaleza es intrinsecamente dinamica: consume para transformar y emite luz para revelar.
 
 ### Naturaleza del Fuego Arquetipico
 En la cosmovision de los [[4 Elementos]], el fuego representa el impulso vital que diferencia la vida de la inercia. Es la energia que permite la transmutacion de las experiencias en conocimiento y sabiduria.
@@ -75,10 +59,3 @@ El elemento fuego no puede existir de forma aislada. Su ciclo vital requiere la 
 4. **Resplandor**: El legado o aprendizaje resultante.
 
 Cuando el fuego se integra correctamente, se convierte en la fuente de la vitalidad sostenida, permitiendo que la persona actue desde su centro sin quemar sus recursos internos.
-
----
-
-## Historial de Cambios
-
-> **Publicado:** `= this.pubDate`
-> **Actualizado:** `= this.updatedDate`

@@ -1,1 +1,13 @@
-{}
+{
+  "newFileLocation": "folder",
+  "newFileFolderPath": "content/posts",
+  "attachmentFolderPath": "content/posts/attachments",
+  "alwaysUpdateLinks": true,
+  "showUnsupportedFiles": true,
+  "userIgnoreFilters": [
+    "node_modules",
+    ".astro",
+    "dist",
+    "build"
+  ]
+}

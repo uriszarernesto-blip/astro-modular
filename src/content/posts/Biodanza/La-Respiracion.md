@@ -1,12 +1,12 @@
 ---
-title: 'La respiración: Mecánica biológica y control consciente'
-slug: la-respiracion-mecanica-biologica-y-control-consciente
-description: Análisis de la respiración como proceso fisiológico fundamental y su papel regulador en el sistema nervioso mediante el control consciente.
+title: 'La Respiración: Mecánica Biológica y Control Consciente'
+slug: la-respiracion
+description: 'Análisis de la respiración como proceso fisiológico fundamental y su papel regulador en el sistema nervioso mediante el control consciente.'
 type: post
 lang: es-ES
 draft: false
 authors:
-  - 'Admin'
+  - Admin
 pubDate: 2026-06-01T10:21:00.000Z
 updatedDate: 2026-06-01T10:21:00.000Z
 categories:
@@ -22,33 +22,15 @@ share: true
 image: '/attachments/la_respiracion.webp'
 imageAlt: 'Representación gráfica de la caja torácica y el intercambio gaseoso durante los procesos de inhalación y exhalación.'
 canonicalUrl: null
-aliases: []
+aliases:
+  - 'La Respiración: Mecánica Biológica y Control Consciente'
+  - la-respiracion
+  - La Respiración
 noIndex: false
 hideTOC: false
 showTOC: false
 hideCoverImage: false
 ---
-# La respiración: Mecánica biológica y control consciente
-
-> **Resumen:** Análisis de la respiración como proceso fisiológico fundamental y su papel regulador en el [[sistema nervioso]] mediante el control [[consciente]].
-> *Este documento analiza la dualidad de la respiración como función autónoma y voluntaria, y su impacto directo en la homeostasis general.*
-
-**Palabras clave:** [[respiracion]], [[fisiologia]], [[sistema-nervioso]], [[bioenergetica]]
-
----
-
-| Campo | Valor |
-| :--- | :--- |
-| **Código Numérico** | 202606011221 |
-| **Clasificación** | análisis / ciencia |
-| **Origen** | Fisiología humana y neurobiología |
-| **Fecha de Creación** | 2026-06-01 |
-| **Tiempo de Lectura** | 3 min |
-
----
-
-## Introducción al Proceso Respiratorio
-
 La **respiración** es el proceso fisiológico primario mediante el cual los organismos vivos realizan el intercambio de gases con el medio ambiente. A nivel celular, es el mecanismo que permite la obtención de oxígeno ($O_2$) para la producción de energía y la eliminación de dióxido de carbono ($CO_2$), el principal residuo metabólico del [[cuerpo]].
 
 A diferencia de otras funciones vitales como la [[digestión]] o la [[circulación]] sanguínea, la respiración posee una característica única: es gobernada tanto de manera **autónoma** (inconsciente) como **voluntaria** (consciente).
@@ -93,9 +75,3 @@ La calidad de la oxigenación celular determina la eficiencia del [[metabolismo]
 ### Aclaraciones
 1. **[1] Sistema nervioso autónomo:** Fracción del sistema nervioso que regula las funciones involuntarias del organismo, dividida en los sistemas simpático y parasimpático.
 2. **[2] [[Homeostasis]] orgánica:** Estado de equilibrio interno constante que mantiene el cuerpo para garantizar el correcto funcionamiento de todas sus células y órganos.
-
----
-
-## Registro de Modificaciones
-
-* **2026-06-01:** Creación del documento original, estructuración del contenido bajo la plantilla de metadatos solicitada e indexación de conceptos clave.

@@ -1,12 +1,12 @@
 ---
-title: 'El Chi: La Energia Vital en la Filosofia China'
-slug: el-chi-la-energia-vital-en-la-filosofia-china
-description: Exploracion fundamental sobre el Chi (Qi), la energia vital que recorre los meridianos, su equilibrio con el Yin-Yang y su influencia profunda en la salud holistica.
+title: 'El Chi: La Energía Vital en la Filosofía China'
+slug: el-chi
+description: 'Exploración fundamental sobre el Chi (Qi), la energía vital que recorre los meridianos, su equilibrio con el Yin-Yang y su influencia profunda en la salud holística.'
 type: post
 lang: es-ES
 draft: false
 authors:
-  - 'Admin'
+  - Admin
 pubDate: 2026-05-27T23:12:00.000Z
 updatedDate: 2026-05-27T23:12:00.000Z
 categories:
@@ -21,34 +21,19 @@ featured: false
 allowComments: true
 share: true
 image: '/attachments/chi.webp'
-imageAlt: 'Representacion abstracta del flujo de energia vital Chi'
+imageAlt: 'Representación abstracta del flujo de energía vital Chi'
 canonicalUrl: 'https://es.wikipedia.org/wiki/Qi'
-aliases: []
+aliases:
+  - 'El Chi: La Energía Vital en la Filosofía China'
+  - el-chi
+  - El Chi
+  - Qi
 noIndex: false
 hideTOC: false
 showTOC: false
 hideCoverImage: false
 ---
-# `= this.title`
-
-> [!abstract] `= this.description`
-> Exploracion fundamental sobre el Chi (Qi), la energia vital que recorre los meridianos, su equilibrio con el Yin-Yang y su influencia profunda en la salud holistica.
-
-`= this.file.tags`
-
----
-
-## Contexto y Metadatos
-
-* **ID:** `= this.id`
-* **Clasificación:** `= this.type` ➔ `= this.subtype`
-* **Origen:** `= this.url`
-
----
-
-## Desarrollo del Contenido
-
-El **[[Chi]]** (o *[[Qi*]]) representa el concepto fundamental de la [[energía vital ]]en la tradición china. Se entiende como una fuerza sutil pero omnipresente que anima a todos los seres vivos y fluye a través del universo[cite: 1].
+El **Chi** (o *[[Qi*]]) representa el concepto fundamental de la [[energía vital ]]en la tradición china. Se entiende como una fuerza sutil pero omnipresente que anima a todos los seres vivos y fluye a través del universo[cite: 1].
 
 ### El Flujo de la Energia
 La [[energía]] no es estática; circula por el [[cuerpo]] humano a través de canales específicos denominados **meridianos** y/o [[chakras]]. El mantenimiento de un flujo armonioso es la clave para la prevención de enfermedades y el sostenimiento del equilibrio psicofísico[cite: 1].
@@ -133,12 +118,3 @@ La ansiedad es esencialmente **"Chi desbocado"**. Para recuperarlo:
     
 
 Al integrar estos elementos, dejas de ser una víctima de tus fluctuaciones energéticas y pasas a ser el conductor consciente de tu propia vitalidad.
-
-¿Te gustaría explorar alguna técnica específica de respiración o meditación para trabajar alguno de estos centros energéticos en particular?
-
----
-
-## Historial de Cambios
-
-> **Publicado:** `= this.pubDate`
-> **Actualizado:** `= this.updatedDate`
